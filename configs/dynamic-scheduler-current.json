@@ -1,0 +1,33 @@
+{
+  "schema": "gsdeploy.dynamic-scheduler-pointer.v2",
+  "version": "gsdeploy-official-package-20261207",
+  "status": "USER_SELECTED_FROZEN",
+  "algorithm": "GS-PGS",
+  "full_name": "Generalist–Specialist Path-Guided Scheduling",
+  "implementation": "Path10-FastView",
+  "entrypoint": "python -m gsdeploy.official schedule",
+  "policy_factory": "gsdeploy.official.stage2:policy",
+  "policy_source": "gsdeploy/algorithms/gs_pgs/policy.py",
+  "policy_class": "Policy",
+  "decision_function": "select",
+  "method": "Ours",
+  "online_execution": "gsdeploy.official.stage2:run",
+  "scientific_freeze": "gsdeploy_gpu_temporal_repeats_20261206/implementation-freeze.json",
+  "scientific_freeze_sha256": "baa659df4c6228bf6766c08e0f15a80ec7f78b5a5832031b8d2b85f3df27b3f4",
+  "horizon_ms": 900000,
+  "calendar_rounds": 4,
+  "internal_checkpoints": 60,
+  "internal_tick_ms": 15000,
+  "path_weight": 0.1,
+  "tolerance": 1e-10,
+  "full_predictions_per_decision": 0,
+  "compatible_datasets": [
+    "MAF1",
+    "MAF2"
+  ],
+  "fixed_deployment_origin": "historical Full WorkPrior",
+  "selection_manifest": "gsdeploy/official/manifest.json",
+  "execution_python": "/root/autodl-tmp/gsdeploy-assets/envs/pwas-paper-baselines/bin/python",
+  "historical_policy_source": "gsdeploy_gpu_temporal_repeats_20261206/scripts/policies.py",
+  "selection_manifest_sha256": "191a6316525939e6aa3ef00007acee0ef2a3c93e49fb41550fca4a17277b95ec"
+}

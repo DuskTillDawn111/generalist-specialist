@@ -1,0 +1,11 @@
+{
+  "schema": "gsdeploy.unified-predictor-pointer.v1",
+  "version": "gsdeploy-predictor-v6-sealed-20261202",
+  "status": "USER_SELECTED_FROZEN",
+  "manifest": "artifacts/unified-predictor-v6-sealed-20261202/manifest.json",
+  "manifest_sha256": "fa20eecad1a5f5cfb4085a0ccf5dd8c5fa998a8c1e700db85997d68c1f84b9d8",
+  "predictor_sha256": "aeeb00a18e5f4d2011e255436d40ab9f74e5e0454271a4bd2ddcc2f869bbe7d4",
+  "loader": "tools.unified_predictor_20261202.registry:load",
+  "entrypoint": "tools.unified_predictor_20261202.runtime:physical",
+  "modification_policy": "Frozen by explicit user instruction; no refitting or replacement"
+}

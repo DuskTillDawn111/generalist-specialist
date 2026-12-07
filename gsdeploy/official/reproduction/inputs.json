@@ -1,0 +1,38 @@
+{
+  "400/small": {
+    "config": "gsdeploy/official/reproduction/inputs/400/small/config.json",
+    "scene": "gsdeploy/official/reproduction/inputs/400/small/scene.json"
+  },
+  "400/medium": {
+    "config": "gsdeploy/official/reproduction/inputs/400/medium/config.json",
+    "scene": "gsdeploy/official/reproduction/inputs/400/medium/scene.json"
+  },
+  "400/full": {
+    "config": "gsdeploy/official/reproduction/inputs/400/full/config.json",
+    "scene": "gsdeploy/official/reproduction/inputs/400/full/scene.json"
+  },
+  "800/small": {
+    "config": "gsdeploy/official/reproduction/inputs/800/small/config.json",
+    "scene": "gsdeploy/official/reproduction/inputs/800/small/scene.json"
+  },
+  "800/medium": {
+    "config": "gsdeploy/official/reproduction/inputs/800/medium/config.json",
+    "scene": "gsdeploy/official/reproduction/inputs/800/medium/scene.json"
+  },
+  "800/full": {
+    "config": "gsdeploy/official/reproduction/inputs/800/full/config.json",
+    "scene": "gsdeploy/official/reproduction/inputs/800/full/scene.json"
+  },
+  "1600/small": {
+    "config": "gsdeploy/official/reproduction/inputs/1600/small/config.json",
+    "scene": "gsdeploy/official/reproduction/inputs/1600/small/scene.json"
+  },
+  "1600/medium": {
+    "config": "gsdeploy/official/reproduction/inputs/1600/medium/config.json",
+    "scene": "gsdeploy/official/reproduction/inputs/1600/medium/scene.json"
+  },
+  "1600/full": {
+    "config": "gsdeploy/official/reproduction/inputs/1600/full/config.json",
+    "scene": "gsdeploy/official/reproduction/inputs/1600/full/scene.json"
+  }
+}

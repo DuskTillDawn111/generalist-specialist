@@ -1,0 +1,38 @@
+{
+  "status": "PASS_WITH_DOCUMENTED_ABSTRACTIONS",
+  "algorithm1": "figures/algorithm-pseudocode-gsdeploy-combined-20261206-v11/algorithm1-gsdeploy.tex",
+  "algorithm1_sha256": "eea885fc81209f74241a90ca1e1e131797fe2bc26494f0bc96fcf3c4e6b958d4",
+  "stage_I": {
+    "scientific_implementation": "tools.gs_kgs_candidate_20261203.optimizer.optimize",
+    "structure_exploration": true,
+    "diversity": false,
+    "knapsack": true,
+    "structure_opportunity": "evaluation >=21 and (evaluation-21)%4==0",
+    "exploration_pool_priority": "global new structure, then local new structure, then whole pool",
+    "max_evaluations": 256,
+    "initial": 16,
+    "refresh_interval": 32
+  },
+  "stage_II": {
+    "scientific_implementation": "gsdeploy_gpu_temporal_repeats_20261206/scripts/policies.py:Policy.select/Ours",
+    "retained_suffix": true,
+    "reference_first": true,
+    "current_action_only": true,
+    "path_weight": 0.1,
+    "tolerance": 1e-10,
+    "calendar_rounds": 4,
+    "checkpoints": 60,
+    "shared_family_RR": true
+  },
+  "abstractions": [
+    "Algorithm 1 omits first four post-initial global screening steps",
+    "Q_new must follow the global-first/local-second exploration definition in the manuscript and source",
+    "Finite pool empty/failure fallback, singleton shortcut and numeric-boundary fallback omitted",
+    "GPU 900000ms/15000ms versus CPU 3600000ms/60000ms window parameterization"
+  ],
+  "material_decision_logic_discrepancy": false,
+  "scientific_code_modified": false,
+  "algorithm_execution": false,
+  "new_predictions": 0,
+  "new_experiments": 0
+}

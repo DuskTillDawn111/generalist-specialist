@@ -1,0 +1,448 @@
+{
+  "python": "3.10.8 (main, Nov 24 2022, 14:13:03) [GCC 11.2.0]",
+  "numpy": "1.26.4",
+  "scipy": "1.14.1",
+  "native": {
+    "albert": {
+      "definition": {
+        "family": "albert",
+        "tasks": [
+          "text"
+        ],
+        "spec": "/root/autodl-tmp/generalist-specialist-project/artifacts/current-eight-task-language-names-20261126/specs/albert.json",
+        "python": "/root/autodl-tmp/gsdeploy-assets/envs/compact-standard/bin/python",
+        "cwd": "/root/autodl-tmp/generalist-specialist-project",
+        "env": {
+          "HF_HUB_OFFLINE": "1",
+          "TRANSFORMERS_OFFLINE": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "TOKENIZERS_PARALLELISM": "false",
+          "PYTHONPATH": "/root/autodl-tmp/generalist-specialist-project:/root/autodl-tmp/gsdeploy-public-pool-assets/runtime/task-expansion-metrics-20261115",
+          "TORCHINDUCTOR_COMPILE_THREADS": "1"
+        }
+      },
+      "versions": {
+        "torch": "2.6.0+cu124",
+        "transformers": "4.51.3",
+        "cuda": "12.4"
+      }
+    },
+    "eva_giant": {
+      "definition": {
+        "family": "eva_giant",
+        "tasks": [
+          "image"
+        ],
+        "spec": "/root/autodl-tmp/generalist-specialist-project/artifacts/current-eight-task-language-names-20261126/specs/eva_giant.json",
+        "python": "/root/autodl-tmp/gsdeploy-assets/envs/compact-standard/bin/python",
+        "cwd": "/root/autodl-tmp/generalist-specialist-project",
+        "env": {
+          "HF_HUB_OFFLINE": "1",
+          "TRANSFORMERS_OFFLINE": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "TOKENIZERS_PARALLELISM": "false",
+          "PYTHONPATH": "/root/autodl-tmp/generalist-specialist-project:/root/autodl-tmp/gsdeploy-public-pool-assets/runtime/task-expansion-metrics-20261115",
+          "TORCHINDUCTOR_COMPILE_THREADS": "1"
+        }
+      },
+      "versions": {
+        "torch": "2.6.0+cu124",
+        "transformers": "4.51.3",
+        "cuda": "12.4"
+      }
+    },
+    "faster_whisper": {
+      "definition": {
+        "family": "faster_whisper",
+        "tasks": [
+          "asr"
+        ],
+        "spec": "/root/autodl-tmp/generalist-specialist-project/artifacts/current-eight-task-language-names-20261126/specs/faster_whisper.json",
+        "python": "/root/autodl-tmp/gsdeploy-assets/envs/compact-qwen/bin/python",
+        "cwd": "/root/autodl-tmp/generalist-specialist-project",
+        "env": {
+          "HF_HUB_OFFLINE": "1",
+          "TRANSFORMERS_OFFLINE": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "TOKENIZERS_PARALLELISM": "false",
+          "PYTHONPATH": "/root/autodl-tmp/generalist-specialist-project:/root/autodl-tmp/gsdeploy-public-pool-assets/runtime/ctranslate2-4.6.3:/root/autodl-tmp/gsdeploy-public-pool-assets/runtime/flash-attn-2.7.3:/root/autodl-tmp/gsdeploy-public-pool-assets/runtime/task-expansion-metrics-20261115",
+          "TORCHINDUCTOR_COMPILE_THREADS": "1"
+        }
+      },
+      "versions": {
+        "torch": "2.6.0+cu124",
+        "transformers": "4.52.0.dev0",
+        "cuda": "12.4"
+      }
+    },
+    "nanonets": {
+      "definition": {
+        "family": "nanonets",
+        "tasks": [
+          "ocr"
+        ],
+        "spec": "/root/autodl-tmp/generalist-specialist-project/artifacts/current-eight-task-language-names-20261126/specs/nanonets.json",
+        "python": "/root/autodl-tmp/gsdeploy-assets/envs/compact-qwen/bin/python",
+        "cwd": "/root/autodl-tmp/generalist-specialist-project",
+        "env": {
+          "HF_HUB_OFFLINE": "1",
+          "TRANSFORMERS_OFFLINE": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "TOKENIZERS_PARALLELISM": "false",
+          "PYTHONPATH": "/root/autodl-tmp/generalist-specialist-project:/root/autodl-tmp/gsdeploy-public-pool-assets/runtime/flash-attn-2.7.3:/root/autodl-tmp/gsdeploy-public-pool-assets/runtime/task-expansion-metrics-20261115",
+          "TORCHINDUCTOR_COMPILE_THREADS": "1"
+        }
+      },
+      "versions": {
+        "torch": "2.6.0+cu124",
+        "transformers": "4.52.0.dev0",
+        "cuda": "12.4"
+      }
+    },
+    "omni3_iq3s": {
+      "definition": {
+        "family": "omni3_iq3s",
+        "tasks": [
+          "text",
+          "image",
+          "ocr",
+          "asr",
+          "translation",
+          "language_id",
+          "nli",
+          "captioning"
+        ],
+        "spec": "/root/autodl-tmp/generalist-specialist-project/artifacts/current-eight-task-language-names-20261126/specs/omni3_iq3s.json",
+        "python": "/root/autodl-tmp/gsdeploy-assets/envs/compact-qwen/bin/python",
+        "cwd": "/root/autodl-tmp/generalist-specialist-project",
+        "env": {
+          "HF_HUB_OFFLINE": "1",
+          "TRANSFORMERS_OFFLINE": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "TOKENIZERS_PARALLELISM": "false",
+          "PYTHONPATH": "/root/autodl-tmp/generalist-specialist-project:/root/autodl-tmp/gsdeploy-public-pool-assets/runtime/flash-attn-2.7.3:/root/autodl-tmp/gsdeploy-public-pool-assets/runtime/task-expansion-metrics-20261115",
+          "TORCHINDUCTOR_COMPILE_THREADS": "1"
+        }
+      },
+      "versions": {
+        "torch": "2.6.0+cu124",
+        "transformers": "4.52.0.dev0",
+        "cuda": "12.4"
+      }
+    },
+    "nllb33": {
+      "definition": {
+        "family": "nllb33",
+        "tasks": [
+          "translation"
+        ],
+        "spec": "/root/autodl-tmp/generalist-specialist-project/artifacts/current-eight-task-language-names-20261126/specs/nllb33.json",
+        "python": "/root/autodl-tmp/gsdeploy-assets/envs/compact-qwen/bin/python",
+        "cwd": "/root/autodl-tmp/generalist-specialist-project",
+        "env": {
+          "HF_HUB_OFFLINE": "1",
+          "TRANSFORMERS_OFFLINE": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "TOKENIZERS_PARALLELISM": "false",
+          "PYTHONPATH": "/root/autodl-tmp/generalist-specialist-project:/root/autodl-tmp/gsdeploy-public-pool-assets/runtime/flash-attn-2.7.3:/root/autodl-tmp/gsdeploy-public-pool-assets/runtime/task-expansion-metrics-20261115",
+          "TORCHINDUCTOR_COMPILE_THREADS": "1"
+        }
+      },
+      "versions": {
+        "torch": "2.6.0+cu124",
+        "transformers": "4.52.0.dev0",
+        "cuda": "12.4"
+      }
+    },
+    "mms_lid": {
+      "definition": {
+        "family": "mms_lid",
+        "tasks": [
+          "language_id"
+        ],
+        "spec": "/root/autodl-tmp/generalist-specialist-project/artifacts/current-eight-task-language-names-20261126/specs/mms_lid.json",
+        "python": "/root/autodl-tmp/gsdeploy-assets/envs/compact-qwen/bin/python",
+        "cwd": "/root/autodl-tmp/generalist-specialist-project",
+        "env": {
+          "HF_HUB_OFFLINE": "1",
+          "TRANSFORMERS_OFFLINE": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "TOKENIZERS_PARALLELISM": "false",
+          "PYTHONPATH": "/root/autodl-tmp/generalist-specialist-project:/root/autodl-tmp/gsdeploy-public-pool-assets/runtime/flash-attn-2.7.3:/root/autodl-tmp/gsdeploy-public-pool-assets/runtime/task-expansion-metrics-20261115",
+          "TORCHINDUCTOR_COMPILE_THREADS": "1"
+        }
+      },
+      "versions": {
+        "torch": "2.6.0+cu124",
+        "transformers": "4.52.0.dev0",
+        "cuda": "12.4"
+      }
+    },
+    "deberta_v3": {
+      "definition": {
+        "family": "deberta_v3",
+        "tasks": [
+          "nli"
+        ],
+        "spec": "/root/autodl-tmp/generalist-specialist-project/artifacts/current-eight-task-language-names-20261126/specs/deberta_v3.json",
+        "python": "/root/autodl-tmp/gsdeploy-assets/envs/compact-qwen/bin/python",
+        "cwd": "/root/autodl-tmp/generalist-specialist-project",
+        "env": {
+          "HF_HUB_OFFLINE": "1",
+          "TRANSFORMERS_OFFLINE": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "TOKENIZERS_PARALLELISM": "false",
+          "PYTHONPATH": "/root/autodl-tmp/generalist-specialist-project:/root/autodl-tmp/gsdeploy-public-pool-assets/runtime/flash-attn-2.7.3:/root/autodl-tmp/gsdeploy-public-pool-assets/runtime/task-expansion-metrics-20261115",
+          "TORCHINDUCTOR_COMPILE_THREADS": "1"
+        }
+      },
+      "versions": {
+        "torch": "2.6.0+cu124",
+        "transformers": "4.52.0.dev0",
+        "cuda": "12.4"
+      }
+    },
+    "blip2_t5xl": {
+      "definition": {
+        "family": "blip2_t5xl",
+        "tasks": [
+          "captioning"
+        ],
+        "spec": "/root/autodl-tmp/generalist-specialist-project/artifacts/current-eight-task-language-names-20261126/caption-cache-restoration/spec.json",
+        "python": "/root/autodl-tmp/gsdeploy-assets/envs/compact-qwen/bin/python",
+        "cwd": "/root/autodl-tmp/generalist-specialist-project",
+        "env": {
+          "HF_HUB_OFFLINE": "1",
+          "TRANSFORMERS_OFFLINE": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "TOKENIZERS_PARALLELISM": "false",
+          "PYTHONPATH": "/root/autodl-tmp/generalist-specialist-project:/root/autodl-tmp/gsdeploy-public-pool-assets/runtime/flash-attn-2.7.3:/root/autodl-tmp/gsdeploy-public-pool-assets/runtime/task-expansion-metrics-20261115",
+          "TORCHINDUCTOR_COMPILE_THREADS": "1"
+        }
+      },
+      "versions": {
+        "torch": "2.6.0+cu124",
+        "transformers": "4.52.0.dev0",
+        "cuda": "12.4"
+      }
+    },
+    "omni3_i1_iq3xxs": {
+      "definition": {
+        "family": "omni3_i1_iq3xxs",
+        "tasks": [
+          "text",
+          "image",
+          "ocr",
+          "asr",
+          "translation",
+          "language_id",
+          "nli",
+          "captioning"
+        ],
+        "spec": "/root/autodl-tmp/generalist-specialist-project/artifacts/current-eight-task-language-names-20261126/specs/omni3_i1_iq3xxs.json",
+        "python": "/root/autodl-tmp/gsdeploy-assets/envs/compact-qwen/bin/python",
+        "cwd": "/root/autodl-tmp/generalist-specialist-project",
+        "env": {
+          "HF_HUB_OFFLINE": "1",
+          "TRANSFORMERS_OFFLINE": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "TOKENIZERS_PARALLELISM": "false",
+          "PYTHONPATH": "/root/autodl-tmp/generalist-specialist-project:/root/autodl-tmp/gsdeploy-public-pool-assets/runtime/flash-attn-2.7.3:/root/autodl-tmp/gsdeploy-public-pool-assets/runtime/task-expansion-metrics-20261115",
+          "TORCHINDUCTOR_COMPILE_THREADS": "1"
+        }
+      },
+      "versions": {
+        "torch": "2.6.0+cu124",
+        "transformers": "4.52.0.dev0",
+        "cuda": "12.4"
+      }
+    },
+    "omni3_i1_iq3xs": {
+      "definition": {
+        "family": "omni3_i1_iq3xs",
+        "tasks": [
+          "text",
+          "image",
+          "ocr",
+          "asr",
+          "translation",
+          "language_id",
+          "nli",
+          "captioning"
+        ],
+        "spec": "/root/autodl-tmp/generalist-specialist-project/artifacts/strict-pool-maf-20261128/specs/omni3_i1_iq3xs.json",
+        "python": "/root/autodl-tmp/gsdeploy-assets/envs/compact-qwen/bin/python",
+        "cwd": "/root/autodl-tmp/generalist-specialist-project",
+        "env": {
+          "HF_HUB_OFFLINE": "1",
+          "TRANSFORMERS_OFFLINE": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "TOKENIZERS_PARALLELISM": "false",
+          "PYTHONPATH": "/root/autodl-tmp/generalist-specialist-project:/root/autodl-tmp/gsdeploy-public-pool-assets/runtime/flash-attn-2.7.3:/root/autodl-tmp/gsdeploy-public-pool-assets/runtime/task-expansion-metrics-20261115",
+          "TORCHINDUCTOR_COMPILE_THREADS": "1"
+        }
+      },
+      "versions": {
+        "torch": "2.6.0+cu124",
+        "transformers": "4.52.0.dev0",
+        "cuda": "12.4"
+      }
+    }
+  },
+  "worker_ready": {
+    "omni3_iq3s": {
+      "torch_version": "2.6.0+cu124",
+      "transformers_version": "4.52.0.dev0",
+      "matmul_allow_tf32": false,
+      "allocator_conf": "expandable_segments:True",
+      "allocator_backend": "native",
+      "native_runtime": {
+        "llama_cpp": "0.3.19",
+        "manifest_sha256": "e723cebf0024274d1e887ca08af8c416680a831305eb1c95c9ad50537f381218",
+        "cuda_build": "CUDA12.4/SM89"
+      }
+    },
+    "omni3_i1_iq3xxs": {
+      "torch_version": "2.6.0+cu124",
+      "transformers_version": "4.52.0.dev0",
+      "matmul_allow_tf32": false,
+      "allocator_conf": "expandable_segments:True",
+      "allocator_backend": "native",
+      "native_runtime": {
+        "llama_cpp": "0.3.19",
+        "manifest_sha256": "e723cebf0024274d1e887ca08af8c416680a831305eb1c95c9ad50537f381218",
+        "cuda_build": "CUDA12.4/SM89"
+      }
+    },
+    "omni3_i1_iq3xs": {
+      "torch_version": "2.6.0+cu124",
+      "transformers_version": "4.52.0.dev0",
+      "matmul_allow_tf32": false,
+      "allocator_conf": "expandable_segments:True",
+      "allocator_backend": "native",
+      "native_runtime": {
+        "llama_cpp": "0.3.19",
+        "manifest_sha256": "e723cebf0024274d1e887ca08af8c416680a831305eb1c95c9ad50537f381218",
+        "cuda_build": "CUDA12.4/SM89"
+      }
+    },
+    "albert": {
+      "torch_version": "2.6.0+cu124",
+      "transformers_version": "4.51.3",
+      "matmul_allow_tf32": false,
+      "allocator_conf": "expandable_segments:True",
+      "allocator_backend": "native",
+      "native_runtime": null
+    },
+    "eva_giant": {
+      "torch_version": "2.6.0+cu124",
+      "transformers_version": "4.51.3",
+      "matmul_allow_tf32": false,
+      "allocator_conf": "expandable_segments:True",
+      "allocator_backend": "native",
+      "native_runtime": null
+    },
+    "nanonets": {
+      "torch_version": "2.6.0+cu124",
+      "transformers_version": "4.52.0.dev0",
+      "matmul_allow_tf32": false,
+      "allocator_conf": "expandable_segments:True",
+      "allocator_backend": "native",
+      "native_runtime": {
+        "llama_cpp": "0.3.19",
+        "mtmd": true,
+        "manifest_sha256": "e723cebf0024274d1e887ca08af8c416680a831305eb1c95c9ad50537f381218",
+        "cuda_build": "CUDA12.4/SM89"
+      }
+    },
+    "faster_whisper": {
+      "torch_version": "2.6.0+cu124",
+      "transformers_version": "4.52.0.dev0",
+      "matmul_allow_tf32": false,
+      "allocator_conf": "expandable_segments:True",
+      "allocator_backend": "native",
+      "native_runtime": {
+        "ctranslate2": "4.6.3",
+        "device": "cuda",
+        "compute_type": "float32",
+        "runtime_extension_sha256": "6327121e2b7ed8c897021f1197e7cc787d27f347cfad5976c3fb1304afc2f44e"
+      }
+    },
+    "nllb33": {
+      "torch_version": "2.6.0+cu124",
+      "transformers_version": "4.52.0.dev0",
+      "matmul_allow_tf32": false,
+      "allocator_conf": "expandable_segments:True",
+      "allocator_backend": "native",
+      "native_runtime": {
+        "engine": "native_transformers",
+        "dtype": "bfloat16",
+        "attention": "eager"
+      }
+    },
+    "mms_lid": {
+      "torch_version": "2.6.0+cu124",
+      "transformers_version": "4.52.0.dev0",
+      "matmul_allow_tf32": false,
+      "allocator_conf": "expandable_segments:True",
+      "allocator_backend": "native",
+      "native_runtime": {
+        "engine": "native_transformers",
+        "dtype": "float32",
+        "attention": "eager"
+      }
+    },
+    "deberta_v3": {
+      "torch_version": "2.6.0+cu124",
+      "transformers_version": "4.52.0.dev0",
+      "matmul_allow_tf32": false,
+      "allocator_conf": "expandable_segments:True",
+      "allocator_backend": "native",
+      "native_runtime": {
+        "engine": "native_transformers",
+        "dtype": "float32",
+        "attention": "eager"
+      }
+    },
+    "blip2_t5xl": {
+      "torch_version": "2.6.0+cu124",
+      "transformers_version": "4.52.0.dev0",
+      "matmul_allow_tf32": false,
+      "allocator_conf": "expandable_segments:True",
+      "allocator_backend": "native",
+      "native_runtime": {
+        "engine": "native_transformers",
+        "dtype": "bfloat16",
+        "attention": "eager"
+      }
+    }
+  },
+  "blas": {
+    "/root/autodl-tmp/gsdeploy-assets/envs/pwas-cpu/lib/python3.10/site-packages/numpy.libs/libopenblas64_p-r0-0cf96a72.3.23.dev.so": "9254d0854dd7615e11de28d771ae408878ca8123a7ac204f21e4cc7a376cc2e5"
+  },
+  "gpu": "NVIDIA GeForce RTX 4090, GPU-21a3f3e1-3833-658f-e881-7f1c1142b5ee, 595.71.05, 450.00 W, 49140 MiB",
+  "scope": "Measured on this GPU and frozen per-family native environments. CPU prediction does not load GPU weights.",
+  "source_sha256": "f5b810a9b7834b237d2e0f9031c77cedbdb6f502610b159114d676b422abedc8"
+}

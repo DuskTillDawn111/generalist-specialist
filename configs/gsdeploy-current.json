@@ -1,0 +1,32 @@
+{
+  "schema": "gsdeploy.current-system.v2",
+  "runtime": "gsdeploy-official-package-20261207",
+  "framework": "GSDeploy",
+  "entrypoint": "python -m gsdeploy.official",
+  "predictor_pointer": "configs/predictor-current.json",
+  "optimizer_pointer": "configs/stage1-optimizer-current.json",
+  "scheduler_pointer": "configs/dynamic-scheduler-current.json",
+  "deployment_method": "GS-KGS",
+  "scheduling_method": "GS-PGS",
+  "scheduling_implementation": "Path10-FastView",
+  "stage_I_max_evaluations": 256,
+  "stage_I_initial_evaluations": 16,
+  "weights": [
+    1.0,
+    1.6,
+    0.05,
+    0.06
+  ],
+  "N_reference": 42778,
+  "energy_reference_J": 7466888.7,
+  "memory_limit_mib": 32768,
+  "memory_reference_mib": 32768,
+  "memory": "deployment component sum only",
+  "energy": "total energy over arrival window plus drain; no baseline subtraction",
+  "default_arrival_mode": "controlled_cv1",
+  "stage_II_sealed_scope": "Existing MAF1/MAF2 GPU inputs and historical Full fixed deployments; no automatic Stage I rerun or new deployment integration",
+  "dispatch": "One explicitly supplied stage job; no automatic pipeline or campaign",
+  "selection_manifest": "gsdeploy/official/manifest.json",
+  "version": "gsdeploy-official-package-20261207",
+  "selection_manifest_sha256": "191a6316525939e6aa3ef00007acee0ef2a3c93e49fb41550fca4a17277b95ec"
+}

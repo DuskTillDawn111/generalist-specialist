@@ -15,7 +15,14 @@ research-plots = ["matplotlib>=3.9,<4"]
 
 [project.scripts]
 gsdeploy = "gsdeploy.cli:main"
+gsdeploy-official = "gsdeploy.official.cli:main"
 
 [tool.setuptools.packages.find]
 include = ["gsdeploy*"]
 namespaces = false
+
+[tool.setuptools.package-data]
+"gsdeploy" = ["README.md"]
+"gsdeploy.algorithms.gs_kgs" = ["README.md"]
+"gsdeploy.algorithms.gs_pgs" = ["README.md"]
+"gsdeploy.official" = ["*.json", "*.md", "configs/*.json", "reproduction/**/*.json", "provenance/**/*.json", "provenance/**/*.md", "provenance/**/*.py"]

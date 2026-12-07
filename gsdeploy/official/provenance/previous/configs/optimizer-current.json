@@ -1,0 +1,14 @@
+{
+  "schema": "gsdeploy.optimizer-pointer.v1",
+  "status": "USER_SELECTED_FROZEN",
+  "version": "gsdeploy-workprior-full-sealed-20261203",
+  "method": "Full",
+  "manifest": "artifacts/workprior-full-sealed-20261203/manifest.json",
+  "manifest_sha256": "afc393e237a113edafaab33e48effbbdcc0ae316d950e52d3e4f13f4e8a0f7c1",
+  "optimizer_sha256": "2e5a00ca07ad1f378f8ce510aa65312d45d907483ceabde679979e3c17cc87f7",
+  "entrypoint": "scripts/run_gsdeploy_no_q1.py",
+  "job_argument": "--deployment-job",
+  "historical_entrypoint": "scripts/run_deployment_optimizer.py",
+  "runtime_version": "gsdeploy-current-v6-workprior-full-c3r-v3-no-q1-20261203",
+  "quality_revision": "sroie32-source-reviewed-correction-20261127-v1"
+}
