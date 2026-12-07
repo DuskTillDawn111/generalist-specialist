@@ -1,0 +1,19 @@
+{
+  "schema": "gsdeploy.stage1-optimizer-pointer.v2",
+  "version": "gsdeploy-gs-kgs-gs-pgs-selected-20261207",
+  "status": "USER_SELECTED_FROZEN",
+  "algorithm": "GS-KGS",
+  "full_name": "Generalist–Specialist Knapsack-Guided Search",
+  "entrypoint": "scripts/run_gs_kgs_current.py",
+  "optimizer": "tools.gs_kgs_candidate_20261203.optimizer:optimize",
+  "execution_adapter": "tools.official_algorithms_20261207.stage1:run",
+  "scientific_manifest": "experiments/gs-kgs-candidate-validation-20261203/candidate-seal-manifest.json",
+  "scientific_manifest_sha256": "d0a5847563af78ddcea11465cfa426374eab706ec7a653262d66002112d428a0",
+  "structure_exploration": true,
+  "diversity": false,
+  "max_evaluations": 256,
+  "initial_evaluations": 16,
+  "selection_manifest": "artifacts/official-algorithms-20261207/manifest.json",
+  "execution_python": "/root/autodl-tmp/gsdeploy-assets/envs/pwas-paper-baselines/bin/python",
+  "selection_manifest_sha256": "20452bc89f3afe0f7f3e541ca4d97fdf6f169e7d7033d95d9d5f4f6891015a8f"
+}

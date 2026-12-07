@@ -20,6 +20,8 @@ MODULES = (
     "test_observed_state_v2",
     "test_search_contract",
     "test_system",
+    "test_official_distribution",
+    "test_reproduction_bundle",
     "test_quality_utility",
     "test_reference_normalization",
     "test_reference_freeze",

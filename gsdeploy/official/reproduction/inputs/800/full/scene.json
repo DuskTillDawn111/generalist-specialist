@@ -1,0 +1,4839 @@
+{
+  "id": "L2",
+  "name": "L2",
+  "K": 4,
+  "tasks": [
+    "text",
+    "image",
+    "ocr",
+    "asr"
+  ],
+  "rows": [
+    {
+      "request_id": "search-L2-26120351-0",
+      "task": "image",
+      "profile_id": "common-topimages-555-6a6da0680ad1af9c651929646c6eebc6e64549a2",
+      "arrival_ms": 3204.2813228694345
+    },
+    {
+      "request_id": "search-L2-26120351-1",
+      "task": "ocr",
+      "profile_id": "X51006913054",
+      "arrival_ms": 12637.414118398157
+    },
+    {
+      "request_id": "search-L2-26120351-2",
+      "task": "asr",
+      "profile_id": "librispeech-clean-6829-68771-0016",
+      "arrival_ms": 12676.673300161743
+    },
+    {
+      "request_id": "search-L2-26120351-3",
+      "task": "ocr",
+      "profile_id": "X51007846353",
+      "arrival_ms": 14348.685708529405
+    },
+    {
+      "request_id": "search-L2-26120351-4",
+      "task": "image",
+      "profile_id": "common-topimages-954-b82127e6e2b512f19d56a4a4240f59374b11d76e",
+      "arrival_ms": 15972.309598679041
+    },
+    {
+      "request_id": "search-L2-26120351-5",
+      "task": "image",
+      "profile_id": "common-topimages-805-b5466f08e322ab13657d5a0857555a574bd213ad",
+      "arrival_ms": 16250.454666015487
+    },
+    {
+      "request_id": "search-L2-26120351-6",
+      "task": "asr",
+      "profile_id": "librispeech-clean-3570-5696-0005",
+      "arrival_ms": 18051.932109885347
+    },
+    {
+      "request_id": "search-L2-26120351-7",
+      "task": "asr",
+      "profile_id": "librispeech-clean-3570-5696-0005",
+      "arrival_ms": 25728.688360353284
+    },
+    {
+      "request_id": "search-L2-26120351-8",
+      "task": "ocr",
+      "profile_id": "X51007846353",
+      "arrival_ms": 29372.83428037994
+    },
+    {
+      "request_id": "search-L2-26120351-9",
+      "task": "image",
+      "profile_id": "common-topimages-130-c5fcefccb90cb4a72231ebad21c0ae027b117150",
+      "arrival_ms": 30132.112539413127
+    },
+    {
+      "request_id": "search-L2-26120351-10",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-739fbf343a62b73fb8d1dfd3",
+      "arrival_ms": 33124.67636735143
+    },
+    {
+      "request_id": "search-L2-26120351-11",
+      "task": "image",
+      "profile_id": "common-topimages-404-b5f0e2a7ea7d326fea1f1b9cf74449255a441d9c",
+      "arrival_ms": 33126.80024032699
+    },
+    {
+      "request_id": "search-L2-26120351-12",
+      "task": "ocr",
+      "profile_id": "X51007339650",
+      "arrival_ms": 33339.30228126728
+    },
+    {
+      "request_id": "search-L2-26120351-13",
+      "task": "image",
+      "profile_id": "common-topimages-805-a8523811319d7da62165ad57eca6f086e37e8293",
+      "arrival_ms": 34928.870374235936
+    },
+    {
+      "request_id": "search-L2-26120351-14",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-0d8a82b009261e9e9241a0c9",
+      "arrival_ms": 38208.534014492805
+    },
+    {
+      "request_id": "search-L2-26120351-15",
+      "task": "asr",
+      "profile_id": "librispeech-clean-2078-142845-0015",
+      "arrival_ms": 39477.29959263828
+    },
+    {
+      "request_id": "search-L2-26120351-16",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-ca3ea9f7d51171bb033cf6f9",
+      "arrival_ms": 40176.86324707388
+    },
+    {
+      "request_id": "search-L2-26120351-17",
+      "task": "image",
+      "profile_id": "common-topimages-555-7d51564ab92e7fc04021aed082406f05716874e6",
+      "arrival_ms": 43262.33849380795
+    },
+    {
+      "request_id": "search-L2-26120351-18",
+      "task": "asr",
+      "profile_id": "librispeech-clean-1221-135766-0012",
+      "arrival_ms": 43293.226186609274
+    },
+    {
+      "request_id": "search-L2-26120351-19",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-786cfb17a2a9bf290e5a67ce",
+      "arrival_ms": 43770.713888037164
+    },
+    {
+      "request_id": "search-L2-26120351-20",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-0d8a82b009261e9e9241a0c9",
+      "arrival_ms": 46749.31688142379
+    },
+    {
+      "request_id": "search-L2-26120351-21",
+      "task": "asr",
+      "profile_id": "librispeech-clean-6313-66129-0023",
+      "arrival_ms": 52605.50639735639
+    },
+    {
+      "request_id": "search-L2-26120351-22",
+      "task": "asr",
+      "profile_id": "librispeech-clean-3570-5696-0005",
+      "arrival_ms": 53650.848154821746
+    },
+    {
+      "request_id": "search-L2-26120351-23",
+      "task": "ocr",
+      "profile_id": "X51006620414",
+      "arrival_ms": 54738.396934743854
+    },
+    {
+      "request_id": "search-L2-26120351-24",
+      "task": "asr",
+      "profile_id": "librispeech-clean-2078-142845-0015",
+      "arrival_ms": 55037.91861311515
+    },
+    {
+      "request_id": "search-L2-26120351-25",
+      "task": "asr",
+      "profile_id": "librispeech-clean-3570-5696-0005",
+      "arrival_ms": 63084.39266595935
+    },
+    {
+      "request_id": "search-L2-26120351-26",
+      "task": "asr",
+      "profile_id": "librispeech-clean-3570-5696-0005",
+      "arrival_ms": 67287.50152495404
+    },
+    {
+      "request_id": "search-L2-26120351-27",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-31bfedbdfbc81089df511fec",
+      "arrival_ms": 69251.42612390763
+    },
+    {
+      "request_id": "search-L2-26120351-28",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-88176e46600113ec0b658387",
+      "arrival_ms": 71210.05478196686
+    },
+    {
+      "request_id": "search-L2-26120351-29",
+      "task": "ocr",
+      "profile_id": "X51006619780",
+      "arrival_ms": 72098.20398450915
+    },
+    {
+      "request_id": "search-L2-26120351-30",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-c839f6e57af5cf1a9d959c87",
+      "arrival_ms": 76438.10975697867
+    },
+    {
+      "request_id": "search-L2-26120351-31",
+      "task": "ocr",
+      "profile_id": "X51005568914",
+      "arrival_ms": 78225.37794309623
+    },
+    {
+      "request_id": "search-L2-26120351-32",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-e321b2b96931488d50d07187",
+      "arrival_ms": 78564.52140858417
+    },
+    {
+      "request_id": "search-L2-26120351-33",
+      "task": "asr",
+      "profile_id": "librispeech-clean-7127-75946-0000",
+      "arrival_ms": 81029.57794965101
+    },
+    {
+      "request_id": "search-L2-26120351-34",
+      "task": "image",
+      "profile_id": "common-topimages-604-58bba5a3457192234b6797f78b74358345ebd822",
+      "arrival_ms": 85240.36461551348
+    },
+    {
+      "request_id": "search-L2-26120351-35",
+      "task": "image",
+      "profile_id": "common-topimages-340-c90306b60cf4200dc415fa3387dc6c2b2ea619c4",
+      "arrival_ms": 86879.93243629286
+    },
+    {
+      "request_id": "search-L2-26120351-36",
+      "task": "ocr",
+      "profile_id": "X51006619780",
+      "arrival_ms": 88424.1989639574
+    },
+    {
+      "request_id": "search-L2-26120351-37",
+      "task": "image",
+      "profile_id": "common-topimages-954-c1c692a592c065f357ec0a30844782b675f593a2",
+      "arrival_ms": 89422.59293382398
+    },
+    {
+      "request_id": "search-L2-26120351-38",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-786cfb17a2a9bf290e5a67ce",
+      "arrival_ms": 89576.56789874138
+    },
+    {
+      "request_id": "search-L2-26120351-39",
+      "task": "ocr",
+      "profile_id": "X51007339650",
+      "arrival_ms": 89705.4585953487
+    },
+    {
+      "request_id": "search-L2-26120351-40",
+      "task": "ocr",
+      "profile_id": "X51007339112",
+      "arrival_ms": 91651.4205986125
+    },
+    {
+      "request_id": "search-L2-26120351-41",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-31bfedbdfbc81089df511fec",
+      "arrival_ms": 93243.06039946435
+    },
+    {
+      "request_id": "search-L2-26120351-42",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-518bba1a0ddb1ef3f3450b69",
+      "arrival_ms": 94605.37065107297
+    },
+    {
+      "request_id": "search-L2-26120351-43",
+      "task": "image",
+      "profile_id": "common-topimages-130-91580d8e775add71ee91bc06ea1513f7f8e4fed0",
+      "arrival_ms": 96314.0911627434
+    },
+    {
+      "request_id": "search-L2-26120351-44",
+      "task": "asr",
+      "profile_id": "librispeech-clean-5105-28240-0021",
+      "arrival_ms": 97385.84010165055
+    },
+    {
+      "request_id": "search-L2-26120351-45",
+      "task": "ocr",
+      "profile_id": "X51005568898",
+      "arrival_ms": 98206.56936137789
+    },
+    {
+      "request_id": "search-L2-26120351-46",
+      "task": "asr",
+      "profile_id": "librispeech-clean-2078-142845-0015",
+      "arrival_ms": 101193.01692263574
+    },
+    {
+      "request_id": "search-L2-26120351-47",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-e321b2b96931488d50d07187",
+      "arrival_ms": 102212.83421785514
+    },
+    {
+      "request_id": "search-L2-26120351-48",
+      "task": "ocr",
+      "profile_id": "X51006913068",
+      "arrival_ms": 109981.65182329899
+    },
+    {
+      "request_id": "search-L2-26120351-49",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-31bfedbdfbc81089df511fec",
+      "arrival_ms": 110093.16469130648
+    },
+    {
+      "request_id": "search-L2-26120351-50",
+      "task": "image",
+      "profile_id": "common-topimages-340-6c65327a1a00bfbc585e004dec5323776caed248",
+      "arrival_ms": 119783.64044380689
+    },
+    {
+      "request_id": "search-L2-26120351-51",
+      "task": "ocr",
+      "profile_id": "X51005712039",
+      "arrival_ms": 120714.01743203895
+    },
+    {
+      "request_id": "search-L2-26120351-52",
+      "task": "asr",
+      "profile_id": "librispeech-clean-7127-75946-0000",
+      "arrival_ms": 121384.76630901222
+    },
+    {
+      "request_id": "search-L2-26120351-53",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-a7959e91e337a27228e1c078",
+      "arrival_ms": 121737.14564450718
+    },
+    {
+      "request_id": "search-L2-26120351-54",
+      "task": "image",
+      "profile_id": "common-topimages-879-6360567282bc61b93da3a4d2f5691effb682170d",
+      "arrival_ms": 126663.70632151124
+    },
+    {
+      "request_id": "search-L2-26120351-55",
+      "task": "asr",
+      "profile_id": "librispeech-clean-5105-28240-0017",
+      "arrival_ms": 127205.52991904847
+    },
+    {
+      "request_id": "search-L2-26120351-56",
+      "task": "image",
+      "profile_id": "common-topimages-130-c5fcefccb90cb4a72231ebad21c0ae027b117150",
+      "arrival_ms": 129080.73530897641
+    },
+    {
+      "request_id": "search-L2-26120351-57",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-e321b2b96931488d50d07187",
+      "arrival_ms": 130069.2239784636
+    },
+    {
+      "request_id": "search-L2-26120351-58",
+      "task": "asr",
+      "profile_id": "librispeech-clean-2300-131720-0024",
+      "arrival_ms": 130997.46566790546
+    },
+    {
+      "request_id": "search-L2-26120351-59",
+      "task": "ocr",
+      "profile_id": "X51005568898",
+      "arrival_ms": 131190.2628212002
+    },
+    {
+      "request_id": "search-L2-26120351-60",
+      "task": "ocr",
+      "profile_id": "X51007846353",
+      "arrival_ms": 131952.99317061508
+    },
+    {
+      "request_id": "search-L2-26120351-61",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-c839f6e57af5cf1a9d959c87",
+      "arrival_ms": 132566.37271036685
+    },
+    {
+      "request_id": "search-L2-26120351-62",
+      "task": "asr",
+      "profile_id": "librispeech-clean-6829-68771-0016",
+      "arrival_ms": 134936.0583670469
+    },
+    {
+      "request_id": "search-L2-26120351-63",
+      "task": "image",
+      "profile_id": "common-topimages-953-4812253f84d7cc6f2a51fdd5ac323578c1585e0d",
+      "arrival_ms": 136555.23604544983
+    },
+    {
+      "request_id": "search-L2-26120351-64",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-8314ad93ba518c1d344c8c2a",
+      "arrival_ms": 137491.01942100393
+    },
+    {
+      "request_id": "search-L2-26120351-65",
+      "task": "ocr",
+      "profile_id": "X51005568898",
+      "arrival_ms": 142756.72008667703
+    },
+    {
+      "request_id": "search-L2-26120351-66",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-739fbf343a62b73fb8d1dfd3",
+      "arrival_ms": 142841.60466256426
+    },
+    {
+      "request_id": "search-L2-26120351-67",
+      "task": "ocr",
+      "profile_id": "X51007339157",
+      "arrival_ms": 145566.77018111903
+    },
+    {
+      "request_id": "search-L2-26120351-68",
+      "task": "ocr",
+      "profile_id": "X51005568914",
+      "arrival_ms": 147462.24723947057
+    },
+    {
+      "request_id": "search-L2-26120351-69",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-860f6c37465bd931efc71247",
+      "arrival_ms": 152614.4883805627
+    },
+    {
+      "request_id": "search-L2-26120351-70",
+      "task": "image",
+      "profile_id": "common-topimages-879-7c8348940e612ffed82d6d0474d23fdff3f5ce8d",
+      "arrival_ms": 156939.00442588716
+    },
+    {
+      "request_id": "search-L2-26120351-71",
+      "task": "asr",
+      "profile_id": "librispeech-clean-3000-15664-0019",
+      "arrival_ms": 157730.97492193148
+    },
+    {
+      "request_id": "search-L2-26120351-72",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-8314ad93ba518c1d344c8c2a",
+      "arrival_ms": 161103.57087686443
+    },
+    {
+      "request_id": "search-L2-26120351-73",
+      "task": "asr",
+      "profile_id": "librispeech-clean-8842-302203-0001",
+      "arrival_ms": 164581.00988809828
+    },
+    {
+      "request_id": "search-L2-26120351-74",
+      "task": "image",
+      "profile_id": "common-topimages-779-a0913616639ef7f1c98cb257a703fa1be8613bc3",
+      "arrival_ms": 165374.9502197311
+    },
+    {
+      "request_id": "search-L2-26120351-75",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-f085f5b950da60ad036093f2",
+      "arrival_ms": 170105.49940846267
+    },
+    {
+      "request_id": "search-L2-26120351-76",
+      "task": "asr",
+      "profile_id": "librispeech-clean-672-122797-0064",
+      "arrival_ms": 170863.51064470754
+    },
+    {
+      "request_id": "search-L2-26120351-77",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-786cfb17a2a9bf290e5a67ce",
+      "arrival_ms": 173434.11201608813
+    },
+    {
+      "request_id": "search-L2-26120351-78",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-518bba1a0ddb1ef3f3450b69",
+      "arrival_ms": 173944.66487120636
+    },
+    {
+      "request_id": "search-L2-26120351-79",
+      "task": "image",
+      "profile_id": "common-topimages-805-b5466f08e322ab13657d5a0857555a574bd213ad",
+      "arrival_ms": 176774.00377921
+    },
+    {
+      "request_id": "search-L2-26120351-80",
+      "task": "image",
+      "profile_id": "common-topimages-879-5bc9b7dc38c3b9d83106884553221d7b6d0a0e33",
+      "arrival_ms": 182002.93225562316
+    },
+    {
+      "request_id": "search-L2-26120351-81",
+      "task": "ocr",
+      "profile_id": "X51005719886",
+      "arrival_ms": 185458.39753572567
+    },
+    {
+      "request_id": "search-L2-26120351-82",
+      "task": "asr",
+      "profile_id": "librispeech-clean-672-122797-0064",
+      "arrival_ms": 186291.50790648998
+    },
+    {
+      "request_id": "search-L2-26120351-83",
+      "task": "image",
+      "profile_id": "common-topimages-879-5bc9b7dc38c3b9d83106884553221d7b6d0a0e33",
+      "arrival_ms": 187164.61143118472
+    },
+    {
+      "request_id": "search-L2-26120351-84",
+      "task": "ocr",
+      "profile_id": "X51007339112",
+      "arrival_ms": 187451.33938972192
+    },
+    {
+      "request_id": "search-L2-26120351-85",
+      "task": "ocr",
+      "profile_id": "X51006913054",
+      "arrival_ms": 192418.26287637386
+    },
+    {
+      "request_id": "search-L2-26120351-86",
+      "task": "ocr",
+      "profile_id": "X51007846286",
+      "arrival_ms": 197230.2581903505
+    },
+    {
+      "request_id": "search-L2-26120351-87",
+      "task": "image",
+      "profile_id": "common-topimages-130-e7bc45d68f13819a3178edfca0b9b21745719ce5",
+      "arrival_ms": 199727.8327936623
+    },
+    {
+      "request_id": "search-L2-26120351-88",
+      "task": "image",
+      "profile_id": "common-topimages-555-7d51564ab92e7fc04021aed082406f05716874e6",
+      "arrival_ms": 200454.603634901
+    },
+    {
+      "request_id": "search-L2-26120351-89",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-f085f5b950da60ad036093f2",
+      "arrival_ms": 200562.357577197
+    },
+    {
+      "request_id": "search-L2-26120351-90",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-31bfedbdfbc81089df511fec",
+      "arrival_ms": 202759.25821252205
+    },
+    {
+      "request_id": "search-L2-26120351-91",
+      "task": "image",
+      "profile_id": "common-topimages-604-579ecfaee42ccc800ae35a542a7fee9eb1853d1f",
+      "arrival_ms": 202949.0728954457
+    },
+    {
+      "request_id": "search-L2-26120351-92",
+      "task": "image",
+      "profile_id": "common-topimages-805-a8523811319d7da62165ad57eca6f086e37e8293",
+      "arrival_ms": 209647.63189486144
+    },
+    {
+      "request_id": "search-L2-26120351-93",
+      "task": "image",
+      "profile_id": "common-topimages-404-a3d780383166ec6b38e79b5e921ddfeeeb029d38",
+      "arrival_ms": 213333.1597357455
+    },
+    {
+      "request_id": "search-L2-26120351-94",
+      "task": "image",
+      "profile_id": "common-topimages-879-53ada5e998f4ff148302fbce98ac41a5dc3e09c0",
+      "arrival_ms": 214929.43804376913
+    },
+    {
+      "request_id": "search-L2-26120351-95",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-020140d2d0bfa918fb37308a",
+      "arrival_ms": 215382.46053555328
+    },
+    {
+      "request_id": "search-L2-26120351-96",
+      "task": "ocr",
+      "profile_id": "X51007846353",
+      "arrival_ms": 226226.1469824472
+    },
+    {
+      "request_id": "search-L2-26120351-97",
+      "task": "asr",
+      "profile_id": "librispeech-clean-5105-28240-0021",
+      "arrival_ms": 226424.19198109294
+    },
+    {
+      "request_id": "search-L2-26120351-98",
+      "task": "asr",
+      "profile_id": "librispeech-clean-672-122797-0064",
+      "arrival_ms": 226721.1017527913
+    },
+    {
+      "request_id": "search-L2-26120351-99",
+      "task": "image",
+      "profile_id": "common-topimages-555-a055c1413ce50f4d955ba35534e30fff4cff8949",
+      "arrival_ms": 230674.04193831407
+    },
+    {
+      "request_id": "search-L2-26120351-100",
+      "task": "ocr",
+      "profile_id": "X51006620414",
+      "arrival_ms": 231367.04142303203
+    },
+    {
+      "request_id": "search-L2-26120351-101",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-a7959e91e337a27228e1c078",
+      "arrival_ms": 235109.87641919678
+    },
+    {
+      "request_id": "search-L2-26120351-102",
+      "task": "ocr",
+      "profile_id": "X51007846353",
+      "arrival_ms": 236547.48377356
+    },
+    {
+      "request_id": "search-L2-26120351-103",
+      "task": "image",
+      "profile_id": "common-topimages-805-b5466f08e322ab13657d5a0857555a574bd213ad",
+      "arrival_ms": 236916.57265617428
+    },
+    {
+      "request_id": "search-L2-26120351-104",
+      "task": "ocr",
+      "profile_id": "X51007339650",
+      "arrival_ms": 237797.35413946243
+    },
+    {
+      "request_id": "search-L2-26120351-105",
+      "task": "ocr",
+      "profile_id": "X51007339157",
+      "arrival_ms": 239274.18062716455
+    },
+    {
+      "request_id": "search-L2-26120351-106",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-860f6c37465bd931efc71247",
+      "arrival_ms": 241815.33509958436
+    },
+    {
+      "request_id": "search-L2-26120351-107",
+      "task": "ocr",
+      "profile_id": "X51006913054",
+      "arrival_ms": 243112.7458464107
+    },
+    {
+      "request_id": "search-L2-26120351-108",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-020140d2d0bfa918fb37308a",
+      "arrival_ms": 250603.9505637262
+    },
+    {
+      "request_id": "search-L2-26120351-109",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-c839f6e57af5cf1a9d959c87",
+      "arrival_ms": 252572.63681167297
+    },
+    {
+      "request_id": "search-L2-26120351-110",
+      "task": "ocr",
+      "profile_id": "X51006913068",
+      "arrival_ms": 253458.6524716146
+    },
+    {
+      "request_id": "search-L2-26120351-111",
+      "task": "image",
+      "profile_id": "common-topimages-130-91580d8e775add71ee91bc06ea1513f7f8e4fed0",
+      "arrival_ms": 261642.3313950344
+    },
+    {
+      "request_id": "search-L2-26120351-112",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-c839f6e57af5cf1a9d959c87",
+      "arrival_ms": 264197.9638696877
+    },
+    {
+      "request_id": "search-L2-26120351-113",
+      "task": "image",
+      "profile_id": "common-topimages-604-8e96e913d515a5cada52f1c59439a84357463f7b",
+      "arrival_ms": 269864.14902611246
+    },
+    {
+      "request_id": "search-L2-26120351-114",
+      "task": "asr",
+      "profile_id": "librispeech-clean-2078-142845-0015",
+      "arrival_ms": 272076.99958254286
+    },
+    {
+      "request_id": "search-L2-26120351-115",
+      "task": "ocr",
+      "profile_id": "X51005746140",
+      "arrival_ms": 275351.8936661475
+    },
+    {
+      "request_id": "search-L2-26120351-116",
+      "task": "image",
+      "profile_id": "common-topimages-879-4db045de45f64519ae6cd41a6bd4a739ce16754a",
+      "arrival_ms": 275921.9267891862
+    },
+    {
+      "request_id": "search-L2-26120351-117",
+      "task": "asr",
+      "profile_id": "librispeech-clean-1284-134647-0000",
+      "arrival_ms": 278944.00705523015
+    },
+    {
+      "request_id": "search-L2-26120351-118",
+      "task": "ocr",
+      "profile_id": "X51007103578",
+      "arrival_ms": 283228.55755619874
+    },
+    {
+      "request_id": "search-L2-26120351-119",
+      "task": "ocr",
+      "profile_id": "X51007103578",
+      "arrival_ms": 293031.29035244545
+    },
+    {
+      "request_id": "search-L2-26120351-120",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-786cfb17a2a9bf290e5a67ce",
+      "arrival_ms": 294000.73728238366
+    },
+    {
+      "request_id": "search-L2-26120351-121",
+      "task": "image",
+      "profile_id": "common-topimages-404-c588115a44ba07e9b0d8df5e6dc9b7df88111d28",
+      "arrival_ms": 303490.36882384744
+    },
+    {
+      "request_id": "search-L2-26120351-122",
+      "task": "asr",
+      "profile_id": "librispeech-clean-6313-66129-0023",
+      "arrival_ms": 306445.7012526084
+    },
+    {
+      "request_id": "search-L2-26120351-123",
+      "task": "image",
+      "profile_id": "common-topimages-130-c5fcefccb90cb4a72231ebad21c0ae027b117150",
+      "arrival_ms": 307866.0393984507
+    },
+    {
+      "request_id": "search-L2-26120351-124",
+      "task": "asr",
+      "profile_id": "librispeech-clean-3570-5696-0005",
+      "arrival_ms": 309025.32194408
+    },
+    {
+      "request_id": "search-L2-26120351-125",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-020140d2d0bfa918fb37308a",
+      "arrival_ms": 312393.54722456774
+    },
+    {
+      "request_id": "search-L2-26120351-126",
+      "task": "image",
+      "profile_id": "common-topimages-130-6f7a0d6fbb4592e1ab8291f1282f3828f42960cc",
+      "arrival_ms": 312444.9644822508
+    },
+    {
+      "request_id": "search-L2-26120351-127",
+      "task": "asr",
+      "profile_id": "librispeech-clean-3000-15664-0019",
+      "arrival_ms": 314367.0092299537
+    },
+    {
+      "request_id": "search-L2-26120351-128",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-f085f5b950da60ad036093f2",
+      "arrival_ms": 314780.7644455273
+    },
+    {
+      "request_id": "search-L2-26120351-129",
+      "task": "asr",
+      "profile_id": "librispeech-clean-6313-66129-0023",
+      "arrival_ms": 318350.74116399605
+    },
+    {
+      "request_id": "search-L2-26120351-130",
+      "task": "ocr",
+      "profile_id": "X51007339650",
+      "arrival_ms": 319413.37367028015
+    },
+    {
+      "request_id": "search-L2-26120351-131",
+      "task": "image",
+      "profile_id": "common-topimages-954-c1c692a592c065f357ec0a30844782b675f593a2",
+      "arrival_ms": 320443.2357261301
+    },
+    {
+      "request_id": "search-L2-26120351-132",
+      "task": "image",
+      "profile_id": "common-topimages-953-3c20dda773ef007c48c97ade4e821ef5993136ed",
+      "arrival_ms": 322252.18131258106
+    },
+    {
+      "request_id": "search-L2-26120351-133",
+      "task": "asr",
+      "profile_id": "librispeech-clean-6319-64726-0003",
+      "arrival_ms": 322793.6293407074
+    },
+    {
+      "request_id": "search-L2-26120351-134",
+      "task": "asr",
+      "profile_id": "librispeech-clean-251-118436-0019",
+      "arrival_ms": 323569.77701652795
+    },
+    {
+      "request_id": "search-L2-26120351-135",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-0d8a82b009261e9e9241a0c9",
+      "arrival_ms": 323720.6252243478
+    },
+    {
+      "request_id": "search-L2-26120351-136",
+      "task": "ocr",
+      "profile_id": "X51005712039",
+      "arrival_ms": 327635.5838137118
+    },
+    {
+      "request_id": "search-L2-26120351-137",
+      "task": "image",
+      "profile_id": "common-topimages-340-a68f0ac57b93813de212b4576522977f484607e9",
+      "arrival_ms": 327735.3025187689
+    },
+    {
+      "request_id": "search-L2-26120351-138",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-e321b2b96931488d50d07187",
+      "arrival_ms": 328112.7003820278
+    },
+    {
+      "request_id": "search-L2-26120351-139",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-afea4097bb292f29337dfbae",
+      "arrival_ms": 330384.38168745994
+    },
+    {
+      "request_id": "search-L2-26120351-140",
+      "task": "ocr",
+      "profile_id": "X51006619780",
+      "arrival_ms": 331407.35654655285
+    },
+    {
+      "request_id": "search-L2-26120351-141",
+      "task": "asr",
+      "profile_id": "librispeech-clean-1221-135766-0012",
+      "arrival_ms": 331791.8116201071
+    },
+    {
+      "request_id": "search-L2-26120351-142",
+      "task": "image",
+      "profile_id": "common-topimages-555-a055c1413ce50f4d955ba35534e30fff4cff8949",
+      "arrival_ms": 332140.9923694205
+    },
+    {
+      "request_id": "search-L2-26120351-143",
+      "task": "ocr",
+      "profile_id": "X51006328919",
+      "arrival_ms": 333581.6381164003
+    },
+    {
+      "request_id": "search-L2-26120351-144",
+      "task": "image",
+      "profile_id": "common-topimages-130-6f7a0d6fbb4592e1ab8291f1282f3828f42960cc",
+      "arrival_ms": 334640.1689682127
+    },
+    {
+      "request_id": "search-L2-26120351-145",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-8314ad93ba518c1d344c8c2a",
+      "arrival_ms": 335538.8805727492
+    },
+    {
+      "request_id": "search-L2-26120351-146",
+      "task": "image",
+      "profile_id": "common-topimages-340-bd466466fc791567d73398db4483346cc0524897",
+      "arrival_ms": 338419.1228280586
+    },
+    {
+      "request_id": "search-L2-26120351-147",
+      "task": "image",
+      "profile_id": "common-topimages-953-6d1e537b42414e4558b3214d78df42c464c15708",
+      "arrival_ms": 340390.34386566014
+    },
+    {
+      "request_id": "search-L2-26120351-148",
+      "task": "image",
+      "profile_id": "common-topimages-879-4db045de45f64519ae6cd41a6bd4a739ce16754a",
+      "arrival_ms": 341788.23410440533
+    },
+    {
+      "request_id": "search-L2-26120351-149",
+      "task": "image",
+      "profile_id": "common-topimages-954-8356cdc3e54f18434d99e4b05fa76a998598e3fd",
+      "arrival_ms": 343317.4799376324
+    },
+    {
+      "request_id": "search-L2-26120351-150",
+      "task": "ocr",
+      "profile_id": "X51005568914",
+      "arrival_ms": 348482.55889198004
+    },
+    {
+      "request_id": "search-L2-26120351-151",
+      "task": "ocr",
+      "profile_id": "X51006328919",
+      "arrival_ms": 350443.25924133894
+    },
+    {
+      "request_id": "search-L2-26120351-152",
+      "task": "ocr",
+      "profile_id": "X51005746140",
+      "arrival_ms": 350704.0112112874
+    },
+    {
+      "request_id": "search-L2-26120351-153",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-1096ac22804b279e8c017782",
+      "arrival_ms": 351784.3458987875
+    },
+    {
+      "request_id": "search-L2-26120351-154",
+      "task": "asr",
+      "profile_id": "librispeech-clean-3000-15664-0019",
+      "arrival_ms": 352247.34375850594
+    },
+    {
+      "request_id": "search-L2-26120351-155",
+      "task": "image",
+      "profile_id": "common-topimages-779-924e9bce6937be1d1f60cd1ce2fac7af713e1d67",
+      "arrival_ms": 352341.7201461092
+    },
+    {
+      "request_id": "search-L2-26120351-156",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-ca3ea9f7d51171bb033cf6f9",
+      "arrival_ms": 354271.6722398779
+    },
+    {
+      "request_id": "search-L2-26120351-157",
+      "task": "asr",
+      "profile_id": "librispeech-clean-2078-142845-0015",
+      "arrival_ms": 358696.3925596446
+    },
+    {
+      "request_id": "search-L2-26120351-158",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-020140d2d0bfa918fb37308a",
+      "arrival_ms": 359225.7059996408
+    },
+    {
+      "request_id": "search-L2-26120351-159",
+      "task": "asr",
+      "profile_id": "librispeech-clean-1284-134647-0000",
+      "arrival_ms": 366129.31451083336
+    },
+    {
+      "request_id": "search-L2-26120351-160",
+      "task": "asr",
+      "profile_id": "librispeech-clean-2078-142845-0015",
+      "arrival_ms": 366702.21458268526
+    },
+    {
+      "request_id": "search-L2-26120351-161",
+      "task": "image",
+      "profile_id": "common-topimages-879-6360567282bc61b93da3a4d2f5691effb682170d",
+      "arrival_ms": 366797.69285981817
+    },
+    {
+      "request_id": "search-L2-26120351-162",
+      "task": "asr",
+      "profile_id": "librispeech-clean-1284-134647-0000",
+      "arrival_ms": 367433.43228148884
+    },
+    {
+      "request_id": "search-L2-26120351-163",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-8314ad93ba518c1d344c8c2a",
+      "arrival_ms": 371137.9421844367
+    },
+    {
+      "request_id": "search-L2-26120351-164",
+      "task": "ocr",
+      "profile_id": "X51007846353",
+      "arrival_ms": 375709.1984540717
+    },
+    {
+      "request_id": "search-L2-26120351-165",
+      "task": "asr",
+      "profile_id": "librispeech-clean-8842-302203-0001",
+      "arrival_ms": 376460.2296756112
+    },
+    {
+      "request_id": "search-L2-26120351-166",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-88176e46600113ec0b658387",
+      "arrival_ms": 377479.3117244141
+    },
+    {
+      "request_id": "search-L2-26120351-167",
+      "task": "image",
+      "profile_id": "common-topimages-555-615ade9fb8557bd9f340b25ea765d070c346a620",
+      "arrival_ms": 380998.71731784375
+    },
+    {
+      "request_id": "search-L2-26120351-168",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-f085f5b950da60ad036093f2",
+      "arrival_ms": 383845.73201924993
+    },
+    {
+      "request_id": "search-L2-26120351-169",
+      "task": "image",
+      "profile_id": "common-topimages-954-6444840351775750672eedcb2b32428622a9621b",
+      "arrival_ms": 384093.7399557459
+    },
+    {
+      "request_id": "search-L2-26120351-170",
+      "task": "image",
+      "profile_id": "common-topimages-779-924e9bce6937be1d1f60cd1ce2fac7af713e1d67",
+      "arrival_ms": 387291.07859766623
+    },
+    {
+      "request_id": "search-L2-26120351-171",
+      "task": "ocr",
+      "profile_id": "X51005746140",
+      "arrival_ms": 388762.3187302475
+    },
+    {
+      "request_id": "search-L2-26120351-172",
+      "task": "asr",
+      "profile_id": "librispeech-clean-8842-302203-0001",
+      "arrival_ms": 389177.32684632856
+    },
+    {
+      "request_id": "search-L2-26120351-173",
+      "task": "asr",
+      "profile_id": "librispeech-clean-1221-135766-0012",
+      "arrival_ms": 394453.64040863514
+    },
+    {
+      "request_id": "search-L2-26120351-174",
+      "task": "image",
+      "profile_id": "common-topimages-953-8dc1677a36f7696e43a664d5b590b0cb3624ebcc",
+      "arrival_ms": 396328.94083173916
+    },
+    {
+      "request_id": "search-L2-26120351-175",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-518bba1a0ddb1ef3f3450b69",
+      "arrival_ms": 397194.82726612664
+    },
+    {
+      "request_id": "search-L2-26120351-176",
+      "task": "ocr",
+      "profile_id": "X51005712039",
+      "arrival_ms": 398624.0197303904
+    },
+    {
+      "request_id": "search-L2-26120351-177",
+      "task": "image",
+      "profile_id": "common-topimages-779-7f66212a159ba5b3f48adfdfefd4a3ed39946978",
+      "arrival_ms": 399648.1977904627
+    },
+    {
+      "request_id": "search-L2-26120351-178",
+      "task": "ocr",
+      "profile_id": "X51005568898",
+      "arrival_ms": 400844.1036046234
+    },
+    {
+      "request_id": "search-L2-26120351-179",
+      "task": "asr",
+      "profile_id": "librispeech-clean-2300-131720-0024",
+      "arrival_ms": 408131.26393461885
+    },
+    {
+      "request_id": "search-L2-26120351-180",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-e321b2b96931488d50d07187",
+      "arrival_ms": 408605.5860432038
+    },
+    {
+      "request_id": "search-L2-26120351-181",
+      "task": "image",
+      "profile_id": "common-topimages-953-8dc1677a36f7696e43a664d5b590b0cb3624ebcc",
+      "arrival_ms": 408926.6350718384
+    },
+    {
+      "request_id": "search-L2-26120351-182",
+      "task": "asr",
+      "profile_id": "librispeech-clean-1284-134647-0000",
+      "arrival_ms": 416999.0135364133
+    },
+    {
+      "request_id": "search-L2-26120351-183",
+      "task": "ocr",
+      "profile_id": "X51007103578",
+      "arrival_ms": 418014.0609013496
+    },
+    {
+      "request_id": "search-L2-26120351-184",
+      "task": "ocr",
+      "profile_id": "X51005568898",
+      "arrival_ms": 422021.0554306343
+    },
+    {
+      "request_id": "search-L2-26120351-185",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-c839f6e57af5cf1a9d959c87",
+      "arrival_ms": 425299.8341435187
+    },
+    {
+      "request_id": "search-L2-26120351-186",
+      "task": "asr",
+      "profile_id": "librispeech-clean-1221-135766-0012",
+      "arrival_ms": 428346.7822471055
+    },
+    {
+      "request_id": "search-L2-26120351-187",
+      "task": "ocr",
+      "profile_id": "X51005712039",
+      "arrival_ms": 429682.2266039616
+    },
+    {
+      "request_id": "search-L2-26120351-188",
+      "task": "image",
+      "profile_id": "common-topimages-879-53ada5e998f4ff148302fbce98ac41a5dc3e09c0",
+      "arrival_ms": 430915.6184357623
+    },
+    {
+      "request_id": "search-L2-26120351-189",
+      "task": "asr",
+      "profile_id": "librispeech-clean-6313-66129-0023",
+      "arrival_ms": 434824.7981031703
+    },
+    {
+      "request_id": "search-L2-26120351-190",
+      "task": "ocr",
+      "profile_id": "X51007339650",
+      "arrival_ms": 438806.89770595334
+    },
+    {
+      "request_id": "search-L2-26120351-191",
+      "task": "asr",
+      "profile_id": "librispeech-clean-1284-134647-0000",
+      "arrival_ms": 443587.8796573732
+    },
+    {
+      "request_id": "search-L2-26120351-192",
+      "task": "ocr",
+      "profile_id": "X51005568914",
+      "arrival_ms": 445274.6622004599
+    },
+    {
+      "request_id": "search-L2-26120351-193",
+      "task": "asr",
+      "profile_id": "librispeech-clean-8842-302203-0001",
+      "arrival_ms": 447954.47630744544
+    },
+    {
+      "request_id": "search-L2-26120351-194",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-860f6c37465bd931efc71247",
+      "arrival_ms": 448406.83287277207
+    },
+    {
+      "request_id": "search-L2-26120351-195",
+      "task": "ocr",
+      "profile_id": "X51007339112",
+      "arrival_ms": 452623.155503472
+    },
+    {
+      "request_id": "search-L2-26120351-196",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-afea4097bb292f29337dfbae",
+      "arrival_ms": 459105.3936790364
+    },
+    {
+      "request_id": "search-L2-26120351-197",
+      "task": "ocr",
+      "profile_id": "X51005719886",
+      "arrival_ms": 459365.1010013429
+    },
+    {
+      "request_id": "search-L2-26120351-198",
+      "task": "image",
+      "profile_id": "common-topimages-340-c90306b60cf4200dc415fa3387dc6c2b2ea619c4",
+      "arrival_ms": 459786.1962686684
+    },
+    {
+      "request_id": "search-L2-26120351-199",
+      "task": "image",
+      "profile_id": "common-topimages-130-91580d8e775add71ee91bc06ea1513f7f8e4fed0",
+      "arrival_ms": 459788.7913336076
+    },
+    {
+      "request_id": "search-L2-26120351-200",
+      "task": "ocr",
+      "profile_id": "X51006328919",
+      "arrival_ms": 464148.9194716104
+    },
+    {
+      "request_id": "search-L2-26120351-201",
+      "task": "asr",
+      "profile_id": "librispeech-clean-6829-68771-0016",
+      "arrival_ms": 471460.8459745814
+    },
+    {
+      "request_id": "search-L2-26120351-202",
+      "task": "ocr",
+      "profile_id": "X51007339112",
+      "arrival_ms": 473688.1023852022
+    },
+    {
+      "request_id": "search-L2-26120351-203",
+      "task": "asr",
+      "profile_id": "librispeech-clean-672-122797-0064",
+      "arrival_ms": 474394.8708167498
+    },
+    {
+      "request_id": "search-L2-26120351-204",
+      "task": "ocr",
+      "profile_id": "X51007339650",
+      "arrival_ms": 478579.0941297617
+    },
+    {
+      "request_id": "search-L2-26120351-205",
+      "task": "ocr",
+      "profile_id": "X51007846286",
+      "arrival_ms": 486201.2070535511
+    },
+    {
+      "request_id": "search-L2-26120351-206",
+      "task": "ocr",
+      "profile_id": "X51006913054",
+      "arrival_ms": 486288.6117617317
+    },
+    {
+      "request_id": "search-L2-26120351-207",
+      "task": "asr",
+      "profile_id": "librispeech-clean-3000-15664-0019",
+      "arrival_ms": 486894.03778627474
+    },
+    {
+      "request_id": "search-L2-26120351-208",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-e321b2b96931488d50d07187",
+      "arrival_ms": 488187.51062001154
+    },
+    {
+      "request_id": "search-L2-26120351-209",
+      "task": "asr",
+      "profile_id": "librispeech-clean-672-122797-0064",
+      "arrival_ms": 492141.3926485457
+    },
+    {
+      "request_id": "search-L2-26120351-210",
+      "task": "asr",
+      "profile_id": "librispeech-clean-2300-131720-0024",
+      "arrival_ms": 494586.894675402
+    },
+    {
+      "request_id": "search-L2-26120351-211",
+      "task": "ocr",
+      "profile_id": "X51006620414",
+      "arrival_ms": 495612.0870433072
+    },
+    {
+      "request_id": "search-L2-26120351-212",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-e321b2b96931488d50d07187",
+      "arrival_ms": 501258.9457170138
+    },
+    {
+      "request_id": "search-L2-26120351-213",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-860f6c37465bd931efc71247",
+      "arrival_ms": 502080.8096301178
+    },
+    {
+      "request_id": "search-L2-26120351-214",
+      "task": "image",
+      "profile_id": "common-topimages-879-6360567282bc61b93da3a4d2f5691effb682170d",
+      "arrival_ms": 502831.81426194246
+    },
+    {
+      "request_id": "search-L2-26120351-215",
+      "task": "asr",
+      "profile_id": "librispeech-clean-6829-68771-0016",
+      "arrival_ms": 505871.0107784
+    },
+    {
+      "request_id": "search-L2-26120351-216",
+      "task": "ocr",
+      "profile_id": "X51006619780",
+      "arrival_ms": 509819.9964274766
+    },
+    {
+      "request_id": "search-L2-26120351-217",
+      "task": "image",
+      "profile_id": "common-topimages-805-87ffd29e517e079692b446f4e12c09217addd79c",
+      "arrival_ms": 515568.11341855145
+    },
+    {
+      "request_id": "search-L2-26120351-218",
+      "task": "asr",
+      "profile_id": "librispeech-clean-672-122797-0064",
+      "arrival_ms": 520287.1086252454
+    },
+    {
+      "request_id": "search-L2-26120351-219",
+      "task": "asr",
+      "profile_id": "librispeech-clean-672-122797-0064",
+      "arrival_ms": 525183.6726489732
+    },
+    {
+      "request_id": "search-L2-26120351-220",
+      "task": "image",
+      "profile_id": "common-topimages-805-850a1082a0e8ba58952d4ea8603c437217c118e1",
+      "arrival_ms": 525544.4998451901
+    },
+    {
+      "request_id": "search-L2-26120351-221",
+      "task": "ocr",
+      "profile_id": "X51007339650",
+      "arrival_ms": 525719.377524873
+    },
+    {
+      "request_id": "search-L2-26120351-222",
+      "task": "asr",
+      "profile_id": "librispeech-clean-2300-131720-0024",
+      "arrival_ms": 535055.7941072382
+    },
+    {
+      "request_id": "search-L2-26120351-223",
+      "task": "ocr",
+      "profile_id": "X51005568914",
+      "arrival_ms": 537698.8607038546
+    },
+    {
+      "request_id": "search-L2-26120351-224",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-1096ac22804b279e8c017782",
+      "arrival_ms": 542742.4228924442
+    },
+    {
+      "request_id": "search-L2-26120351-225",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-020140d2d0bfa918fb37308a",
+      "arrival_ms": 543359.4839540633
+    },
+    {
+      "request_id": "search-L2-26120351-226",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-860f6c37465bd931efc71247",
+      "arrival_ms": 545738.10942757
+    },
+    {
+      "request_id": "search-L2-26120351-227",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-8314ad93ba518c1d344c8c2a",
+      "arrival_ms": 546035.4488817595
+    },
+    {
+      "request_id": "search-L2-26120351-228",
+      "task": "image",
+      "profile_id": "common-topimages-604-579ecfaee42ccc800ae35a542a7fee9eb1853d1f",
+      "arrival_ms": 546431.1879585425
+    },
+    {
+      "request_id": "search-L2-26120351-229",
+      "task": "asr",
+      "profile_id": "librispeech-clean-6829-68771-0016",
+      "arrival_ms": 550060.552877326
+    },
+    {
+      "request_id": "search-L2-26120351-230",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-c839f6e57af5cf1a9d959c87",
+      "arrival_ms": 552877.8529050872
+    },
+    {
+      "request_id": "search-L2-26120351-231",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-1096ac22804b279e8c017782",
+      "arrival_ms": 554324.6980660796
+    },
+    {
+      "request_id": "search-L2-26120351-232",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-860f6c37465bd931efc71247",
+      "arrival_ms": 557798.5649307488
+    },
+    {
+      "request_id": "search-L2-26120351-233",
+      "task": "ocr",
+      "profile_id": "X51006913068",
+      "arrival_ms": 569040.3264806452
+    },
+    {
+      "request_id": "search-L2-26120351-234",
+      "task": "ocr",
+      "profile_id": "X51006620414",
+      "arrival_ms": 569121.6772965337
+    },
+    {
+      "request_id": "search-L2-26120351-235",
+      "task": "image",
+      "profile_id": "common-topimages-879-7c8348940e612ffed82d6d0474d23fdff3f5ce8d",
+      "arrival_ms": 570022.6434071448
+    },
+    {
+      "request_id": "search-L2-26120351-236",
+      "task": "image",
+      "profile_id": "common-topimages-604-579ecfaee42ccc800ae35a542a7fee9eb1853d1f",
+      "arrival_ms": 573041.0835944976
+    },
+    {
+      "request_id": "search-L2-26120351-237",
+      "task": "asr",
+      "profile_id": "librispeech-clean-1284-134647-0000",
+      "arrival_ms": 573580.876285856
+    },
+    {
+      "request_id": "search-L2-26120351-238",
+      "task": "asr",
+      "profile_id": "librispeech-clean-6319-64726-0003",
+      "arrival_ms": 574652.1391627393
+    },
+    {
+      "request_id": "search-L2-26120351-239",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-860f6c37465bd931efc71247",
+      "arrival_ms": 574719.7308168384
+    },
+    {
+      "request_id": "search-L2-26120351-240",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-020140d2d0bfa918fb37308a",
+      "arrival_ms": 578235.8566452194
+    },
+    {
+      "request_id": "search-L2-26120351-241",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-1096ac22804b279e8c017782",
+      "arrival_ms": 579346.0936083465
+    },
+    {
+      "request_id": "search-L2-26120351-242",
+      "task": "ocr",
+      "profile_id": "X51007846353",
+      "arrival_ms": 582496.0335267932
+    },
+    {
+      "request_id": "search-L2-26120351-243",
+      "task": "asr",
+      "profile_id": "librispeech-clean-6319-64726-0003",
+      "arrival_ms": 583415.0937291158
+    },
+    {
+      "request_id": "search-L2-26120351-244",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-a7959e91e337a27228e1c078",
+      "arrival_ms": 583910.7571450043
+    },
+    {
+      "request_id": "search-L2-26120351-245",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-88176e46600113ec0b658387",
+      "arrival_ms": 584609.0239758216
+    },
+    {
+      "request_id": "search-L2-26120351-246",
+      "task": "ocr",
+      "profile_id": "X51005568898",
+      "arrival_ms": 584885.3737091941
+    },
+    {
+      "request_id": "search-L2-26120351-247",
+      "task": "asr",
+      "profile_id": "librispeech-clean-4446-2273-0009",
+      "arrival_ms": 586156.9808119099
+    },
+    {
+      "request_id": "search-L2-26120351-248",
+      "task": "image",
+      "profile_id": "common-topimages-340-a68f0ac57b93813de212b4576522977f484607e9",
+      "arrival_ms": 589861.6466132883
+    },
+    {
+      "request_id": "search-L2-26120351-249",
+      "task": "ocr",
+      "profile_id": "X51005746140",
+      "arrival_ms": 590350.7995631064
+    },
+    {
+      "request_id": "search-L2-26120351-250",
+      "task": "image",
+      "profile_id": "common-topimages-879-6360567282bc61b93da3a4d2f5691effb682170d",
+      "arrival_ms": 593650.9682084523
+    },
+    {
+      "request_id": "search-L2-26120351-251",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-c839f6e57af5cf1a9d959c87",
+      "arrival_ms": 593999.4200959203
+    },
+    {
+      "request_id": "search-L2-26120351-252",
+      "task": "ocr",
+      "profile_id": "X51005746140",
+      "arrival_ms": 605784.2731939565
+    },
+    {
+      "request_id": "search-L2-26120351-253",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-0d8a82b009261e9e9241a0c9",
+      "arrival_ms": 607167.1382764151
+    },
+    {
+      "request_id": "search-L2-26120351-254",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-f085f5b950da60ad036093f2",
+      "arrival_ms": 607527.9637481812
+    },
+    {
+      "request_id": "search-L2-26120351-255",
+      "task": "ocr",
+      "profile_id": "X51007103578",
+      "arrival_ms": 614105.7723888675
+    },
+    {
+      "request_id": "search-L2-26120351-256",
+      "task": "ocr",
+      "profile_id": "X51007103578",
+      "arrival_ms": 615389.0511243015
+    },
+    {
+      "request_id": "search-L2-26120351-257",
+      "task": "image",
+      "profile_id": "common-topimages-604-579ecfaee42ccc800ae35a542a7fee9eb1853d1f",
+      "arrival_ms": 617165.4398335627
+    },
+    {
+      "request_id": "search-L2-26120351-258",
+      "task": "asr",
+      "profile_id": "librispeech-clean-251-118436-0019",
+      "arrival_ms": 617246.8041015859
+    },
+    {
+      "request_id": "search-L2-26120351-259",
+      "task": "image",
+      "profile_id": "common-topimages-879-5bc9b7dc38c3b9d83106884553221d7b6d0a0e33",
+      "arrival_ms": 618334.8095361418
+    },
+    {
+      "request_id": "search-L2-26120351-260",
+      "task": "ocr",
+      "profile_id": "X51007339650",
+      "arrival_ms": 619413.4983999387
+    },
+    {
+      "request_id": "search-L2-26120351-261",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-c839f6e57af5cf1a9d959c87",
+      "arrival_ms": 622878.6419748793
+    },
+    {
+      "request_id": "search-L2-26120351-262",
+      "task": "image",
+      "profile_id": "common-topimages-954-6444840351775750672eedcb2b32428622a9621b",
+      "arrival_ms": 624133.0048061011
+    },
+    {
+      "request_id": "search-L2-26120351-263",
+      "task": "ocr",
+      "profile_id": "X51005719886",
+      "arrival_ms": 625260.8189562396
+    },
+    {
+      "request_id": "search-L2-26120351-264",
+      "task": "ocr",
+      "profile_id": "X51007339650",
+      "arrival_ms": 625620.0598234219
+    },
+    {
+      "request_id": "search-L2-26120351-265",
+      "task": "asr",
+      "profile_id": "librispeech-clean-672-122797-0064",
+      "arrival_ms": 627647.618075152
+    },
+    {
+      "request_id": "search-L2-26120351-266",
+      "task": "ocr",
+      "profile_id": "X51005746140",
+      "arrival_ms": 628016.9506230728
+    },
+    {
+      "request_id": "search-L2-26120351-267",
+      "task": "asr",
+      "profile_id": "librispeech-clean-7127-75946-0000",
+      "arrival_ms": 629397.066699859
+    },
+    {
+      "request_id": "search-L2-26120351-268",
+      "task": "ocr",
+      "profile_id": "X51005568914",
+      "arrival_ms": 631799.7020953222
+    },
+    {
+      "request_id": "search-L2-26120351-269",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-8314ad93ba518c1d344c8c2a",
+      "arrival_ms": 632177.8729282847
+    },
+    {
+      "request_id": "search-L2-26120351-270",
+      "task": "image",
+      "profile_id": "common-topimages-340-c90306b60cf4200dc415fa3387dc6c2b2ea619c4",
+      "arrival_ms": 633813.6301058907
+    },
+    {
+      "request_id": "search-L2-26120351-271",
+      "task": "asr",
+      "profile_id": "librispeech-clean-5105-28240-0017",
+      "arrival_ms": 634656.1317634018
+    },
+    {
+      "request_id": "search-L2-26120351-272",
+      "task": "asr",
+      "profile_id": "librispeech-clean-2300-131720-0024",
+      "arrival_ms": 636770.8302896481
+    },
+    {
+      "request_id": "search-L2-26120351-273",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-31bfedbdfbc81089df511fec",
+      "arrival_ms": 640038.2390133612
+    },
+    {
+      "request_id": "search-L2-26120351-274",
+      "task": "ocr",
+      "profile_id": "X51007339650",
+      "arrival_ms": 642045.3604443519
+    },
+    {
+      "request_id": "search-L2-26120351-275",
+      "task": "ocr",
+      "profile_id": "X51005568898",
+      "arrival_ms": 647368.163880357
+    },
+    {
+      "request_id": "search-L2-26120351-276",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-860f6c37465bd931efc71247",
+      "arrival_ms": 653469.1555155372
+    },
+    {
+      "request_id": "search-L2-26120351-277",
+      "task": "ocr",
+      "profile_id": "X51005712039",
+      "arrival_ms": 662089.54368319
+    },
+    {
+      "request_id": "search-L2-26120351-278",
+      "task": "asr",
+      "profile_id": "librispeech-clean-3570-5696-0005",
+      "arrival_ms": 664324.5704965369
+    },
+    {
+      "request_id": "search-L2-26120351-279",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-8314ad93ba518c1d344c8c2a",
+      "arrival_ms": 664702.9968448973
+    },
+    {
+      "request_id": "search-L2-26120351-280",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-1096ac22804b279e8c017782",
+      "arrival_ms": 668675.7039635658
+    },
+    {
+      "request_id": "search-L2-26120351-281",
+      "task": "image",
+      "profile_id": "common-topimages-879-4db045de45f64519ae6cd41a6bd4a739ce16754a",
+      "arrival_ms": 669792.0983173721
+    },
+    {
+      "request_id": "search-L2-26120351-282",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-739fbf343a62b73fb8d1dfd3",
+      "arrival_ms": 670132.0440580609
+    },
+    {
+      "request_id": "search-L2-26120351-283",
+      "task": "image",
+      "profile_id": "common-topimages-805-70b060a288599a6bf95c379660928edd0119b4e8",
+      "arrival_ms": 671342.1934999906
+    },
+    {
+      "request_id": "search-L2-26120351-284",
+      "task": "ocr",
+      "profile_id": "X51006913068",
+      "arrival_ms": 676665.1038916889
+    },
+    {
+      "request_id": "search-L2-26120351-285",
+      "task": "asr",
+      "profile_id": "librispeech-clean-6829-68771-0016",
+      "arrival_ms": 685368.0755588786
+    },
+    {
+      "request_id": "search-L2-26120351-286",
+      "task": "asr",
+      "profile_id": "librispeech-clean-5105-28240-0021",
+      "arrival_ms": 687697.2110198787
+    },
+    {
+      "request_id": "search-L2-26120351-287",
+      "task": "ocr",
+      "profile_id": "X51007339157",
+      "arrival_ms": 687837.7007195048
+    },
+    {
+      "request_id": "search-L2-26120351-288",
+      "task": "asr",
+      "profile_id": "librispeech-clean-3000-15664-0019",
+      "arrival_ms": 688522.2052732238
+    },
+    {
+      "request_id": "search-L2-26120351-289",
+      "task": "image",
+      "profile_id": "common-topimages-604-58bba5a3457192234b6797f78b74358345ebd822",
+      "arrival_ms": 688809.9727564999
+    },
+    {
+      "request_id": "search-L2-26120351-290",
+      "task": "image",
+      "profile_id": "common-topimages-805-70b060a288599a6bf95c379660928edd0119b4e8",
+      "arrival_ms": 691041.798593799
+    },
+    {
+      "request_id": "search-L2-26120351-291",
+      "task": "image",
+      "profile_id": "common-topimages-404-a3d780383166ec6b38e79b5e921ddfeeeb029d38",
+      "arrival_ms": 691112.2373641371
+    },
+    {
+      "request_id": "search-L2-26120351-292",
+      "task": "ocr",
+      "profile_id": "X51007846353",
+      "arrival_ms": 692638.5186757095
+    },
+    {
+      "request_id": "search-L2-26120351-293",
+      "task": "ocr",
+      "profile_id": "X51007339650",
+      "arrival_ms": 692878.0824367472
+    },
+    {
+      "request_id": "search-L2-26120351-294",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-1096ac22804b279e8c017782",
+      "arrival_ms": 696402.7415887585
+    },
+    {
+      "request_id": "search-L2-26120351-295",
+      "task": "asr",
+      "profile_id": "librispeech-clean-2078-142845-0015",
+      "arrival_ms": 696683.5535984185
+    },
+    {
+      "request_id": "search-L2-26120351-296",
+      "task": "image",
+      "profile_id": "common-topimages-879-5bc9b7dc38c3b9d83106884553221d7b6d0a0e33",
+      "arrival_ms": 704436.6417059455
+    },
+    {
+      "request_id": "search-L2-26120351-297",
+      "task": "asr",
+      "profile_id": "librispeech-clean-3570-5696-0005",
+      "arrival_ms": 706316.673043397
+    },
+    {
+      "request_id": "search-L2-26120351-298",
+      "task": "ocr",
+      "profile_id": "X51006913054",
+      "arrival_ms": 710545.739591199
+    },
+    {
+      "request_id": "search-L2-26120351-299",
+      "task": "image",
+      "profile_id": "common-topimages-805-70b060a288599a6bf95c379660928edd0119b4e8",
+      "arrival_ms": 711173.948831499
+    },
+    {
+      "request_id": "search-L2-26120351-300",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-88176e46600113ec0b658387",
+      "arrival_ms": 711656.1041166661
+    },
+    {
+      "request_id": "search-L2-26120351-301",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-0d8a82b009261e9e9241a0c9",
+      "arrival_ms": 712836.723705145
+    },
+    {
+      "request_id": "search-L2-26120351-302",
+      "task": "asr",
+      "profile_id": "librispeech-clean-6319-64726-0003",
+      "arrival_ms": 713115.3931724887
+    },
+    {
+      "request_id": "search-L2-26120351-303",
+      "task": "image",
+      "profile_id": "common-topimages-779-924e9bce6937be1d1f60cd1ce2fac7af713e1d67",
+      "arrival_ms": 713753.6763374171
+    },
+    {
+      "request_id": "search-L2-26120351-304",
+      "task": "asr",
+      "profile_id": "librispeech-clean-3000-15664-0019",
+      "arrival_ms": 714110.9609791113
+    },
+    {
+      "request_id": "search-L2-26120351-305",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-0d8a82b009261e9e9241a0c9",
+      "arrival_ms": 715193.1696653252
+    },
+    {
+      "request_id": "search-L2-26120351-306",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-020140d2d0bfa918fb37308a",
+      "arrival_ms": 718716.1920535966
+    },
+    {
+      "request_id": "search-L2-26120351-307",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-860f6c37465bd931efc71247",
+      "arrival_ms": 720410.6748559843
+    },
+    {
+      "request_id": "search-L2-26120351-308",
+      "task": "asr",
+      "profile_id": "librispeech-clean-3000-15664-0019",
+      "arrival_ms": 722051.5694407799
+    },
+    {
+      "request_id": "search-L2-26120351-309",
+      "task": "image",
+      "profile_id": "common-topimages-404-bb1f15c684a9fe2a212bf842a24b05827916cc18",
+      "arrival_ms": 724277.9909579353
+    },
+    {
+      "request_id": "search-L2-26120351-310",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-88176e46600113ec0b658387",
+      "arrival_ms": 726538.9443197569
+    },
+    {
+      "request_id": "search-L2-26120351-311",
+      "task": "image",
+      "profile_id": "common-topimages-879-7c8348940e612ffed82d6d0474d23fdff3f5ce8d",
+      "arrival_ms": 728669.1903817006
+    },
+    {
+      "request_id": "search-L2-26120351-312",
+      "task": "image",
+      "profile_id": "common-topimages-404-bb1f15c684a9fe2a212bf842a24b05827916cc18",
+      "arrival_ms": 736843.562036515
+    },
+    {
+      "request_id": "search-L2-26120351-313",
+      "task": "ocr",
+      "profile_id": "X51005746140",
+      "arrival_ms": 737315.1353246996
+    },
+    {
+      "request_id": "search-L2-26120351-314",
+      "task": "asr",
+      "profile_id": "librispeech-clean-251-118436-0019",
+      "arrival_ms": 739853.8429781507
+    },
+    {
+      "request_id": "search-L2-26120351-315",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-31bfedbdfbc81089df511fec",
+      "arrival_ms": 740752.7615822603
+    },
+    {
+      "request_id": "search-L2-26120351-316",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-a7959e91e337a27228e1c078",
+      "arrival_ms": 741222.1253293224
+    },
+    {
+      "request_id": "search-L2-26120351-317",
+      "task": "image",
+      "profile_id": "common-topimages-953-4812253f84d7cc6f2a51fdd5ac323578c1585e0d",
+      "arrival_ms": 742829.3140135756
+    },
+    {
+      "request_id": "search-L2-26120351-318",
+      "task": "ocr",
+      "profile_id": "X51005719886",
+      "arrival_ms": 744516.0893494383
+    },
+    {
+      "request_id": "search-L2-26120351-319",
+      "task": "asr",
+      "profile_id": "librispeech-clean-1221-135766-0012",
+      "arrival_ms": 747166.7479915005
+    },
+    {
+      "request_id": "search-L2-26120351-320",
+      "task": "ocr",
+      "profile_id": "X51005568898",
+      "arrival_ms": 749069.4201458101
+    },
+    {
+      "request_id": "search-L2-26120351-321",
+      "task": "ocr",
+      "profile_id": "X51007339157",
+      "arrival_ms": 749154.4538876171
+    },
+    {
+      "request_id": "search-L2-26120351-322",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-0d8a82b009261e9e9241a0c9",
+      "arrival_ms": 756184.4458162088
+    },
+    {
+      "request_id": "search-L2-26120351-323",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-786cfb17a2a9bf290e5a67ce",
+      "arrival_ms": 761045.6560702081
+    },
+    {
+      "request_id": "search-L2-26120351-324",
+      "task": "asr",
+      "profile_id": "librispeech-clean-7127-75946-0000",
+      "arrival_ms": 762060.1899839868
+    },
+    {
+      "request_id": "search-L2-26120351-325",
+      "task": "ocr",
+      "profile_id": "X51005719886",
+      "arrival_ms": 764757.4731509624
+    },
+    {
+      "request_id": "search-L2-26120351-326",
+      "task": "image",
+      "profile_id": "common-topimages-130-91580d8e775add71ee91bc06ea1513f7f8e4fed0",
+      "arrival_ms": 765004.6713366818
+    },
+    {
+      "request_id": "search-L2-26120351-327",
+      "task": "ocr",
+      "profile_id": "X51005746140",
+      "arrival_ms": 768301.4604755064
+    },
+    {
+      "request_id": "search-L2-26120351-328",
+      "task": "ocr",
+      "profile_id": "X51005719886",
+      "arrival_ms": 769132.767337488
+    },
+    {
+      "request_id": "search-L2-26120351-329",
+      "task": "asr",
+      "profile_id": "librispeech-clean-1284-134647-0000",
+      "arrival_ms": 772085.6392827999
+    },
+    {
+      "request_id": "search-L2-26120351-330",
+      "task": "asr",
+      "profile_id": "librispeech-clean-3570-5696-0005",
+      "arrival_ms": 772558.3204927259
+    },
+    {
+      "request_id": "search-L2-26120351-331",
+      "task": "ocr",
+      "profile_id": "X51005746140",
+      "arrival_ms": 773410.6332755337
+    },
+    {
+      "request_id": "search-L2-26120351-332",
+      "task": "ocr",
+      "profile_id": "X51006620414",
+      "arrival_ms": 774776.4824513273
+    },
+    {
+      "request_id": "search-L2-26120351-333",
+      "task": "image",
+      "profile_id": "common-topimages-805-70b060a288599a6bf95c379660928edd0119b4e8",
+      "arrival_ms": 775238.3796771689
+    },
+    {
+      "request_id": "search-L2-26120351-334",
+      "task": "asr",
+      "profile_id": "librispeech-clean-6313-66129-0023",
+      "arrival_ms": 777150.4375027855
+    },
+    {
+      "request_id": "search-L2-26120351-335",
+      "task": "asr",
+      "profile_id": "librispeech-clean-1284-134647-0000",
+      "arrival_ms": 777189.1415162962
+    },
+    {
+      "request_id": "search-L2-26120351-336",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-518bba1a0ddb1ef3f3450b69",
+      "arrival_ms": 779878.0917595251
+    },
+    {
+      "request_id": "search-L2-26120351-337",
+      "task": "image",
+      "profile_id": "common-topimages-130-6f7a0d6fbb4592e1ab8291f1282f3828f42960cc",
+      "arrival_ms": 783280.1549488471
+    },
+    {
+      "request_id": "search-L2-26120351-338",
+      "task": "ocr",
+      "profile_id": "X51006620414",
+      "arrival_ms": 784159.5741885628
+    },
+    {
+      "request_id": "search-L2-26120351-339",
+      "task": "image",
+      "profile_id": "common-topimages-805-70b060a288599a6bf95c379660928edd0119b4e8",
+      "arrival_ms": 785326.6243268122
+    },
+    {
+      "request_id": "search-L2-26120351-340",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-f085f5b950da60ad036093f2",
+      "arrival_ms": 788319.7154207232
+    },
+    {
+      "request_id": "search-L2-26120351-341",
+      "task": "ocr",
+      "profile_id": "X51007339112",
+      "arrival_ms": 790988.9870411988
+    },
+    {
+      "request_id": "search-L2-26120351-342",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-a7959e91e337a27228e1c078",
+      "arrival_ms": 791106.1377172294
+    },
+    {
+      "request_id": "search-L2-26120351-343",
+      "task": "ocr",
+      "profile_id": "X51006913068",
+      "arrival_ms": 793692.5391456449
+    },
+    {
+      "request_id": "search-L2-26120351-344",
+      "task": "asr",
+      "profile_id": "librispeech-clean-1284-134647-0000",
+      "arrival_ms": 796265.4301713343
+    },
+    {
+      "request_id": "search-L2-26120351-345",
+      "task": "image",
+      "profile_id": "common-topimages-954-6444840351775750672eedcb2b32428622a9621b",
+      "arrival_ms": 796787.5654075515
+    },
+    {
+      "request_id": "search-L2-26120351-346",
+      "task": "ocr",
+      "profile_id": "X51006619780",
+      "arrival_ms": 797707.174919915
+    },
+    {
+      "request_id": "search-L2-26120351-347",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-860f6c37465bd931efc71247",
+      "arrival_ms": 798305.6679000544
+    },
+    {
+      "request_id": "search-L2-26120351-348",
+      "task": "asr",
+      "profile_id": "librispeech-clean-4446-2273-0009",
+      "arrival_ms": 799773.681798573
+    },
+    {
+      "request_id": "search-L2-26120351-349",
+      "task": "ocr",
+      "profile_id": "X51006328919",
+      "arrival_ms": 799890.6346596398
+    },
+    {
+      "request_id": "search-L2-26120351-350",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-0d8a82b009261e9e9241a0c9",
+      "arrival_ms": 806832.7989417756
+    },
+    {
+      "request_id": "search-L2-26120351-351",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-518bba1a0ddb1ef3f3450b69",
+      "arrival_ms": 806892.0708773765
+    },
+    {
+      "request_id": "search-L2-26120351-352",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-860f6c37465bd931efc71247",
+      "arrival_ms": 808618.072118005
+    },
+    {
+      "request_id": "search-L2-26120351-353",
+      "task": "image",
+      "profile_id": "common-topimages-604-58bba5a3457192234b6797f78b74358345ebd822",
+      "arrival_ms": 810260.752793216
+    },
+    {
+      "request_id": "search-L2-26120351-354",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-c839f6e57af5cf1a9d959c87",
+      "arrival_ms": 811860.1295470136
+    },
+    {
+      "request_id": "search-L2-26120351-355",
+      "task": "asr",
+      "profile_id": "librispeech-clean-4446-2273-0009",
+      "arrival_ms": 812843.5104725714
+    },
+    {
+      "request_id": "search-L2-26120351-356",
+      "task": "ocr",
+      "profile_id": "X51005746140",
+      "arrival_ms": 813191.8703838009
+    },
+    {
+      "request_id": "search-L2-26120351-357",
+      "task": "ocr",
+      "profile_id": "X51005746140",
+      "arrival_ms": 814637.3113566434
+    },
+    {
+      "request_id": "search-L2-26120351-358",
+      "task": "asr",
+      "profile_id": "librispeech-clean-5105-28240-0021",
+      "arrival_ms": 819698.0841351134
+    },
+    {
+      "request_id": "search-L2-26120351-359",
+      "task": "ocr",
+      "profile_id": "X51007846286",
+      "arrival_ms": 819820.6449528092
+    },
+    {
+      "request_id": "search-L2-26120351-360",
+      "task": "ocr",
+      "profile_id": "X51007103578",
+      "arrival_ms": 828353.5008668147
+    },
+    {
+      "request_id": "search-L2-26120351-361",
+      "task": "asr",
+      "profile_id": "librispeech-clean-3570-5696-0005",
+      "arrival_ms": 833736.2135058006
+    },
+    {
+      "request_id": "search-L2-26120351-362",
+      "task": "ocr",
+      "profile_id": "X51006328919",
+      "arrival_ms": 835355.9772321297
+    },
+    {
+      "request_id": "search-L2-26120351-363",
+      "task": "image",
+      "profile_id": "common-topimages-604-579ecfaee42ccc800ae35a542a7fee9eb1853d1f",
+      "arrival_ms": 838225.3337609916
+    },
+    {
+      "request_id": "search-L2-26120351-364",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-8314ad93ba518c1d344c8c2a",
+      "arrival_ms": 841641.0324788035
+    },
+    {
+      "request_id": "search-L2-26120351-365",
+      "task": "image",
+      "profile_id": "common-topimages-805-87ffd29e517e079692b446f4e12c09217addd79c",
+      "arrival_ms": 843521.2505689659
+    },
+    {
+      "request_id": "search-L2-26120351-366",
+      "task": "image",
+      "profile_id": "common-topimages-130-e7bc45d68f13819a3178edfca0b9b21745719ce5",
+      "arrival_ms": 845784.4445666192
+    },
+    {
+      "request_id": "search-L2-26120351-367",
+      "task": "image",
+      "profile_id": "common-topimages-604-77713c9cec82cc1e59c68845225d06e971d8a662",
+      "arrival_ms": 847537.59099214
+    },
+    {
+      "request_id": "search-L2-26120351-368",
+      "task": "ocr",
+      "profile_id": "X51005719886",
+      "arrival_ms": 849801.2196245895
+    },
+    {
+      "request_id": "search-L2-26120351-369",
+      "task": "image",
+      "profile_id": "common-topimages-340-a68f0ac57b93813de212b4576522977f484607e9",
+      "arrival_ms": 857204.650902696
+    },
+    {
+      "request_id": "search-L2-26120351-370",
+      "task": "ocr",
+      "profile_id": "X51006619780",
+      "arrival_ms": 862722.2650063235
+    },
+    {
+      "request_id": "search-L2-26120351-371",
+      "task": "image",
+      "profile_id": "common-topimages-555-615ade9fb8557bd9f340b25ea765d070c346a620",
+      "arrival_ms": 870204.078655728
+    },
+    {
+      "request_id": "search-L2-26120351-372",
+      "task": "image",
+      "profile_id": "common-topimages-555-615ade9fb8557bd9f340b25ea765d070c346a620",
+      "arrival_ms": 872873.3295602498
+    },
+    {
+      "request_id": "search-L2-26120351-373",
+      "task": "asr",
+      "profile_id": "librispeech-clean-2300-131720-0024",
+      "arrival_ms": 874105.2829913489
+    },
+    {
+      "request_id": "search-L2-26120351-374",
+      "task": "image",
+      "profile_id": "common-topimages-954-c1c692a592c065f357ec0a30844782b675f593a2",
+      "arrival_ms": 875477.0555694842
+    },
+    {
+      "request_id": "search-L2-26120351-375",
+      "task": "image",
+      "profile_id": "common-topimages-779-7f66212a159ba5b3f48adfdfefd4a3ed39946978",
+      "arrival_ms": 877073.1415625196
+    },
+    {
+      "request_id": "search-L2-26120351-376",
+      "task": "ocr",
+      "profile_id": "X51007103578",
+      "arrival_ms": 877464.2905246116
+    },
+    {
+      "request_id": "search-L2-26120351-377",
+      "task": "image",
+      "profile_id": "common-topimages-555-6a6da0680ad1af9c651929646c6eebc6e64549a2",
+      "arrival_ms": 879510.7655419639
+    },
+    {
+      "request_id": "search-L2-26120351-378",
+      "task": "image",
+      "profile_id": "common-topimages-953-4812253f84d7cc6f2a51fdd5ac323578c1585e0d",
+      "arrival_ms": 886786.319043093
+    },
+    {
+      "request_id": "search-L2-26120351-379",
+      "task": "ocr",
+      "profile_id": "X51006619780",
+      "arrival_ms": 887866.6666652429
+    },
+    {
+      "request_id": "search-L2-26120351-380",
+      "task": "image",
+      "profile_id": "common-topimages-953-8dc1677a36f7696e43a664d5b590b0cb3624ebcc",
+      "arrival_ms": 895524.6254706066
+    },
+    {
+      "request_id": "search-L2-26120351-381",
+      "task": "ocr",
+      "profile_id": "X51006620414",
+      "arrival_ms": 899056.4116062892
+    },
+    {
+      "request_id": "search-L2-26120351-382",
+      "task": "image",
+      "profile_id": "common-topimages-879-6360567282bc61b93da3a4d2f5691effb682170d",
+      "arrival_ms": 899527.4329235402
+    },
+    {
+      "request_id": "search-L2-26120351-383",
+      "task": "asr",
+      "profile_id": "librispeech-clean-2078-142845-0015",
+      "arrival_ms": 899694.7153021847
+    },
+    {
+      "request_id": "search-L2-26120351-384",
+      "task": "image",
+      "profile_id": "common-topimages-953-6d1e537b42414e4558b3214d78df42c464c15708",
+      "arrival_ms": 901487.0282119105
+    },
+    {
+      "request_id": "search-L2-26120351-385",
+      "task": "image",
+      "profile_id": "common-topimages-404-bb1f15c684a9fe2a212bf842a24b05827916cc18",
+      "arrival_ms": 903937.6437048377
+    },
+    {
+      "request_id": "search-L2-26120351-386",
+      "task": "ocr",
+      "profile_id": "X51007846286",
+      "arrival_ms": 905580.8254573826
+    },
+    {
+      "request_id": "search-L2-26120351-387",
+      "task": "asr",
+      "profile_id": "librispeech-clean-6319-64726-0003",
+      "arrival_ms": 906807.6892242434
+    },
+    {
+      "request_id": "search-L2-26120351-388",
+      "task": "ocr",
+      "profile_id": "X51007339650",
+      "arrival_ms": 907191.0465704997
+    },
+    {
+      "request_id": "search-L2-26120351-389",
+      "task": "ocr",
+      "profile_id": "X51006913068",
+      "arrival_ms": 910431.8220621877
+    },
+    {
+      "request_id": "search-L2-26120351-390",
+      "task": "asr",
+      "profile_id": "librispeech-clean-8842-302203-0001",
+      "arrival_ms": 911532.0792380066
+    },
+    {
+      "request_id": "search-L2-26120351-391",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-afea4097bb292f29337dfbae",
+      "arrival_ms": 914032.210072005
+    },
+    {
+      "request_id": "search-L2-26120351-392",
+      "task": "asr",
+      "profile_id": "librispeech-clean-4446-2273-0009",
+      "arrival_ms": 916909.9549206899
+    },
+    {
+      "request_id": "search-L2-26120351-393",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-860f6c37465bd931efc71247",
+      "arrival_ms": 918256.2886194311
+    },
+    {
+      "request_id": "search-L2-26120351-394",
+      "task": "asr",
+      "profile_id": "librispeech-clean-1284-134647-0000",
+      "arrival_ms": 918468.4413049067
+    },
+    {
+      "request_id": "search-L2-26120351-395",
+      "task": "asr",
+      "profile_id": "librispeech-clean-1284-134647-0000",
+      "arrival_ms": 919776.9735316999
+    },
+    {
+      "request_id": "search-L2-26120351-396",
+      "task": "asr",
+      "profile_id": "librispeech-clean-672-122797-0064",
+      "arrival_ms": 924251.8338921808
+    },
+    {
+      "request_id": "search-L2-26120351-397",
+      "task": "ocr",
+      "profile_id": "X51007103578",
+      "arrival_ms": 925026.1226606318
+    },
+    {
+      "request_id": "search-L2-26120351-398",
+      "task": "ocr",
+      "profile_id": "X51005746140",
+      "arrival_ms": 927201.8170553303
+    },
+    {
+      "request_id": "search-L2-26120351-399",
+      "task": "asr",
+      "profile_id": "librispeech-clean-251-118436-0019",
+      "arrival_ms": 927208.5363742622
+    },
+    {
+      "request_id": "search-L2-26120351-400",
+      "task": "image",
+      "profile_id": "common-topimages-879-5bc9b7dc38c3b9d83106884553221d7b6d0a0e33",
+      "arrival_ms": 930604.7595328016
+    },
+    {
+      "request_id": "search-L2-26120351-401",
+      "task": "ocr",
+      "profile_id": "X51005568914",
+      "arrival_ms": 934076.6983679923
+    },
+    {
+      "request_id": "search-L2-26120351-402",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-afea4097bb292f29337dfbae",
+      "arrival_ms": 943438.7825007703
+    },
+    {
+      "request_id": "search-L2-26120351-403",
+      "task": "ocr",
+      "profile_id": "X51007339157",
+      "arrival_ms": 943864.5082587854
+    },
+    {
+      "request_id": "search-L2-26120351-404",
+      "task": "image",
+      "profile_id": "common-topimages-953-c2a47e0ed106e98efd34a43b5f03ced9d2c85b1a",
+      "arrival_ms": 945040.9782629317
+    },
+    {
+      "request_id": "search-L2-26120351-405",
+      "task": "asr",
+      "profile_id": "librispeech-clean-2078-142845-0015",
+      "arrival_ms": 946528.6318224272
+    },
+    {
+      "request_id": "search-L2-26120351-406",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-786cfb17a2a9bf290e5a67ce",
+      "arrival_ms": 949116.9482826752
+    },
+    {
+      "request_id": "search-L2-26120351-407",
+      "task": "ocr",
+      "profile_id": "X51007339157",
+      "arrival_ms": 949705.9905040127
+    },
+    {
+      "request_id": "search-L2-26120351-408",
+      "task": "ocr",
+      "profile_id": "X51007846286",
+      "arrival_ms": 952345.8345585567
+    },
+    {
+      "request_id": "search-L2-26120351-409",
+      "task": "image",
+      "profile_id": "common-topimages-604-77713c9cec82cc1e59c68845225d06e971d8a662",
+      "arrival_ms": 956078.6572303285
+    },
+    {
+      "request_id": "search-L2-26120351-410",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-786cfb17a2a9bf290e5a67ce",
+      "arrival_ms": 958662.1530129114
+    },
+    {
+      "request_id": "search-L2-26120351-411",
+      "task": "image",
+      "profile_id": "common-topimages-404-95626496d104f74e6deac8f5cfb9b91015b98d45",
+      "arrival_ms": 961556.4952806714
+    },
+    {
+      "request_id": "search-L2-26120351-412",
+      "task": "image",
+      "profile_id": "common-topimages-340-6c65327a1a00bfbc585e004dec5323776caed248",
+      "arrival_ms": 962502.6411976625
+    },
+    {
+      "request_id": "search-L2-26120351-413",
+      "task": "image",
+      "profile_id": "common-topimages-953-6d1e537b42414e4558b3214d78df42c464c15708",
+      "arrival_ms": 963002.178975038
+    },
+    {
+      "request_id": "search-L2-26120351-414",
+      "task": "asr",
+      "profile_id": "librispeech-clean-1221-135766-0012",
+      "arrival_ms": 963749.8683756327
+    },
+    {
+      "request_id": "search-L2-26120351-415",
+      "task": "image",
+      "profile_id": "common-topimages-404-bb1f15c684a9fe2a212bf842a24b05827916cc18",
+      "arrival_ms": 965057.5106425986
+    },
+    {
+      "request_id": "search-L2-26120351-416",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-e321b2b96931488d50d07187",
+      "arrival_ms": 968728.403397908
+    },
+    {
+      "request_id": "search-L2-26120351-417",
+      "task": "asr",
+      "profile_id": "librispeech-clean-1284-134647-0000",
+      "arrival_ms": 969096.8874177363
+    },
+    {
+      "request_id": "search-L2-26120351-418",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-020140d2d0bfa918fb37308a",
+      "arrival_ms": 969660.1720785301
+    },
+    {
+      "request_id": "search-L2-26120351-419",
+      "task": "asr",
+      "profile_id": "librispeech-clean-6829-68771-0016",
+      "arrival_ms": 979337.5169527765
+    },
+    {
+      "request_id": "search-L2-26120351-420",
+      "task": "image",
+      "profile_id": "common-topimages-340-a68f0ac57b93813de212b4576522977f484607e9",
+      "arrival_ms": 984915.4120797635
+    },
+    {
+      "request_id": "search-L2-26120351-421",
+      "task": "asr",
+      "profile_id": "librispeech-clean-1221-135766-0012",
+      "arrival_ms": 985226.4464289396
+    },
+    {
+      "request_id": "search-L2-26120351-422",
+      "task": "ocr",
+      "profile_id": "X51005712039",
+      "arrival_ms": 986774.7571753501
+    },
+    {
+      "request_id": "search-L2-26120351-423",
+      "task": "image",
+      "profile_id": "common-topimages-604-71131c3a8465c14c4b8ef9a56f434b473a4cea43",
+      "arrival_ms": 997315.051922776
+    },
+    {
+      "request_id": "search-L2-26120351-424",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-c839f6e57af5cf1a9d959c87",
+      "arrival_ms": 997336.6170720323
+    },
+    {
+      "request_id": "search-L2-26120351-425",
+      "task": "asr",
+      "profile_id": "librispeech-clean-4446-2273-0009",
+      "arrival_ms": 1001886.4501035578
+    },
+    {
+      "request_id": "search-L2-26120351-426",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-1096ac22804b279e8c017782",
+      "arrival_ms": 1004326.9173620058
+    },
+    {
+      "request_id": "search-L2-26120351-427",
+      "task": "image",
+      "profile_id": "common-topimages-604-77713c9cec82cc1e59c68845225d06e971d8a662",
+      "arrival_ms": 1009140.9039093404
+    },
+    {
+      "request_id": "search-L2-26120351-428",
+      "task": "asr",
+      "profile_id": "librispeech-clean-672-122797-0064",
+      "arrival_ms": 1012230.9430157086
+    },
+    {
+      "request_id": "search-L2-26120351-429",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-020140d2d0bfa918fb37308a",
+      "arrival_ms": 1012440.6982998417
+    },
+    {
+      "request_id": "search-L2-26120351-430",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-c839f6e57af5cf1a9d959c87",
+      "arrival_ms": 1013018.6705693607
+    },
+    {
+      "request_id": "search-L2-26120351-431",
+      "task": "ocr",
+      "profile_id": "X51005719886",
+      "arrival_ms": 1013737.4047592027
+    },
+    {
+      "request_id": "search-L2-26120351-432",
+      "task": "image",
+      "profile_id": "common-topimages-555-a055c1413ce50f4d955ba35534e30fff4cff8949",
+      "arrival_ms": 1015881.8316431011
+    },
+    {
+      "request_id": "search-L2-26120351-433",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-518bba1a0ddb1ef3f3450b69",
+      "arrival_ms": 1019631.814140328
+    },
+    {
+      "request_id": "search-L2-26120351-434",
+      "task": "image",
+      "profile_id": "common-topimages-879-53ada5e998f4ff148302fbce98ac41a5dc3e09c0",
+      "arrival_ms": 1022552.3197751873
+    },
+    {
+      "request_id": "search-L2-26120351-435",
+      "task": "ocr",
+      "profile_id": "X51007103578",
+      "arrival_ms": 1023629.3130329081
+    },
+    {
+      "request_id": "search-L2-26120351-436",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-8314ad93ba518c1d344c8c2a",
+      "arrival_ms": 1026355.2542295171
+    },
+    {
+      "request_id": "search-L2-26120351-437",
+      "task": "image",
+      "profile_id": "common-topimages-879-5bc9b7dc38c3b9d83106884553221d7b6d0a0e33",
+      "arrival_ms": 1031720.1132796296
+    },
+    {
+      "request_id": "search-L2-26120351-438",
+      "task": "asr",
+      "profile_id": "librispeech-clean-4446-2273-0009",
+      "arrival_ms": 1033129.2076161916
+    },
+    {
+      "request_id": "search-L2-26120351-439",
+      "task": "asr",
+      "profile_id": "librispeech-clean-5105-28240-0021",
+      "arrival_ms": 1037687.4703066436
+    },
+    {
+      "request_id": "search-L2-26120351-440",
+      "task": "asr",
+      "profile_id": "librispeech-clean-3570-5696-0005",
+      "arrival_ms": 1045283.619666467
+    },
+    {
+      "request_id": "search-L2-26120351-441",
+      "task": "ocr",
+      "profile_id": "X51006913054",
+      "arrival_ms": 1046326.8011601237
+    },
+    {
+      "request_id": "search-L2-26120351-442",
+      "task": "image",
+      "profile_id": "common-topimages-604-58bba5a3457192234b6797f78b74358345ebd822",
+      "arrival_ms": 1047305.0233388237
+    },
+    {
+      "request_id": "search-L2-26120351-443",
+      "task": "asr",
+      "profile_id": "librispeech-clean-5105-28240-0021",
+      "arrival_ms": 1047559.7624519337
+    },
+    {
+      "request_id": "search-L2-26120351-444",
+      "task": "ocr",
+      "profile_id": "X51005568914",
+      "arrival_ms": 1047723.6862132521
+    },
+    {
+      "request_id": "search-L2-26120351-445",
+      "task": "asr",
+      "profile_id": "librispeech-clean-5105-28240-0017",
+      "arrival_ms": 1055029.34081734
+    },
+    {
+      "request_id": "search-L2-26120351-446",
+      "task": "ocr",
+      "profile_id": "X51005568898",
+      "arrival_ms": 1055189.0222919402
+    },
+    {
+      "request_id": "search-L2-26120351-447",
+      "task": "ocr",
+      "profile_id": "X51006620414",
+      "arrival_ms": 1057639.2610923299
+    },
+    {
+      "request_id": "search-L2-26120351-448",
+      "task": "ocr",
+      "profile_id": "X51007846286",
+      "arrival_ms": 1058811.4866264383
+    },
+    {
+      "request_id": "search-L2-26120351-449",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-f085f5b950da60ad036093f2",
+      "arrival_ms": 1059070.5427338122
+    },
+    {
+      "request_id": "search-L2-26120351-450",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-860f6c37465bd931efc71247",
+      "arrival_ms": 1059233.7663054522
+    },
+    {
+      "request_id": "search-L2-26120351-451",
+      "task": "image",
+      "profile_id": "common-topimages-779-924e9bce6937be1d1f60cd1ce2fac7af713e1d67",
+      "arrival_ms": 1059721.4603717255
+    },
+    {
+      "request_id": "search-L2-26120351-452",
+      "task": "asr",
+      "profile_id": "librispeech-clean-2300-131720-0024",
+      "arrival_ms": 1063257.2434665407
+    },
+    {
+      "request_id": "search-L2-26120351-453",
+      "task": "ocr",
+      "profile_id": "X51005746140",
+      "arrival_ms": 1065345.5755660958
+    },
+    {
+      "request_id": "search-L2-26120351-454",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-1096ac22804b279e8c017782",
+      "arrival_ms": 1066420.0326807424
+    },
+    {
+      "request_id": "search-L2-26120351-455",
+      "task": "ocr",
+      "profile_id": "X51005568914",
+      "arrival_ms": 1068056.7290968092
+    },
+    {
+      "request_id": "search-L2-26120351-456",
+      "task": "asr",
+      "profile_id": "librispeech-clean-672-122797-0064",
+      "arrival_ms": 1068546.3743491902
+    },
+    {
+      "request_id": "search-L2-26120351-457",
+      "task": "asr",
+      "profile_id": "librispeech-clean-3570-5696-0005",
+      "arrival_ms": 1069811.345356948
+    },
+    {
+      "request_id": "search-L2-26120351-458",
+      "task": "image",
+      "profile_id": "common-topimages-555-896511baebee7809a77819bdb1fff58129465b9d",
+      "arrival_ms": 1070488.2687154692
+    },
+    {
+      "request_id": "search-L2-26120351-459",
+      "task": "image",
+      "profile_id": "common-topimages-340-db186cded3510c9b052746a1a735f5fc09be2710",
+      "arrival_ms": 1071270.1216545447
+    },
+    {
+      "request_id": "search-L2-26120351-460",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-8314ad93ba518c1d344c8c2a",
+      "arrival_ms": 1076250.475594235
+    },
+    {
+      "request_id": "search-L2-26120351-461",
+      "task": "asr",
+      "profile_id": "librispeech-clean-8842-302203-0001",
+      "arrival_ms": 1077841.714337496
+    },
+    {
+      "request_id": "search-L2-26120351-462",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-786cfb17a2a9bf290e5a67ce",
+      "arrival_ms": 1078327.129655876
+    },
+    {
+      "request_id": "search-L2-26120351-463",
+      "task": "ocr",
+      "profile_id": "X51007339650",
+      "arrival_ms": 1079180.2975813067
+    },
+    {
+      "request_id": "search-L2-26120351-464",
+      "task": "ocr",
+      "profile_id": "X51005568898",
+      "arrival_ms": 1083383.5620907776
+    },
+    {
+      "request_id": "search-L2-26120351-465",
+      "task": "ocr",
+      "profile_id": "X51006619780",
+      "arrival_ms": 1083810.4799683285
+    },
+    {
+      "request_id": "search-L2-26120351-466",
+      "task": "asr",
+      "profile_id": "librispeech-clean-4446-2273-0009",
+      "arrival_ms": 1083854.8016470491
+    },
+    {
+      "request_id": "search-L2-26120351-467",
+      "task": "image",
+      "profile_id": "common-topimages-340-db186cded3510c9b052746a1a735f5fc09be2710",
+      "arrival_ms": 1084499.4455651545
+    },
+    {
+      "request_id": "search-L2-26120351-468",
+      "task": "asr",
+      "profile_id": "librispeech-clean-6313-66129-0023",
+      "arrival_ms": 1085490.1574523617
+    },
+    {
+      "request_id": "search-L2-26120351-469",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-518bba1a0ddb1ef3f3450b69",
+      "arrival_ms": 1086324.9926124811
+    },
+    {
+      "request_id": "search-L2-26120351-470",
+      "task": "asr",
+      "profile_id": "librispeech-clean-2078-142845-0015",
+      "arrival_ms": 1086767.3577941044
+    },
+    {
+      "request_id": "search-L2-26120351-471",
+      "task": "image",
+      "profile_id": "common-topimages-953-4812253f84d7cc6f2a51fdd5ac323578c1585e0d",
+      "arrival_ms": 1086958.2344545193
+    },
+    {
+      "request_id": "search-L2-26120351-472",
+      "task": "ocr",
+      "profile_id": "X51007339112",
+      "arrival_ms": 1091182.587691018
+    },
+    {
+      "request_id": "search-L2-26120351-473",
+      "task": "image",
+      "profile_id": "common-topimages-340-db186cded3510c9b052746a1a735f5fc09be2710",
+      "arrival_ms": 1091816.0050983757
+    },
+    {
+      "request_id": "search-L2-26120351-474",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-0d8a82b009261e9e9241a0c9",
+      "arrival_ms": 1093224.1012903054
+    },
+    {
+      "request_id": "search-L2-26120351-475",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-e321b2b96931488d50d07187",
+      "arrival_ms": 1097413.4103775981
+    },
+    {
+      "request_id": "search-L2-26120351-476",
+      "task": "image",
+      "profile_id": "common-topimages-879-5bc9b7dc38c3b9d83106884553221d7b6d0a0e33",
+      "arrival_ms": 1097798.4290485836
+    },
+    {
+      "request_id": "search-L2-26120351-477",
+      "task": "asr",
+      "profile_id": "librispeech-clean-4446-2273-0009",
+      "arrival_ms": 1099419.7669757758
+    },
+    {
+      "request_id": "search-L2-26120351-478",
+      "task": "asr",
+      "profile_id": "librispeech-clean-5105-28240-0017",
+      "arrival_ms": 1101557.9579049975
+    },
+    {
+      "request_id": "search-L2-26120351-479",
+      "task": "ocr",
+      "profile_id": "X51007339650",
+      "arrival_ms": 1107063.448672198
+    },
+    {
+      "request_id": "search-L2-26120351-480",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-518bba1a0ddb1ef3f3450b69",
+      "arrival_ms": 1110151.56989277
+    },
+    {
+      "request_id": "search-L2-26120351-481",
+      "task": "ocr",
+      "profile_id": "X51005719886",
+      "arrival_ms": 1110383.3873240063
+    },
+    {
+      "request_id": "search-L2-26120351-482",
+      "task": "image",
+      "profile_id": "common-topimages-779-a0913616639ef7f1c98cb257a703fa1be8613bc3",
+      "arrival_ms": 1115031.0285681577
+    },
+    {
+      "request_id": "search-L2-26120351-483",
+      "task": "image",
+      "profile_id": "common-topimages-404-bb1f15c684a9fe2a212bf842a24b05827916cc18",
+      "arrival_ms": 1117137.7539781334
+    },
+    {
+      "request_id": "search-L2-26120351-484",
+      "task": "asr",
+      "profile_id": "librispeech-clean-2300-131720-0024",
+      "arrival_ms": 1118060.1267677573
+    },
+    {
+      "request_id": "search-L2-26120351-485",
+      "task": "image",
+      "profile_id": "common-topimages-953-c2a47e0ed106e98efd34a43b5f03ced9d2c85b1a",
+      "arrival_ms": 1129664.8655567141
+    },
+    {
+      "request_id": "search-L2-26120351-486",
+      "task": "asr",
+      "profile_id": "librispeech-clean-672-122797-0064",
+      "arrival_ms": 1130301.381885819
+    },
+    {
+      "request_id": "search-L2-26120351-487",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-a7959e91e337a27228e1c078",
+      "arrival_ms": 1130713.4820300408
+    },
+    {
+      "request_id": "search-L2-26120351-488",
+      "task": "image",
+      "profile_id": "common-topimages-954-b82127e6e2b512f19d56a4a4240f59374b11d76e",
+      "arrival_ms": 1135102.16683576
+    },
+    {
+      "request_id": "search-L2-26120351-489",
+      "task": "image",
+      "profile_id": "common-topimages-805-a8523811319d7da62165ad57eca6f086e37e8293",
+      "arrival_ms": 1135573.74572476
+    },
+    {
+      "request_id": "search-L2-26120351-490",
+      "task": "ocr",
+      "profile_id": "X51005712039",
+      "arrival_ms": 1135908.0569064408
+    },
+    {
+      "request_id": "search-L2-26120351-491",
+      "task": "image",
+      "profile_id": "common-topimages-555-615ade9fb8557bd9f340b25ea765d070c346a620",
+      "arrival_ms": 1136737.05329296
+    },
+    {
+      "request_id": "search-L2-26120351-492",
+      "task": "image",
+      "profile_id": "common-topimages-604-8e96e913d515a5cada52f1c59439a84357463f7b",
+      "arrival_ms": 1137027.8330748202
+    },
+    {
+      "request_id": "search-L2-26120351-493",
+      "task": "asr",
+      "profile_id": "librispeech-clean-7127-75946-0000",
+      "arrival_ms": 1150179.4221433173
+    },
+    {
+      "request_id": "search-L2-26120351-494",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-1096ac22804b279e8c017782",
+      "arrival_ms": 1156929.047566841
+    },
+    {
+      "request_id": "search-L2-26120351-495",
+      "task": "image",
+      "profile_id": "common-topimages-130-91580d8e775add71ee91bc06ea1513f7f8e4fed0",
+      "arrival_ms": 1159986.3516488534
+    },
+    {
+      "request_id": "search-L2-26120351-496",
+      "task": "image",
+      "profile_id": "common-topimages-954-b82127e6e2b512f19d56a4a4240f59374b11d76e",
+      "arrival_ms": 1162184.801499075
+    },
+    {
+      "request_id": "search-L2-26120351-497",
+      "task": "ocr",
+      "profile_id": "X51006620414",
+      "arrival_ms": 1164264.7991030992
+    },
+    {
+      "request_id": "search-L2-26120351-498",
+      "task": "asr",
+      "profile_id": "librispeech-clean-3000-15664-0019",
+      "arrival_ms": 1165584.91524063
+    },
+    {
+      "request_id": "search-L2-26120351-499",
+      "task": "image",
+      "profile_id": "common-topimages-340-6c65327a1a00bfbc585e004dec5323776caed248",
+      "arrival_ms": 1170945.0746184795
+    },
+    {
+      "request_id": "search-L2-26120351-500",
+      "task": "asr",
+      "profile_id": "librispeech-clean-5105-28240-0017",
+      "arrival_ms": 1175503.7454202469
+    },
+    {
+      "request_id": "search-L2-26120351-501",
+      "task": "image",
+      "profile_id": "common-topimages-779-924e9bce6937be1d1f60cd1ce2fac7af713e1d67",
+      "arrival_ms": 1180246.6426447092
+    },
+    {
+      "request_id": "search-L2-26120351-502",
+      "task": "asr",
+      "profile_id": "librispeech-clean-6313-66129-0023",
+      "arrival_ms": 1180420.469137933
+    },
+    {
+      "request_id": "search-L2-26120351-503",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-0d8a82b009261e9e9241a0c9",
+      "arrival_ms": 1183123.9959867883
+    },
+    {
+      "request_id": "search-L2-26120351-504",
+      "task": "ocr",
+      "profile_id": "X51006619780",
+      "arrival_ms": 1183165.5474498628
+    },
+    {
+      "request_id": "search-L2-26120351-505",
+      "task": "image",
+      "profile_id": "common-topimages-805-a8523811319d7da62165ad57eca6f086e37e8293",
+      "arrival_ms": 1186370.4149697802
+    },
+    {
+      "request_id": "search-L2-26120351-506",
+      "task": "asr",
+      "profile_id": "librispeech-clean-8842-302203-0001",
+      "arrival_ms": 1188159.8343748506
+    },
+    {
+      "request_id": "search-L2-26120351-507",
+      "task": "ocr",
+      "profile_id": "X51005719886",
+      "arrival_ms": 1195581.4898540317
+    },
+    {
+      "request_id": "search-L2-26120351-508",
+      "task": "asr",
+      "profile_id": "librispeech-clean-251-118436-0019",
+      "arrival_ms": 1198945.975858566
+    },
+    {
+      "request_id": "search-L2-26120351-509",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-8314ad93ba518c1d344c8c2a",
+      "arrival_ms": 1200529.9939235388
+    },
+    {
+      "request_id": "search-L2-26120351-510",
+      "task": "asr",
+      "profile_id": "librispeech-clean-2078-142845-0015",
+      "arrival_ms": 1201456.8521726185
+    },
+    {
+      "request_id": "search-L2-26120351-511",
+      "task": "asr",
+      "profile_id": "librispeech-clean-1221-135766-0012",
+      "arrival_ms": 1205033.6464510348
+    },
+    {
+      "request_id": "search-L2-26120351-512",
+      "task": "asr",
+      "profile_id": "librispeech-clean-7127-75946-0000",
+      "arrival_ms": 1205933.3876108315
+    },
+    {
+      "request_id": "search-L2-26120351-513",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-0d8a82b009261e9e9241a0c9",
+      "arrival_ms": 1208422.7342126574
+    },
+    {
+      "request_id": "search-L2-26120351-514",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-c839f6e57af5cf1a9d959c87",
+      "arrival_ms": 1209643.9466496352
+    },
+    {
+      "request_id": "search-L2-26120351-515",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-e321b2b96931488d50d07187",
+      "arrival_ms": 1212629.9643796158
+    },
+    {
+      "request_id": "search-L2-26120351-516",
+      "task": "ocr",
+      "profile_id": "X51007846353",
+      "arrival_ms": 1212761.842811758
+    },
+    {
+      "request_id": "search-L2-26120351-517",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-88176e46600113ec0b658387",
+      "arrival_ms": 1215514.3171717643
+    },
+    {
+      "request_id": "search-L2-26120351-518",
+      "task": "ocr",
+      "profile_id": "X51005568914",
+      "arrival_ms": 1217171.8379706123
+    },
+    {
+      "request_id": "search-L2-26120351-519",
+      "task": "asr",
+      "profile_id": "librispeech-clean-1221-135766-0012",
+      "arrival_ms": 1218245.6335287315
+    },
+    {
+      "request_id": "search-L2-26120351-520",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-739fbf343a62b73fb8d1dfd3",
+      "arrival_ms": 1221934.0461218248
+    },
+    {
+      "request_id": "search-L2-26120351-521",
+      "task": "asr",
+      "profile_id": "librispeech-clean-251-118436-0019",
+      "arrival_ms": 1223200.4571191294
+    },
+    {
+      "request_id": "search-L2-26120351-522",
+      "task": "image",
+      "profile_id": "common-topimages-404-a3d780383166ec6b38e79b5e921ddfeeeb029d38",
+      "arrival_ms": 1225433.138301818
+    },
+    {
+      "request_id": "search-L2-26120351-523",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-8314ad93ba518c1d344c8c2a",
+      "arrival_ms": 1237897.0332110387
+    },
+    {
+      "request_id": "search-L2-26120351-524",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-0d8a82b009261e9e9241a0c9",
+      "arrival_ms": 1241065.4131635884
+    },
+    {
+      "request_id": "search-L2-26120351-525",
+      "task": "asr",
+      "profile_id": "librispeech-clean-4446-2273-0009",
+      "arrival_ms": 1241209.0244689616
+    },
+    {
+      "request_id": "search-L2-26120351-526",
+      "task": "ocr",
+      "profile_id": "X51007339112",
+      "arrival_ms": 1248419.7197450253
+    },
+    {
+      "request_id": "search-L2-26120351-527",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-c839f6e57af5cf1a9d959c87",
+      "arrival_ms": 1250733.8276104035
+    },
+    {
+      "request_id": "search-L2-26120351-528",
+      "task": "ocr",
+      "profile_id": "X51007339157",
+      "arrival_ms": 1251590.3285393184
+    },
+    {
+      "request_id": "search-L2-26120351-529",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-020140d2d0bfa918fb37308a",
+      "arrival_ms": 1254260.2013254042
+    },
+    {
+      "request_id": "search-L2-26120351-530",
+      "task": "asr",
+      "profile_id": "librispeech-clean-8842-302203-0001",
+      "arrival_ms": 1256597.7866973123
+    },
+    {
+      "request_id": "search-L2-26120351-531",
+      "task": "image",
+      "profile_id": "common-topimages-879-53ada5e998f4ff148302fbce98ac41a5dc3e09c0",
+      "arrival_ms": 1261198.1402348476
+    },
+    {
+      "request_id": "search-L2-26120351-532",
+      "task": "image",
+      "profile_id": "common-topimages-555-6a6da0680ad1af9c651929646c6eebc6e64549a2",
+      "arrival_ms": 1262323.902677789
+    },
+    {
+      "request_id": "search-L2-26120351-533",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-1096ac22804b279e8c017782",
+      "arrival_ms": 1271011.7317461108
+    },
+    {
+      "request_id": "search-L2-26120351-534",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-ca3ea9f7d51171bb033cf6f9",
+      "arrival_ms": 1273007.812961079
+    },
+    {
+      "request_id": "search-L2-26120351-535",
+      "task": "asr",
+      "profile_id": "librispeech-clean-5105-28240-0021",
+      "arrival_ms": 1273759.8299018075
+    },
+    {
+      "request_id": "search-L2-26120351-536",
+      "task": "asr",
+      "profile_id": "librispeech-clean-1284-134647-0000",
+      "arrival_ms": 1280264.6853844696
+    },
+    {
+      "request_id": "search-L2-26120351-537",
+      "task": "asr",
+      "profile_id": "librispeech-clean-4446-2273-0009",
+      "arrival_ms": 1282604.7557458824
+    },
+    {
+      "request_id": "search-L2-26120351-538",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-739fbf343a62b73fb8d1dfd3",
+      "arrival_ms": 1287675.4834036904
+    },
+    {
+      "request_id": "search-L2-26120351-539",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-0d8a82b009261e9e9241a0c9",
+      "arrival_ms": 1294332.4944635709
+    },
+    {
+      "request_id": "search-L2-26120351-540",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-88176e46600113ec0b658387",
+      "arrival_ms": 1305444.8262107966
+    },
+    {
+      "request_id": "search-L2-26120351-541",
+      "task": "image",
+      "profile_id": "common-topimages-953-3c20dda773ef007c48c97ade4e821ef5993136ed",
+      "arrival_ms": 1306213.3680012696
+    },
+    {
+      "request_id": "search-L2-26120351-542",
+      "task": "image",
+      "profile_id": "common-topimages-779-c340291b5db33cc342e51063b8833d59e546239f",
+      "arrival_ms": 1307046.1266716095
+    },
+    {
+      "request_id": "search-L2-26120351-543",
+      "task": "ocr",
+      "profile_id": "X51006328919",
+      "arrival_ms": 1309691.44711427
+    },
+    {
+      "request_id": "search-L2-26120351-544",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-518bba1a0ddb1ef3f3450b69",
+      "arrival_ms": 1316542.894365562
+    },
+    {
+      "request_id": "search-L2-26120351-545",
+      "task": "image",
+      "profile_id": "common-topimages-404-b5f0e2a7ea7d326fea1f1b9cf74449255a441d9c",
+      "arrival_ms": 1316896.6786336822
+    },
+    {
+      "request_id": "search-L2-26120351-546",
+      "task": "ocr",
+      "profile_id": "X51005719886",
+      "arrival_ms": 1323985.2689883336
+    },
+    {
+      "request_id": "search-L2-26120351-547",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-739fbf343a62b73fb8d1dfd3",
+      "arrival_ms": 1324437.1053509742
+    },
+    {
+      "request_id": "search-L2-26120351-548",
+      "task": "ocr",
+      "profile_id": "X51005719886",
+      "arrival_ms": 1327194.1660734122
+    },
+    {
+      "request_id": "search-L2-26120351-549",
+      "task": "image",
+      "profile_id": "common-topimages-555-a055c1413ce50f4d955ba35534e30fff4cff8949",
+      "arrival_ms": 1332851.536446024
+    },
+    {
+      "request_id": "search-L2-26120351-550",
+      "task": "image",
+      "profile_id": "common-topimages-604-58bba5a3457192234b6797f78b74358345ebd822",
+      "arrival_ms": 1337724.1613544156
+    },
+    {
+      "request_id": "search-L2-26120351-551",
+      "task": "ocr",
+      "profile_id": "X51006620414",
+      "arrival_ms": 1338526.1479945541
+    },
+    {
+      "request_id": "search-L2-26120351-552",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-ca3ea9f7d51171bb033cf6f9",
+      "arrival_ms": 1340146.6499702856
+    },
+    {
+      "request_id": "search-L2-26120351-553",
+      "task": "ocr",
+      "profile_id": "X51007846353",
+      "arrival_ms": 1340439.2636917774
+    },
+    {
+      "request_id": "search-L2-26120351-554",
+      "task": "asr",
+      "profile_id": "librispeech-clean-672-122797-0064",
+      "arrival_ms": 1341086.1023690277
+    },
+    {
+      "request_id": "search-L2-26120351-555",
+      "task": "ocr",
+      "profile_id": "X51007846353",
+      "arrival_ms": 1342723.903809192
+    },
+    {
+      "request_id": "search-L2-26120351-556",
+      "task": "asr",
+      "profile_id": "librispeech-clean-5105-28240-0017",
+      "arrival_ms": 1347602.600415658
+    },
+    {
+      "request_id": "search-L2-26120351-557",
+      "task": "image",
+      "profile_id": "common-topimages-805-a8523811319d7da62165ad57eca6f086e37e8293",
+      "arrival_ms": 1354723.2170821074
+    },
+    {
+      "request_id": "search-L2-26120351-558",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-518bba1a0ddb1ef3f3450b69",
+      "arrival_ms": 1356765.6974183458
+    },
+    {
+      "request_id": "search-L2-26120351-559",
+      "task": "ocr",
+      "profile_id": "X51006620414",
+      "arrival_ms": 1361506.5188185375
+    },
+    {
+      "request_id": "search-L2-26120351-560",
+      "task": "image",
+      "profile_id": "common-topimages-779-924e9bce6937be1d1f60cd1ce2fac7af713e1d67",
+      "arrival_ms": 1363248.9698014762
+    },
+    {
+      "request_id": "search-L2-26120351-561",
+      "task": "ocr",
+      "profile_id": "X51005719886",
+      "arrival_ms": 1368323.6787585053
+    },
+    {
+      "request_id": "search-L2-26120351-562",
+      "task": "ocr",
+      "profile_id": "X51007103578",
+      "arrival_ms": 1373090.2926961135
+    },
+    {
+      "request_id": "search-L2-26120351-563",
+      "task": "ocr",
+      "profile_id": "X51005712039",
+      "arrival_ms": 1376442.6083660442
+    },
+    {
+      "request_id": "search-L2-26120351-564",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-518bba1a0ddb1ef3f3450b69",
+      "arrival_ms": 1376804.8584802968
+    },
+    {
+      "request_id": "search-L2-26120351-565",
+      "task": "image",
+      "profile_id": "common-topimages-404-c588115a44ba07e9b0d8df5e6dc9b7df88111d28",
+      "arrival_ms": 1380608.8862492333
+    },
+    {
+      "request_id": "search-L2-26120351-566",
+      "task": "ocr",
+      "profile_id": "X51007339157",
+      "arrival_ms": 1382059.0961981274
+    },
+    {
+      "request_id": "search-L2-26120351-567",
+      "task": "asr",
+      "profile_id": "librispeech-clean-6313-66129-0023",
+      "arrival_ms": 1387915.546007085
+    },
+    {
+      "request_id": "search-L2-26120351-568",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-a7959e91e337a27228e1c078",
+      "arrival_ms": 1392451.8740770968
+    },
+    {
+      "request_id": "search-L2-26120351-569",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-88176e46600113ec0b658387",
+      "arrival_ms": 1392949.5250811137
+    },
+    {
+      "request_id": "search-L2-26120351-570",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-31bfedbdfbc81089df511fec",
+      "arrival_ms": 1394967.0271931146
+    },
+    {
+      "request_id": "search-L2-26120351-571",
+      "task": "ocr",
+      "profile_id": "X51007103578",
+      "arrival_ms": 1401378.6904218993
+    },
+    {
+      "request_id": "search-L2-26120351-572",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-31bfedbdfbc81089df511fec",
+      "arrival_ms": 1403654.3706623306
+    },
+    {
+      "request_id": "search-L2-26120351-573",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-786cfb17a2a9bf290e5a67ce",
+      "arrival_ms": 1415688.5058476026
+    },
+    {
+      "request_id": "search-L2-26120351-574",
+      "task": "image",
+      "profile_id": "common-topimages-953-8dc1677a36f7696e43a664d5b590b0cb3624ebcc",
+      "arrival_ms": 1421105.9937246274
+    },
+    {
+      "request_id": "search-L2-26120351-575",
+      "task": "asr",
+      "profile_id": "librispeech-clean-3000-15664-0019",
+      "arrival_ms": 1424602.7497391521
+    },
+    {
+      "request_id": "search-L2-26120351-576",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-afea4097bb292f29337dfbae",
+      "arrival_ms": 1424985.765711424
+    },
+    {
+      "request_id": "search-L2-26120351-577",
+      "task": "image",
+      "profile_id": "common-topimages-954-8b7e820e6fe18afb85030d4e0f06a69ce4e446da",
+      "arrival_ms": 1429904.2984170383
+    },
+    {
+      "request_id": "search-L2-26120351-578",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-afea4097bb292f29337dfbae",
+      "arrival_ms": 1431707.845275874
+    },
+    {
+      "request_id": "search-L2-26120351-579",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-c839f6e57af5cf1a9d959c87",
+      "arrival_ms": 1432565.429014975
+    },
+    {
+      "request_id": "search-L2-26120351-580",
+      "task": "asr",
+      "profile_id": "librispeech-clean-1221-135766-0012",
+      "arrival_ms": 1434076.6088948317
+    },
+    {
+      "request_id": "search-L2-26120351-581",
+      "task": "asr",
+      "profile_id": "librispeech-clean-5105-28240-0017",
+      "arrival_ms": 1437285.9895417707
+    },
+    {
+      "request_id": "search-L2-26120351-582",
+      "task": "ocr",
+      "profile_id": "X51007339650",
+      "arrival_ms": 1438473.9938186614
+    },
+    {
+      "request_id": "search-L2-26120351-583",
+      "task": "ocr",
+      "profile_id": "X51006328919",
+      "arrival_ms": 1441962.9090872898
+    },
+    {
+      "request_id": "search-L2-26120351-584",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-8314ad93ba518c1d344c8c2a",
+      "arrival_ms": 1442965.027370662
+    },
+    {
+      "request_id": "search-L2-26120351-585",
+      "task": "ocr",
+      "profile_id": "X51005712039",
+      "arrival_ms": 1443155.0672422347
+    },
+    {
+      "request_id": "search-L2-26120351-586",
+      "task": "asr",
+      "profile_id": "librispeech-clean-672-122797-0064",
+      "arrival_ms": 1444538.036212624
+    },
+    {
+      "request_id": "search-L2-26120351-587",
+      "task": "ocr",
+      "profile_id": "X51006620414",
+      "arrival_ms": 1445635.2994918965
+    },
+    {
+      "request_id": "search-L2-26120351-588",
+      "task": "asr",
+      "profile_id": "librispeech-clean-672-122797-0064",
+      "arrival_ms": 1448255.9187491445
+    },
+    {
+      "request_id": "search-L2-26120351-589",
+      "task": "image",
+      "profile_id": "common-topimages-954-c1c692a592c065f357ec0a30844782b675f593a2",
+      "arrival_ms": 1449576.320144904
+    },
+    {
+      "request_id": "search-L2-26120351-590",
+      "task": "image",
+      "profile_id": "common-topimages-130-e7bc45d68f13819a3178edfca0b9b21745719ce5",
+      "arrival_ms": 1457387.372906798
+    },
+    {
+      "request_id": "search-L2-26120351-591",
+      "task": "asr",
+      "profile_id": "librispeech-clean-6829-68771-0016",
+      "arrival_ms": 1459496.5853623997
+    },
+    {
+      "request_id": "search-L2-26120351-592",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-786cfb17a2a9bf290e5a67ce",
+      "arrival_ms": 1460035.144902035
+    },
+    {
+      "request_id": "search-L2-26120351-593",
+      "task": "image",
+      "profile_id": "common-topimages-604-58bba5a3457192234b6797f78b74358345ebd822",
+      "arrival_ms": 1460933.3584994385
+    },
+    {
+      "request_id": "search-L2-26120351-594",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-a7959e91e337a27228e1c078",
+      "arrival_ms": 1463311.5328649776
+    },
+    {
+      "request_id": "search-L2-26120351-595",
+      "task": "image",
+      "profile_id": "common-topimages-805-850a1082a0e8ba58952d4ea8603c437217c118e1",
+      "arrival_ms": 1463584.3113380847
+    },
+    {
+      "request_id": "search-L2-26120351-596",
+      "task": "ocr",
+      "profile_id": "X51006913068",
+      "arrival_ms": 1464246.3713554638
+    },
+    {
+      "request_id": "search-L2-26120351-597",
+      "task": "asr",
+      "profile_id": "librispeech-clean-8842-302203-0001",
+      "arrival_ms": 1464635.3954704746
+    },
+    {
+      "request_id": "search-L2-26120351-598",
+      "task": "asr",
+      "profile_id": "librispeech-clean-2300-131720-0024",
+      "arrival_ms": 1467254.3429778388
+    },
+    {
+      "request_id": "search-L2-26120351-599",
+      "task": "asr",
+      "profile_id": "librispeech-clean-4446-2273-0009",
+      "arrival_ms": 1470670.2711822083
+    },
+    {
+      "request_id": "search-L2-26120351-600",
+      "task": "image",
+      "profile_id": "common-topimages-805-70b060a288599a6bf95c379660928edd0119b4e8",
+      "arrival_ms": 1472983.6133233423
+    },
+    {
+      "request_id": "search-L2-26120351-601",
+      "task": "asr",
+      "profile_id": "librispeech-clean-672-122797-0064",
+      "arrival_ms": 1479588.2558878819
+    },
+    {
+      "request_id": "search-L2-26120351-602",
+      "task": "asr",
+      "profile_id": "librispeech-clean-6829-68771-0016",
+      "arrival_ms": 1480345.4797090434
+    },
+    {
+      "request_id": "search-L2-26120351-603",
+      "task": "image",
+      "profile_id": "common-topimages-879-53ada5e998f4ff148302fbce98ac41a5dc3e09c0",
+      "arrival_ms": 1483235.1576111051
+    },
+    {
+      "request_id": "search-L2-26120351-604",
+      "task": "asr",
+      "profile_id": "librispeech-clean-7127-75946-0000",
+      "arrival_ms": 1492870.3745005468
+    },
+    {
+      "request_id": "search-L2-26120351-605",
+      "task": "image",
+      "profile_id": "common-topimages-954-b82127e6e2b512f19d56a4a4240f59374b11d76e",
+      "arrival_ms": 1496673.1478646696
+    },
+    {
+      "request_id": "search-L2-26120351-606",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-8314ad93ba518c1d344c8c2a",
+      "arrival_ms": 1496836.5124039068
+    },
+    {
+      "request_id": "search-L2-26120351-607",
+      "task": "ocr",
+      "profile_id": "X51005746140",
+      "arrival_ms": 1497478.5743289313
+    },
+    {
+      "request_id": "search-L2-26120351-608",
+      "task": "ocr",
+      "profile_id": "X51005712039",
+      "arrival_ms": 1500095.3346491389
+    },
+    {
+      "request_id": "search-L2-26120351-609",
+      "task": "asr",
+      "profile_id": "librispeech-clean-3570-5696-0005",
+      "arrival_ms": 1500172.4507006872
+    },
+    {
+      "request_id": "search-L2-26120351-610",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-860f6c37465bd931efc71247",
+      "arrival_ms": 1500595.6143190856
+    },
+    {
+      "request_id": "search-L2-26120351-611",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-ca3ea9f7d51171bb033cf6f9",
+      "arrival_ms": 1503489.0024200547
+    },
+    {
+      "request_id": "search-L2-26120351-612",
+      "task": "asr",
+      "profile_id": "librispeech-clean-1221-135766-0012",
+      "arrival_ms": 1505529.5287509842
+    },
+    {
+      "request_id": "search-L2-26120351-613",
+      "task": "asr",
+      "profile_id": "librispeech-clean-2300-131720-0024",
+      "arrival_ms": 1506958.839239118
+    },
+    {
+      "request_id": "search-L2-26120351-614",
+      "task": "ocr",
+      "profile_id": "X51005712039",
+      "arrival_ms": 1507776.6567785314
+    },
+    {
+      "request_id": "search-L2-26120351-615",
+      "task": "image",
+      "profile_id": "common-topimages-340-c90306b60cf4200dc415fa3387dc6c2b2ea619c4",
+      "arrival_ms": 1509742.4797511157
+    },
+    {
+      "request_id": "search-L2-26120351-616",
+      "task": "asr",
+      "profile_id": "librispeech-clean-3000-15664-0019",
+      "arrival_ms": 1510800.1835840747
+    },
+    {
+      "request_id": "search-L2-26120351-617",
+      "task": "asr",
+      "profile_id": "librispeech-clean-6319-64726-0003",
+      "arrival_ms": 1510826.0570536957
+    },
+    {
+      "request_id": "search-L2-26120351-618",
+      "task": "asr",
+      "profile_id": "librispeech-clean-8842-302203-0001",
+      "arrival_ms": 1511439.128434545
+    },
+    {
+      "request_id": "search-L2-26120351-619",
+      "task": "asr",
+      "profile_id": "librispeech-clean-251-118436-0019",
+      "arrival_ms": 1512437.9589011786
+    },
+    {
+      "request_id": "search-L2-26120351-620",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-ca3ea9f7d51171bb033cf6f9",
+      "arrival_ms": 1512632.544101184
+    },
+    {
+      "request_id": "search-L2-26120351-621",
+      "task": "asr",
+      "profile_id": "librispeech-clean-5105-28240-0021",
+      "arrival_ms": 1517350.906047581
+    },
+    {
+      "request_id": "search-L2-26120351-622",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-1096ac22804b279e8c017782",
+      "arrival_ms": 1520733.010630446
+    },
+    {
+      "request_id": "search-L2-26120351-623",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-31bfedbdfbc81089df511fec",
+      "arrival_ms": 1520924.6522219118
+    },
+    {
+      "request_id": "search-L2-26120351-624",
+      "task": "image",
+      "profile_id": "common-topimages-130-c5fcefccb90cb4a72231ebad21c0ae027b117150",
+      "arrival_ms": 1521433.1009191575
+    },
+    {
+      "request_id": "search-L2-26120351-625",
+      "task": "image",
+      "profile_id": "common-topimages-953-4812253f84d7cc6f2a51fdd5ac323578c1585e0d",
+      "arrival_ms": 1522889.9683245108
+    },
+    {
+      "request_id": "search-L2-26120351-626",
+      "task": "image",
+      "profile_id": "common-topimages-953-8dc1677a36f7696e43a664d5b590b0cb3624ebcc",
+      "arrival_ms": 1530537.410545139
+    },
+    {
+      "request_id": "search-L2-26120351-627",
+      "task": "image",
+      "profile_id": "common-topimages-954-8356cdc3e54f18434d99e4b05fa76a998598e3fd",
+      "arrival_ms": 1537189.5811537295
+    },
+    {
+      "request_id": "search-L2-26120351-628",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-88176e46600113ec0b658387",
+      "arrival_ms": 1546246.0673372145
+    },
+    {
+      "request_id": "search-L2-26120351-629",
+      "task": "asr",
+      "profile_id": "librispeech-clean-6319-64726-0003",
+      "arrival_ms": 1550933.5939462804
+    },
+    {
+      "request_id": "search-L2-26120351-630",
+      "task": "ocr",
+      "profile_id": "X51005719886",
+      "arrival_ms": 1558444.0261461092
+    },
+    {
+      "request_id": "search-L2-26120351-631",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-afea4097bb292f29337dfbae",
+      "arrival_ms": 1558925.4945546684
+    },
+    {
+      "request_id": "search-L2-26120351-632",
+      "task": "asr",
+      "profile_id": "librispeech-clean-1221-135766-0012",
+      "arrival_ms": 1566173.4778081332
+    },
+    {
+      "request_id": "search-L2-26120351-633",
+      "task": "asr",
+      "profile_id": "librispeech-clean-8842-302203-0001",
+      "arrival_ms": 1567869.9804018922
+    },
+    {
+      "request_id": "search-L2-26120351-634",
+      "task": "image",
+      "profile_id": "common-topimages-130-e7bc45d68f13819a3178edfca0b9b21745719ce5",
+      "arrival_ms": 1570669.196831569
+    },
+    {
+      "request_id": "search-L2-26120351-635",
+      "task": "asr",
+      "profile_id": "librispeech-clean-6313-66129-0023",
+      "arrival_ms": 1574163.1942530212
+    },
+    {
+      "request_id": "search-L2-26120351-636",
+      "task": "asr",
+      "profile_id": "librispeech-clean-5105-28240-0017",
+      "arrival_ms": 1574941.2585939004
+    },
+    {
+      "request_id": "search-L2-26120351-637",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-860f6c37465bd931efc71247",
+      "arrival_ms": 1588685.930514922
+    },
+    {
+      "request_id": "search-L2-26120351-638",
+      "task": "image",
+      "profile_id": "common-topimages-953-3c20dda773ef007c48c97ade4e821ef5993136ed",
+      "arrival_ms": 1592682.7596322375
+    },
+    {
+      "request_id": "search-L2-26120351-639",
+      "task": "image",
+      "profile_id": "common-topimages-953-8dc1677a36f7696e43a664d5b590b0cb3624ebcc",
+      "arrival_ms": 1595327.7541360704
+    },
+    {
+      "request_id": "search-L2-26120351-640",
+      "task": "ocr",
+      "profile_id": "X51005568914",
+      "arrival_ms": 1601371.762466386
+    },
+    {
+      "request_id": "search-L2-26120351-641",
+      "task": "image",
+      "profile_id": "common-topimages-604-77713c9cec82cc1e59c68845225d06e971d8a662",
+      "arrival_ms": 1605226.0267932375
+    },
+    {
+      "request_id": "search-L2-26120351-642",
+      "task": "asr",
+      "profile_id": "librispeech-clean-4446-2273-0009",
+      "arrival_ms": 1606387.2087839735
+    },
+    {
+      "request_id": "search-L2-26120351-643",
+      "task": "image",
+      "profile_id": "common-topimages-130-91580d8e775add71ee91bc06ea1513f7f8e4fed0",
+      "arrival_ms": 1608694.922523483
+    },
+    {
+      "request_id": "search-L2-26120351-644",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-020140d2d0bfa918fb37308a",
+      "arrival_ms": 1610730.729007554
+    },
+    {
+      "request_id": "search-L2-26120351-645",
+      "task": "ocr",
+      "profile_id": "X51006328919",
+      "arrival_ms": 1615649.8403250554
+    },
+    {
+      "request_id": "search-L2-26120351-646",
+      "task": "asr",
+      "profile_id": "librispeech-clean-5105-28240-0017",
+      "arrival_ms": 1615777.5573925707
+    },
+    {
+      "request_id": "search-L2-26120351-647",
+      "task": "image",
+      "profile_id": "common-topimages-879-5bc9b7dc38c3b9d83106884553221d7b6d0a0e33",
+      "arrival_ms": 1616843.0066034836
+    },
+    {
+      "request_id": "search-L2-26120351-648",
+      "task": "asr",
+      "profile_id": "librispeech-clean-6829-68771-0016",
+      "arrival_ms": 1624029.5110626933
+    },
+    {
+      "request_id": "search-L2-26120351-649",
+      "task": "asr",
+      "profile_id": "librispeech-clean-672-122797-0064",
+      "arrival_ms": 1625944.5041306333
+    },
+    {
+      "request_id": "search-L2-26120351-650",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-786cfb17a2a9bf290e5a67ce",
+      "arrival_ms": 1626482.8107245457
+    },
+    {
+      "request_id": "search-L2-26120351-651",
+      "task": "ocr",
+      "profile_id": "X51005568898",
+      "arrival_ms": 1632703.6425755091
+    },
+    {
+      "request_id": "search-L2-26120351-652",
+      "task": "image",
+      "profile_id": "common-topimages-779-7f66212a159ba5b3f48adfdfefd4a3ed39946978",
+      "arrival_ms": 1637715.807041894
+    },
+    {
+      "request_id": "search-L2-26120351-653",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-e321b2b96931488d50d07187",
+      "arrival_ms": 1638587.6611776343
+    },
+    {
+      "request_id": "search-L2-26120351-654",
+      "task": "image",
+      "profile_id": "common-topimages-604-77713c9cec82cc1e59c68845225d06e971d8a662",
+      "arrival_ms": 1639237.3357541913
+    },
+    {
+      "request_id": "search-L2-26120351-655",
+      "task": "image",
+      "profile_id": "common-topimages-130-c5fcefccb90cb4a72231ebad21c0ae027b117150",
+      "arrival_ms": 1645263.884962435
+    },
+    {
+      "request_id": "search-L2-26120351-656",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-1096ac22804b279e8c017782",
+      "arrival_ms": 1645642.9536410365
+    },
+    {
+      "request_id": "search-L2-26120351-657",
+      "task": "image",
+      "profile_id": "common-topimages-604-58bba5a3457192234b6797f78b74358345ebd822",
+      "arrival_ms": 1653335.4896963388
+    },
+    {
+      "request_id": "search-L2-26120351-658",
+      "task": "asr",
+      "profile_id": "librispeech-clean-4446-2273-0009",
+      "arrival_ms": 1654885.3440184668
+    },
+    {
+      "request_id": "search-L2-26120351-659",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-c839f6e57af5cf1a9d959c87",
+      "arrival_ms": 1657610.1159994174
+    },
+    {
+      "request_id": "search-L2-26120351-660",
+      "task": "image",
+      "profile_id": "common-topimages-954-c1c692a592c065f357ec0a30844782b675f593a2",
+      "arrival_ms": 1658019.9639460507
+    },
+    {
+      "request_id": "search-L2-26120351-661",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-31bfedbdfbc81089df511fec",
+      "arrival_ms": 1662025.947424744
+    },
+    {
+      "request_id": "search-L2-26120351-662",
+      "task": "image",
+      "profile_id": "common-topimages-954-8b7e820e6fe18afb85030d4e0f06a69ce4e446da",
+      "arrival_ms": 1662932.2602157583
+    },
+    {
+      "request_id": "search-L2-26120351-663",
+      "task": "asr",
+      "profile_id": "librispeech-clean-4446-2273-0009",
+      "arrival_ms": 1663343.1335207783
+    },
+    {
+      "request_id": "search-L2-26120351-664",
+      "task": "asr",
+      "profile_id": "librispeech-clean-5105-28240-0021",
+      "arrival_ms": 1664386.6823316808
+    },
+    {
+      "request_id": "search-L2-26120351-665",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-020140d2d0bfa918fb37308a",
+      "arrival_ms": 1669625.7642247935
+    },
+    {
+      "request_id": "search-L2-26120351-666",
+      "task": "image",
+      "profile_id": "common-topimages-954-b82127e6e2b512f19d56a4a4240f59374b11d76e",
+      "arrival_ms": 1670809.5773087249
+    },
+    {
+      "request_id": "search-L2-26120351-667",
+      "task": "asr",
+      "profile_id": "librispeech-clean-5105-28240-0021",
+      "arrival_ms": 1672785.3251763126
+    },
+    {
+      "request_id": "search-L2-26120351-668",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-88176e46600113ec0b658387",
+      "arrival_ms": 1672833.6580120765
+    },
+    {
+      "request_id": "search-L2-26120351-669",
+      "task": "ocr",
+      "profile_id": "X51005568898",
+      "arrival_ms": 1674232.4586340028
+    },
+    {
+      "request_id": "search-L2-26120351-670",
+      "task": "image",
+      "profile_id": "common-topimages-953-8dc1677a36f7696e43a664d5b590b0cb3624ebcc",
+      "arrival_ms": 1677590.4850527006
+    },
+    {
+      "request_id": "search-L2-26120351-671",
+      "task": "ocr",
+      "profile_id": "X51006620414",
+      "arrival_ms": 1689873.5598882611
+    },
+    {
+      "request_id": "search-L2-26120351-672",
+      "task": "asr",
+      "profile_id": "librispeech-clean-5105-28240-0021",
+      "arrival_ms": 1694644.7595224318
+    },
+    {
+      "request_id": "search-L2-26120351-673",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-8314ad93ba518c1d344c8c2a",
+      "arrival_ms": 1695433.1809108593
+    },
+    {
+      "request_id": "search-L2-26120351-674",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-afea4097bb292f29337dfbae",
+      "arrival_ms": 1696561.7334519576
+    },
+    {
+      "request_id": "search-L2-26120351-675",
+      "task": "image",
+      "profile_id": "common-topimages-604-8e96e913d515a5cada52f1c59439a84357463f7b",
+      "arrival_ms": 1696942.436998811
+    },
+    {
+      "request_id": "search-L2-26120351-676",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-518bba1a0ddb1ef3f3450b69",
+      "arrival_ms": 1699996.6737832492
+    },
+    {
+      "request_id": "search-L2-26120351-677",
+      "task": "ocr",
+      "profile_id": "X51007339650",
+      "arrival_ms": 1703556.0850491798
+    },
+    {
+      "request_id": "search-L2-26120351-678",
+      "task": "image",
+      "profile_id": "common-topimages-953-c2a47e0ed106e98efd34a43b5f03ced9d2c85b1a",
+      "arrival_ms": 1705602.425411253
+    },
+    {
+      "request_id": "search-L2-26120351-679",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-c839f6e57af5cf1a9d959c87",
+      "arrival_ms": 1705813.3431549193
+    },
+    {
+      "request_id": "search-L2-26120351-680",
+      "task": "ocr",
+      "profile_id": "X51005746140",
+      "arrival_ms": 1705887.3958978062
+    },
+    {
+      "request_id": "search-L2-26120351-681",
+      "task": "ocr",
+      "profile_id": "X51007339157",
+      "arrival_ms": 1707635.863762355
+    },
+    {
+      "request_id": "search-L2-26120351-682",
+      "task": "asr",
+      "profile_id": "librispeech-clean-6313-66129-0023",
+      "arrival_ms": 1708064.915932203
+    },
+    {
+      "request_id": "search-L2-26120351-683",
+      "task": "ocr",
+      "profile_id": "X51006913068",
+      "arrival_ms": 1709359.6302421778
+    },
+    {
+      "request_id": "search-L2-26120351-684",
+      "task": "image",
+      "profile_id": "common-topimages-953-3c20dda773ef007c48c97ade4e821ef5993136ed",
+      "arrival_ms": 1714286.0097893337
+    },
+    {
+      "request_id": "search-L2-26120351-685",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-786cfb17a2a9bf290e5a67ce",
+      "arrival_ms": 1714509.7783733313
+    },
+    {
+      "request_id": "search-L2-26120351-686",
+      "task": "image",
+      "profile_id": "common-topimages-879-7c8348940e612ffed82d6d0474d23fdff3f5ce8d",
+      "arrival_ms": 1717496.4477688933
+    },
+    {
+      "request_id": "search-L2-26120351-687",
+      "task": "ocr",
+      "profile_id": "X51005712039",
+      "arrival_ms": 1717578.0014883108
+    },
+    {
+      "request_id": "search-L2-26120351-688",
+      "task": "asr",
+      "profile_id": "librispeech-clean-251-118436-0019",
+      "arrival_ms": 1718541.0076705685
+    },
+    {
+      "request_id": "search-L2-26120351-689",
+      "task": "asr",
+      "profile_id": "librispeech-clean-6319-64726-0003",
+      "arrival_ms": 1718644.9186776455
+    },
+    {
+      "request_id": "search-L2-26120351-690",
+      "task": "ocr",
+      "profile_id": "X51005712039",
+      "arrival_ms": 1721220.0921223294
+    },
+    {
+      "request_id": "search-L2-26120351-691",
+      "task": "asr",
+      "profile_id": "librispeech-clean-5105-28240-0017",
+      "arrival_ms": 1722006.1592204056
+    },
+    {
+      "request_id": "search-L2-26120351-692",
+      "task": "image",
+      "profile_id": "common-topimages-879-7c8348940e612ffed82d6d0474d23fdff3f5ce8d",
+      "arrival_ms": 1722703.0687039134
+    },
+    {
+      "request_id": "search-L2-26120351-693",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-020140d2d0bfa918fb37308a",
+      "arrival_ms": 1724049.770126058
+    },
+    {
+      "request_id": "search-L2-26120351-694",
+      "task": "ocr",
+      "profile_id": "X51007339112",
+      "arrival_ms": 1731973.8515163248
+    },
+    {
+      "request_id": "search-L2-26120351-695",
+      "task": "asr",
+      "profile_id": "librispeech-clean-1284-134647-0000",
+      "arrival_ms": 1739258.5201276797
+    },
+    {
+      "request_id": "search-L2-26120351-696",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-88176e46600113ec0b658387",
+      "arrival_ms": 1748727.8809606684
+    },
+    {
+      "request_id": "search-L2-26120351-697",
+      "task": "asr",
+      "profile_id": "librispeech-clean-251-118436-0019",
+      "arrival_ms": 1752743.4072784903
+    },
+    {
+      "request_id": "search-L2-26120351-698",
+      "task": "asr",
+      "profile_id": "librispeech-clean-1221-135766-0012",
+      "arrival_ms": 1761645.2919358981
+    },
+    {
+      "request_id": "search-L2-26120351-699",
+      "task": "ocr",
+      "profile_id": "X51007846353",
+      "arrival_ms": 1761656.8375048107
+    },
+    {
+      "request_id": "search-L2-26120351-700",
+      "task": "ocr",
+      "profile_id": "X51005719886",
+      "arrival_ms": 1762130.8931224532
+    },
+    {
+      "request_id": "search-L2-26120351-701",
+      "task": "image",
+      "profile_id": "common-topimages-953-c2a47e0ed106e98efd34a43b5f03ced9d2c85b1a",
+      "arrival_ms": 1762967.7516214792
+    },
+    {
+      "request_id": "search-L2-26120351-702",
+      "task": "asr",
+      "profile_id": "librispeech-clean-3570-5696-0005",
+      "arrival_ms": 1763756.3661594514
+    },
+    {
+      "request_id": "search-L2-26120351-703",
+      "task": "image",
+      "profile_id": "common-topimages-604-71131c3a8465c14c4b8ef9a56f434b473a4cea43",
+      "arrival_ms": 1764178.5425914943
+    },
+    {
+      "request_id": "search-L2-26120351-704",
+      "task": "image",
+      "profile_id": "common-topimages-954-8b7e820e6fe18afb85030d4e0f06a69ce4e446da",
+      "arrival_ms": 1767688.5676859245
+    },
+    {
+      "request_id": "search-L2-26120351-705",
+      "task": "asr",
+      "profile_id": "librispeech-clean-2300-131720-0024",
+      "arrival_ms": 1769424.7210271484
+    },
+    {
+      "request_id": "search-L2-26120351-706",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-a7959e91e337a27228e1c078",
+      "arrival_ms": 1769840.704315228
+    },
+    {
+      "request_id": "search-L2-26120351-707",
+      "task": "image",
+      "profile_id": "common-topimages-953-4812253f84d7cc6f2a51fdd5ac323578c1585e0d",
+      "arrival_ms": 1773211.2994950337
+    },
+    {
+      "request_id": "search-L2-26120351-708",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-1096ac22804b279e8c017782",
+      "arrival_ms": 1774520.5646903573
+    },
+    {
+      "request_id": "search-L2-26120351-709",
+      "task": "ocr",
+      "profile_id": "X51006913068",
+      "arrival_ms": 1775215.5902828886
+    },
+    {
+      "request_id": "search-L2-26120351-710",
+      "task": "asr",
+      "profile_id": "librispeech-clean-4446-2273-0009",
+      "arrival_ms": 1776297.2649001584
+    },
+    {
+      "request_id": "search-L2-26120351-711",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-c839f6e57af5cf1a9d959c87",
+      "arrival_ms": 1778821.1382868208
+    },
+    {
+      "request_id": "search-L2-26120351-712",
+      "task": "ocr",
+      "profile_id": "X51005746140",
+      "arrival_ms": 1781330.909537634
+    },
+    {
+      "request_id": "search-L2-26120351-713",
+      "task": "image",
+      "profile_id": "common-topimages-779-9d68ab450b75c03ebe59508f4540e9e40ab6c5e2",
+      "arrival_ms": 1787400.7486826722
+    },
+    {
+      "request_id": "search-L2-26120351-714",
+      "task": "image",
+      "profile_id": "common-topimages-953-3c20dda773ef007c48c97ade4e821ef5993136ed",
+      "arrival_ms": 1792987.5629014547
+    },
+    {
+      "request_id": "search-L2-26120351-715",
+      "task": "ocr",
+      "profile_id": "X51007846353",
+      "arrival_ms": 1793868.520303574
+    },
+    {
+      "request_id": "search-L2-26120351-716",
+      "task": "asr",
+      "profile_id": "librispeech-clean-672-122797-0064",
+      "arrival_ms": 1794458.496032729
+    },
+    {
+      "request_id": "search-L2-26120351-717",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-c839f6e57af5cf1a9d959c87",
+      "arrival_ms": 1795020.157931336
+    },
+    {
+      "request_id": "search-L2-26120351-718",
+      "task": "image",
+      "profile_id": "common-topimages-130-e7bc45d68f13819a3178edfca0b9b21745719ce5",
+      "arrival_ms": 1796665.8126463569
+    },
+    {
+      "request_id": "search-L2-26120351-719",
+      "task": "asr",
+      "profile_id": "librispeech-clean-1221-135766-0012",
+      "arrival_ms": 1797000.7420223388
+    },
+    {
+      "request_id": "search-L2-26120351-720",
+      "task": "ocr",
+      "profile_id": "X51005746140",
+      "arrival_ms": 1800248.4319101132
+    },
+    {
+      "request_id": "search-L2-26120351-721",
+      "task": "ocr",
+      "profile_id": "X51006328919",
+      "arrival_ms": 1800769.5589452058
+    },
+    {
+      "request_id": "search-L2-26120351-722",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-0d8a82b009261e9e9241a0c9",
+      "arrival_ms": 1801875.9941504616
+    },
+    {
+      "request_id": "search-L2-26120351-723",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-8314ad93ba518c1d344c8c2a",
+      "arrival_ms": 1805661.1386014298
+    },
+    {
+      "request_id": "search-L2-26120351-724",
+      "task": "asr",
+      "profile_id": "librispeech-clean-2300-131720-0024",
+      "arrival_ms": 1810247.1529238536
+    },
+    {
+      "request_id": "search-L2-26120351-725",
+      "task": "ocr",
+      "profile_id": "X51007339112",
+      "arrival_ms": 1815590.6983873066
+    },
+    {
+      "request_id": "search-L2-26120351-726",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-f085f5b950da60ad036093f2",
+      "arrival_ms": 1815834.877768072
+    },
+    {
+      "request_id": "search-L2-26120351-727",
+      "task": "asr",
+      "profile_id": "librispeech-clean-8842-302203-0001",
+      "arrival_ms": 1821195.691178993
+    },
+    {
+      "request_id": "search-L2-26120351-728",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-c839f6e57af5cf1a9d959c87",
+      "arrival_ms": 1827520.2822091673
+    },
+    {
+      "request_id": "search-L2-26120351-729",
+      "task": "image",
+      "profile_id": "common-topimages-879-7c8348940e612ffed82d6d0474d23fdff3f5ce8d",
+      "arrival_ms": 1828474.3111104998
+    },
+    {
+      "request_id": "search-L2-26120351-730",
+      "task": "ocr",
+      "profile_id": "X51005712039",
+      "arrival_ms": 1829489.603968562
+    },
+    {
+      "request_id": "search-L2-26120351-731",
+      "task": "image",
+      "profile_id": "common-topimages-879-5bc9b7dc38c3b9d83106884553221d7b6d0a0e33",
+      "arrival_ms": 1830939.981722392
+    },
+    {
+      "request_id": "search-L2-26120351-732",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-0d8a82b009261e9e9241a0c9",
+      "arrival_ms": 1833641.1734414503
+    },
+    {
+      "request_id": "search-L2-26120351-733",
+      "task": "asr",
+      "profile_id": "librispeech-clean-3570-5696-0005",
+      "arrival_ms": 1833992.498994115
+    },
+    {
+      "request_id": "search-L2-26120351-734",
+      "task": "ocr",
+      "profile_id": "X51007846286",
+      "arrival_ms": 1841443.3274265977
+    },
+    {
+      "request_id": "search-L2-26120351-735",
+      "task": "ocr",
+      "profile_id": "X51007846286",
+      "arrival_ms": 1842765.116017344
+    },
+    {
+      "request_id": "search-L2-26120351-736",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-afea4097bb292f29337dfbae",
+      "arrival_ms": 1843313.441746468
+    },
+    {
+      "request_id": "search-L2-26120351-737",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-31bfedbdfbc81089df511fec",
+      "arrival_ms": 1843747.5260189453
+    },
+    {
+      "request_id": "search-L2-26120351-738",
+      "task": "asr",
+      "profile_id": "librispeech-clean-6829-68771-0016",
+      "arrival_ms": 1847987.7329331238
+    },
+    {
+      "request_id": "search-L2-26120351-739",
+      "task": "asr",
+      "profile_id": "librispeech-clean-3570-5696-0005",
+      "arrival_ms": 1849455.5137786628
+    },
+    {
+      "request_id": "search-L2-26120351-740",
+      "task": "image",
+      "profile_id": "common-topimages-130-6f7a0d6fbb4592e1ab8291f1282f3828f42960cc",
+      "arrival_ms": 1850688.355690809
+    },
+    {
+      "request_id": "search-L2-26120351-741",
+      "task": "asr",
+      "profile_id": "librispeech-clean-6829-68771-0016",
+      "arrival_ms": 1855890.6910711534
+    },
+    {
+      "request_id": "search-L2-26120351-742",
+      "task": "image",
+      "profile_id": "common-topimages-953-4812253f84d7cc6f2a51fdd5ac323578c1585e0d",
+      "arrival_ms": 1856931.9952701677
+    },
+    {
+      "request_id": "search-L2-26120351-743",
+      "task": "asr",
+      "profile_id": "librispeech-clean-4446-2273-0009",
+      "arrival_ms": 1857719.0683097672
+    },
+    {
+      "request_id": "search-L2-26120351-744",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-8314ad93ba518c1d344c8c2a",
+      "arrival_ms": 1857832.562355259
+    },
+    {
+      "request_id": "search-L2-26120351-745",
+      "task": "ocr",
+      "profile_id": "X51007339112",
+      "arrival_ms": 1863484.9453734471
+    },
+    {
+      "request_id": "search-L2-26120351-746",
+      "task": "image",
+      "profile_id": "common-topimages-404-b5f0e2a7ea7d326fea1f1b9cf74449255a441d9c",
+      "arrival_ms": 1866224.9133797497
+    },
+    {
+      "request_id": "search-L2-26120351-747",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-a7959e91e337a27228e1c078",
+      "arrival_ms": 1867150.1297907478
+    },
+    {
+      "request_id": "search-L2-26120351-748",
+      "task": "ocr",
+      "profile_id": "X51007339157",
+      "arrival_ms": 1870075.6947069978
+    },
+    {
+      "request_id": "search-L2-26120351-749",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-e321b2b96931488d50d07187",
+      "arrival_ms": 1872929.4941900428
+    },
+    {
+      "request_id": "search-L2-26120351-750",
+      "task": "asr",
+      "profile_id": "librispeech-clean-251-118436-0019",
+      "arrival_ms": 1872968.274241549
+    },
+    {
+      "request_id": "search-L2-26120351-751",
+      "task": "ocr",
+      "profile_id": "X51007339157",
+      "arrival_ms": 1873743.4769014793
+    },
+    {
+      "request_id": "search-L2-26120351-752",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-afea4097bb292f29337dfbae",
+      "arrival_ms": 1878078.9412205701
+    },
+    {
+      "request_id": "search-L2-26120351-753",
+      "task": "ocr",
+      "profile_id": "X51007339112",
+      "arrival_ms": 1880251.764910536
+    },
+    {
+      "request_id": "search-L2-26120351-754",
+      "task": "ocr",
+      "profile_id": "X51005719886",
+      "arrival_ms": 1882705.241283423
+    },
+    {
+      "request_id": "search-L2-26120351-755",
+      "task": "image",
+      "profile_id": "common-topimages-555-a055c1413ce50f4d955ba35534e30fff4cff8949",
+      "arrival_ms": 1883498.6957053356
+    },
+    {
+      "request_id": "search-L2-26120351-756",
+      "task": "image",
+      "profile_id": "common-topimages-340-a68f0ac57b93813de212b4576522977f484607e9",
+      "arrival_ms": 1887390.4277629778
+    },
+    {
+      "request_id": "search-L2-26120351-757",
+      "task": "image",
+      "profile_id": "common-topimages-954-8b7e820e6fe18afb85030d4e0f06a69ce4e446da",
+      "arrival_ms": 1889204.5668912139
+    },
+    {
+      "request_id": "search-L2-26120351-758",
+      "task": "asr",
+      "profile_id": "librispeech-clean-8842-302203-0001",
+      "arrival_ms": 1890458.4751144364
+    },
+    {
+      "request_id": "search-L2-26120351-759",
+      "task": "asr",
+      "profile_id": "librispeech-clean-6313-66129-0023",
+      "arrival_ms": 1894204.2621621229
+    },
+    {
+      "request_id": "search-L2-26120351-760",
+      "task": "asr",
+      "profile_id": "librispeech-clean-3000-15664-0019",
+      "arrival_ms": 1896604.296274296
+    },
+    {
+      "request_id": "search-L2-26120351-761",
+      "task": "ocr",
+      "profile_id": "X51007846286",
+      "arrival_ms": 1896991.899255952
+    },
+    {
+      "request_id": "search-L2-26120351-762",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-88176e46600113ec0b658387",
+      "arrival_ms": 1898282.2056430483
+    },
+    {
+      "request_id": "search-L2-26120351-763",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-860f6c37465bd931efc71247",
+      "arrival_ms": 1901644.1008080414
+    },
+    {
+      "request_id": "search-L2-26120351-764",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-020140d2d0bfa918fb37308a",
+      "arrival_ms": 1906133.2928753255
+    },
+    {
+      "request_id": "search-L2-26120351-765",
+      "task": "ocr",
+      "profile_id": "X51007846353",
+      "arrival_ms": 1913041.6268582249
+    },
+    {
+      "request_id": "search-L2-26120351-766",
+      "task": "asr",
+      "profile_id": "librispeech-clean-7127-75946-0000",
+      "arrival_ms": 1913648.5847069738
+    },
+    {
+      "request_id": "search-L2-26120351-767",
+      "task": "asr",
+      "profile_id": "librispeech-clean-6319-64726-0003",
+      "arrival_ms": 1916186.1586450415
+    },
+    {
+      "request_id": "search-L2-26120351-768",
+      "task": "ocr",
+      "profile_id": "X51005712039",
+      "arrival_ms": 1916572.390364341
+    },
+    {
+      "request_id": "search-L2-26120351-769",
+      "task": "asr",
+      "profile_id": "librispeech-clean-3570-5696-0005",
+      "arrival_ms": 1924858.5033434764
+    },
+    {
+      "request_id": "search-L2-26120351-770",
+      "task": "ocr",
+      "profile_id": "X51007339157",
+      "arrival_ms": 1925338.3080111747
+    },
+    {
+      "request_id": "search-L2-26120351-771",
+      "task": "image",
+      "profile_id": "common-topimages-340-a68f0ac57b93813de212b4576522977f484607e9",
+      "arrival_ms": 1926785.7129929347
+    },
+    {
+      "request_id": "search-L2-26120351-772",
+      "task": "image",
+      "profile_id": "common-topimages-954-8b7e820e6fe18afb85030d4e0f06a69ce4e446da",
+      "arrival_ms": 1929846.0503829122
+    },
+    {
+      "request_id": "search-L2-26120351-773",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-860f6c37465bd931efc71247",
+      "arrival_ms": 1930166.9321034027
+    },
+    {
+      "request_id": "search-L2-26120351-774",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-ca3ea9f7d51171bb033cf6f9",
+      "arrival_ms": 1933229.0827452026
+    },
+    {
+      "request_id": "search-L2-26120351-775",
+      "task": "image",
+      "profile_id": "common-topimages-879-4db045de45f64519ae6cd41a6bd4a739ce16754a",
+      "arrival_ms": 1933551.9741713067
+    },
+    {
+      "request_id": "search-L2-26120351-776",
+      "task": "ocr",
+      "profile_id": "X51006328919",
+      "arrival_ms": 1937478.4447626588
+    },
+    {
+      "request_id": "search-L2-26120351-777",
+      "task": "ocr",
+      "profile_id": "X51005746140",
+      "arrival_ms": 1943342.0671024695
+    },
+    {
+      "request_id": "search-L2-26120351-778",
+      "task": "ocr",
+      "profile_id": "X51006913054",
+      "arrival_ms": 1952560.7682894901
+    },
+    {
+      "request_id": "search-L2-26120351-779",
+      "task": "image",
+      "profile_id": "common-topimages-555-6a6da0680ad1af9c651929646c6eebc6e64549a2",
+      "arrival_ms": 1953435.0126930256
+    },
+    {
+      "request_id": "search-L2-26120351-780",
+      "task": "ocr",
+      "profile_id": "X51006913068",
+      "arrival_ms": 1954598.6209882281
+    },
+    {
+      "request_id": "search-L2-26120351-781",
+      "task": "image",
+      "profile_id": "common-topimages-404-b5f0e2a7ea7d326fea1f1b9cf74449255a441d9c",
+      "arrival_ms": 1956345.695776199
+    },
+    {
+      "request_id": "search-L2-26120351-782",
+      "task": "image",
+      "profile_id": "common-topimages-404-c588115a44ba07e9b0d8df5e6dc9b7df88111d28",
+      "arrival_ms": 1957444.0314551978
+    },
+    {
+      "request_id": "search-L2-26120351-783",
+      "task": "asr",
+      "profile_id": "librispeech-clean-3000-15664-0019",
+      "arrival_ms": 1958383.0506544746
+    },
+    {
+      "request_id": "search-L2-26120351-784",
+      "task": "ocr",
+      "profile_id": "X51006913054",
+      "arrival_ms": 1961494.2171907271
+    },
+    {
+      "request_id": "search-L2-26120351-785",
+      "task": "ocr",
+      "profile_id": "X51005568914",
+      "arrival_ms": 1963119.3491619634
+    },
+    {
+      "request_id": "search-L2-26120351-786",
+      "task": "asr",
+      "profile_id": "librispeech-clean-3000-15664-0019",
+      "arrival_ms": 1963456.3150495188
+    },
+    {
+      "request_id": "search-L2-26120351-787",
+      "task": "ocr",
+      "profile_id": "X51005568914",
+      "arrival_ms": 1964122.6149467337
+    },
+    {
+      "request_id": "search-L2-26120351-788",
+      "task": "ocr",
+      "profile_id": "X51006913068",
+      "arrival_ms": 1966005.2860921759
+    },
+    {
+      "request_id": "search-L2-26120351-789",
+      "task": "image",
+      "profile_id": "common-topimages-555-a055c1413ce50f4d955ba35534e30fff4cff8949",
+      "arrival_ms": 1966100.7842615668
+    },
+    {
+      "request_id": "search-L2-26120351-790",
+      "task": "ocr",
+      "profile_id": "X51006620414",
+      "arrival_ms": 1966226.0139292632
+    },
+    {
+      "request_id": "search-L2-26120351-791",
+      "task": "image",
+      "profile_id": "common-topimages-555-6a6da0680ad1af9c651929646c6eebc6e64549a2",
+      "arrival_ms": 1968942.5141307735
+    },
+    {
+      "request_id": "search-L2-26120351-792",
+      "task": "asr",
+      "profile_id": "librispeech-clean-7127-75946-0000",
+      "arrival_ms": 1969129.1642191105
+    },
+    {
+      "request_id": "search-L2-26120351-793",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-ca3ea9f7d51171bb033cf6f9",
+      "arrival_ms": 1969535.837288132
+    },
+    {
+      "request_id": "search-L2-26120351-794",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-afea4097bb292f29337dfbae",
+      "arrival_ms": 1972664.560766213
+    },
+    {
+      "request_id": "search-L2-26120351-795",
+      "task": "image",
+      "profile_id": "common-topimages-404-a3d780383166ec6b38e79b5e921ddfeeeb029d38",
+      "arrival_ms": 1975256.5678223374
+    },
+    {
+      "request_id": "search-L2-26120351-796",
+      "task": "ocr",
+      "profile_id": "X51005746140",
+      "arrival_ms": 1979678.6045974917
+    },
+    {
+      "request_id": "search-L2-26120351-797",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-739fbf343a62b73fb8d1dfd3",
+      "arrival_ms": 1981826.6768805343
+    },
+    {
+      "request_id": "search-L2-26120351-798",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-a7959e91e337a27228e1c078",
+      "arrival_ms": 1982228.4918345036
+    },
+    {
+      "request_id": "search-L2-26120351-799",
+      "task": "text",
+      "profile_id": "tydiqa-new-native-f085f5b950da60ad036093f2",
+      "arrival_ms": 1999071.8677923335
+    }
+  ],
+  "horizon_ms": 2000000.0,
+  "rate": 0.4,
+  "counts": {
+    "image": 200,
+    "ocr": 200,
+    "asr": 200,
+    "text": 200
+  },
+  "trace_seed": 26120351,
+  "split": "search",
+  "task_weights": {
+    "text": 0.25,
+    "image": 0.25,
+    "ocr": 0.25,
+    "asr": 0.25
+  },
+  "parameters": {
+    "CV": 1,
+    "mode": "controlled-gamma",
+    "finite_sample_power": 0.9975363537953809,
+    "per_task": 200
+  },
+  "observed_interarrival_CV": 1.0000000000000018,
+  "trajectory_sha256": "51ec4fa560fd7cd928449f680095b4f2f526ed162e4f4bd1a9d0ea3d2409347f",
+  "generator": "Existing times(): N+1 exponential spacings; deterministic power to empirical CV1; 2000s scaling. Original balanced fixed counts/shuffle and middle-half input sampling generalized in count only.",
+  "input_lineage": "Per-task first N profiles of frozen H1 mother; original times(), fixed-count shuffle, original trace seed. Arrival times regenerated at each N."
+}

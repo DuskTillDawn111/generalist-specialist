@@ -1,0 +1,23 @@
+{
+  "status": "BUILT",
+  "output": "/root/autodl-tmp/generalist-specialist-project/artifacts/reproduction-distributions/r2/gsdeploy-official.tar.gz",
+  "sha256": "2df96587b2675b172245b0976bff0c7a95d3df3aadff1df5e70d1152e889b200",
+  "archive_bytes": 322200997,
+  "previous_archive_sha256": "f7584efd17db3dca82883cf50e0fe9f5f11d4260a5277526ea5f13e9f76cf980",
+  "original_payload_files": 11035,
+  "preserved_original_payloads": true,
+  "added_payloads": {
+    "/root/autodl-tmp/gsdeploy-assets/envs/pwas-cpu/lib/python3.10/site-packages/cloudpickle/__init__.py": "12b2b2beaa8012b3a46c2a30ae2ce11a937d0cdf93683db642da88f4243db03c",
+    "/root/autodl-tmp/gsdeploy-assets/envs/pwas-cpu/lib/python3.10/site-packages/cloudpickle/cloudpickle.py": "29c2c0fee031a762ae3096fdbda4d5bdeec52c5510bbb998903ddd0ac7317917",
+    "/root/autodl-tmp/gsdeploy-assets/envs/pwas-cpu/lib/python3.10/site-packages/cloudpickle/cloudpickle_fast.py": "008e5929fd806cb3710fc957c8b0e9299cb3799da87c5b5d2b565616afde7357",
+    "/root/autodl-tmp/gsdeploy-assets/envs/pwas-cpu/lib/python3.10/site-packages/cloudpickle-3.1.2.dist-info/INSTALLER": "ceebae7b8927a3227e5303cf5e0f1f7b34bb542ad7250ac03fbcde36ec2f1508",
+    "/root/autodl-tmp/gsdeploy-assets/envs/pwas-cpu/lib/python3.10/site-packages/cloudpickle-3.1.2.dist-info/METADATA": "3d0263bfe9ee4f23b244bdcaff73acbe7a1957ebf82743b6ae42693adc48d721",
+    "/root/autodl-tmp/gsdeploy-assets/envs/pwas-cpu/lib/python3.10/site-packages/cloudpickle-3.1.2.dist-info/RECORD": "eba18f2bbc071b32144ab944c5e1a9097ef52ac22918af568dd7ea814199130f",
+    "/root/autodl-tmp/gsdeploy-assets/envs/pwas-cpu/lib/python3.10/site-packages/cloudpickle-3.1.2.dist-info/WHEEL": "1b68144734c4b66791f27add5d425f3620775585718a03d0f9b110ba3a4d88db",
+    "/root/autodl-tmp/gsdeploy-assets/envs/pwas-cpu/lib/python3.10/site-packages/cloudpickle-3.1.2.dist-info/licenses/LICENSE": "3029ea34173e9fdc233ad315dc6b100bd1ea71f529b1c1af97664a272fdc55f5"
+  },
+  "payload_files": 11043,
+  "scientific_source_changes": 0,
+  "new_experiments": 0,
+  "new_predictions": 0
+}

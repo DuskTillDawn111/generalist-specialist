@@ -1,0 +1,390 @@
+{
+  "schema": "gsdeploy.official-algorithm-selection.v1",
+  "version": "gsdeploy-gs-kgs-gs-pgs-selected-20261207",
+  "status": "USER_SELECTED_FROZEN",
+  "date": "2026-12-07 Asia/Shanghai",
+  "names": {
+    "framework": "GSDeploy",
+    "stage_I": "Generalist–Specialist Knapsack-Guided Search",
+    "stage_II": "Generalist–Specialist Path-Guided Scheduling"
+  },
+  "current_pointers": {
+    "configs/stage1-optimizer-current.json": {
+      "schema": "gsdeploy.stage1-optimizer-pointer.v2",
+      "version": "gsdeploy-gs-kgs-gs-pgs-selected-20261207",
+      "status": "USER_SELECTED_FROZEN",
+      "algorithm": "GS-KGS",
+      "full_name": "Generalist–Specialist Knapsack-Guided Search",
+      "entrypoint": "scripts/run_gs_kgs_current.py",
+      "optimizer": "tools.gs_kgs_candidate_20261203.optimizer:optimize",
+      "execution_adapter": "tools.official_algorithms_20261207.stage1:run",
+      "scientific_manifest": "experiments/gs-kgs-candidate-validation-20261203/candidate-seal-manifest.json",
+      "scientific_manifest_sha256": "d0a5847563af78ddcea11465cfa426374eab706ec7a653262d66002112d428a0",
+      "structure_exploration": true,
+      "diversity": false,
+      "max_evaluations": 256,
+      "initial_evaluations": 16,
+      "selection_manifest": "artifacts/official-algorithms-20261207/manifest.json",
+      "execution_python": "/root/autodl-tmp/gsdeploy-assets/envs/pwas-paper-baselines/bin/python"
+    },
+    "configs/dynamic-scheduler-current.json": {
+      "schema": "gsdeploy.dynamic-scheduler-pointer.v2",
+      "version": "gsdeploy-gs-kgs-gs-pgs-selected-20261207",
+      "status": "USER_SELECTED_FROZEN",
+      "algorithm": "GS-PGS",
+      "full_name": "Generalist–Specialist Path-Guided Scheduling",
+      "implementation": "Path10-FastView",
+      "entrypoint": "scripts/run_gs_pgs_current.py",
+      "policy_factory": "tools.official_algorithms_20261207.stage2:policy",
+      "policy_source": "gsdeploy_gpu_temporal_repeats_20261206/scripts/policies.py",
+      "policy_class": "Policy",
+      "decision_function": "select",
+      "method": "Ours",
+      "online_execution": "tools.official_algorithms_20261207.stage2:run",
+      "scientific_freeze": "gsdeploy_gpu_temporal_repeats_20261206/implementation-freeze.json",
+      "scientific_freeze_sha256": "baa659df4c6228bf6766c08e0f15a80ec7f78b5a5832031b8d2b85f3df27b3f4",
+      "horizon_ms": 900000,
+      "calendar_rounds": 4,
+      "internal_checkpoints": 60,
+      "internal_tick_ms": 15000,
+      "path_weight": 0.1,
+      "tolerance": 1e-10,
+      "full_predictions_per_decision": 0,
+      "compatible_datasets": [
+        "MAF1",
+        "MAF2"
+      ],
+      "fixed_deployment_origin": "historical Full WorkPrior",
+      "selection_manifest": "artifacts/official-algorithms-20261207/manifest.json",
+      "execution_python": "/root/autodl-tmp/gsdeploy-assets/envs/pwas-paper-baselines/bin/python"
+    },
+    "configs/gsdeploy-current.json": {
+      "schema": "gsdeploy.current-system.v2",
+      "runtime": "gsdeploy-gs-kgs-gs-pgs-selected-20261207",
+      "framework": "GSDeploy",
+      "entrypoint": "scripts/run_gsdeploy_current.py",
+      "predictor_pointer": "configs/predictor-current.json",
+      "optimizer_pointer": "configs/stage1-optimizer-current.json",
+      "scheduler_pointer": "configs/dynamic-scheduler-current.json",
+      "deployment_method": "GS-KGS",
+      "scheduling_method": "GS-PGS",
+      "scheduling_implementation": "Path10-FastView",
+      "stage_I_max_evaluations": 256,
+      "stage_I_initial_evaluations": 16,
+      "weights": [
+        1.0,
+        1.6,
+        0.05,
+        0.06
+      ],
+      "N_reference": 42778,
+      "energy_reference_J": 7466888.7,
+      "memory_limit_mib": 32768,
+      "memory_reference_mib": 32768,
+      "memory": "deployment component sum only",
+      "energy": "total energy over arrival window plus drain; no baseline subtraction",
+      "default_arrival_mode": "controlled_cv1",
+      "stage_II_sealed_scope": "Existing MAF1/MAF2 GPU inputs and historical Full fixed deployments; no automatic Stage I rerun or new deployment integration",
+      "dispatch": "One explicitly supplied stage job; no automatic pipeline or campaign",
+      "selection_manifest": "artifacts/official-algorithms-20261207/manifest.json"
+    }
+  },
+  "stage_I": {
+    "schema": "gsdeploy.stage1-optimizer-pointer.v2",
+    "version": "gsdeploy-gs-kgs-gs-pgs-selected-20261207",
+    "status": "USER_SELECTED_FROZEN",
+    "algorithm": "GS-KGS",
+    "full_name": "Generalist–Specialist Knapsack-Guided Search",
+    "entrypoint": "scripts/run_gs_kgs_current.py",
+    "optimizer": "tools.gs_kgs_candidate_20261203.optimizer:optimize",
+    "execution_adapter": "tools.official_algorithms_20261207.stage1:run",
+    "scientific_manifest": "experiments/gs-kgs-candidate-validation-20261203/candidate-seal-manifest.json",
+    "scientific_manifest_sha256": "d0a5847563af78ddcea11465cfa426374eab706ec7a653262d66002112d428a0",
+    "structure_exploration": true,
+    "diversity": false,
+    "max_evaluations": 256,
+    "initial_evaluations": 16,
+    "selection_manifest": "artifacts/official-algorithms-20261207/manifest.json",
+    "execution_python": "/root/autodl-tmp/gsdeploy-assets/envs/pwas-paper-baselines/bin/python"
+  },
+  "stage_II": {
+    "schema": "gsdeploy.dynamic-scheduler-pointer.v2",
+    "version": "gsdeploy-gs-kgs-gs-pgs-selected-20261207",
+    "status": "USER_SELECTED_FROZEN",
+    "algorithm": "GS-PGS",
+    "full_name": "Generalist–Specialist Path-Guided Scheduling",
+    "implementation": "Path10-FastView",
+    "entrypoint": "scripts/run_gs_pgs_current.py",
+    "policy_factory": "tools.official_algorithms_20261207.stage2:policy",
+    "policy_source": "gsdeploy_gpu_temporal_repeats_20261206/scripts/policies.py",
+    "policy_class": "Policy",
+    "decision_function": "select",
+    "method": "Ours",
+    "online_execution": "tools.official_algorithms_20261207.stage2:run",
+    "scientific_freeze": "gsdeploy_gpu_temporal_repeats_20261206/implementation-freeze.json",
+    "scientific_freeze_sha256": "baa659df4c6228bf6766c08e0f15a80ec7f78b5a5832031b8d2b85f3df27b3f4",
+    "horizon_ms": 900000,
+    "calendar_rounds": 4,
+    "internal_checkpoints": 60,
+    "internal_tick_ms": 15000,
+    "path_weight": 0.1,
+    "tolerance": 1e-10,
+    "full_predictions_per_decision": 0,
+    "compatible_datasets": [
+      "MAF1",
+      "MAF2"
+    ],
+    "fixed_deployment_origin": "historical Full WorkPrior",
+    "selection_manifest": "artifacts/official-algorithms-20261207/manifest.json",
+    "execution_python": "/root/autodl-tmp/gsdeploy-assets/envs/pwas-paper-baselines/bin/python"
+  },
+  "source_bindings": {
+    "tools/official_algorithms_20261207/__init__.py": "17af91bc58b06ae91029b23ef744f0c4899b373909795500004c912077272bfd",
+    "tools/official_algorithms_20261207/registry.py": "57c31dfe7106731aed2354f7d3ccb3210b4a017513bc27a9a75fdab9ef0ea352",
+    "tools/official_algorithms_20261207/stage1.py": "f08592e3f443349a69e7b46b54bb4b5f1545d2b6629baa7fb045f96b30a35ed9",
+    "tools/official_algorithms_20261207/stage2.py": "2233a7fd150cdc6fc70bdf9ecf0d7b26c2ae340c7184f15041a0192c6e69995f",
+    "tools/official_algorithms_20261207/cli.py": "ac187911fbb592fc7dfb129684468126ed605ee3a2694a4934689edf30673393",
+    "scripts/run_gs_kgs_current.py": "dab77b0e74c0f660b5a987588033542be7b0e0df87e11547165dc2120b200379",
+    "scripts/run_gs_pgs_current.py": "bee6cb59c5e7d6a07b529f5b67e7477896a58c543ef9e51ad96870547a1ab0f9",
+    "scripts/run_gsdeploy_current.py": "e9e6d3504215ef0140b07b9652000686113ebe2197626f9d73de23ad006e5126",
+    "configs/optimizer-current.json": "1d9ab5fbed7b8b126b24585630fc464530a0a715d18a4838d07808d705c59c04",
+    "configs/formal-deployment-current.json": "45b9bc784a49f9cb784089456765402ca8888be62fce9b21ba0591c3feff184b",
+    "configs/predictor-current.json": "b333a568ab20faccf4243b199f84c9b1b3350c19f2b84416f6d8345fd18c31ff"
+  },
+  "documentation_bindings": {
+    "README.md": "97bfa714444be8f0d187f8a10f2e2b1bc6ac32d6b933c102520ea3db193ec1a8",
+    "AGENTS.md": "3d27c3acadd0d9e9b5aff565871d4122f76224043a191b3936f5b5c050843e3c",
+    "docs/README.md": "7f65d4e3c9adf6de911709fc13de2ff5bb1df47e9067b705215c6b8a6635c583",
+    "docs/code_organization.zh.md": "cd42cb13b93547107c1972a65310c9a6e52d7995a3f4de15ff257d35941d2db9",
+    "scripts/README.md": "8a2a73dcf110ebbbd9900c536e78449e6a7168f4a615d85333d66196246ad937",
+    "tools/README.md": "5a386c69451107246e0ac720c3a7d17c507fc4fb4516593e1d503c2fb75346c4",
+    "docs/official-algorithms-20261207.zh.md": "ee1be14d92531892a15574883315db00025b10331d97c82a54cddea3392b9b5a",
+    "docs/official-algorithms-reproduction-20261207.zh.md": "28bf28ba145290f0d8ae1d44261c3929539879609b5da82e1dc950cf07616235"
+  },
+  "core_source_sha256": {
+    "tools/gs_kgs_candidate_20261203/optimizer.py": "e37bacee97209851f8510d5ccba36b125fcffddf49f81d14f8b9b5f148d9dfb9",
+    "tools/gs_kgs_selection_diversity_20261203/optimize.py": "928695edb4032e35e86d26c58311799bb030898edf40fc0c5d0e0d6281669928",
+    "tools/gs_kgs_selection_diversity_20261203/selection.py": "60afd6fc8e5d0ab6b092e83039686a1d83913dd12d43180358925c07bbf8baea",
+    "tools/gs_knapsack_global_search_20261203/global_search.py": "a1e9e5f9586c140f842b8b8773989f4575e962c0a8298356712bc8c72fe4182c",
+    "tools/gs_knapsack_global_search_20261203/local.py": "5a0774ed62df94f53f2bfd86edcd5aac083480d1877c103048c30ed5e4ab0e63",
+    "gsdeploy_gpu_temporal_repeats_20261206/scripts/policies.py": "4c6202ff5ffa5fac4375589603d9d9187c1b051a0f3474f9fa4db427373c22fa",
+    "gsdeploy_gpu_temporal_repeats_20261206/scripts/run.py": "7613c42270e3d7ff63f1bd0ecc4a7c676a1893fd27dcdd622b39d71e76cf78e1",
+    "gsdeploy_final_temporal_comparison/algorithms/retained_gs_aware/policy.py": "eda2c11703c769e121b0395b3b93f651b3becca404b2c00c4d015997a0919c8e",
+    "gsdeploy_final_temporal_comparison/optimized_calendar/fast.py": "efd75c2d9e7be56938ced59ddc3f117f72b2111eef00d7fc7653151dd0a43dd9",
+    "gsdeploy_final_temporal_comparison/aggregation_implementations/fast/aggregate.py": "5c7e7a47f5506aa6f2b7d7fa036cac965cdd0b1f2b0cade60060e5c33593b623",
+    "gsdeploy_final_temporal_comparison/state_view_implementation/state_view.py": "c316123f8ed4b2dd1c8f07909ddfea229c7856754f18e4b1fc9afce07109e006",
+    "gsdeploy_final_temporal_comparison/implementation/path_objective.py": "cfba814516be8ee7d474f8e9395fb11d2c7ac20ec27853cbfe39dc1443c42432"
+  },
+  "preserved_files": {
+    "README.md": {
+      "snapshot": "artifacts/official-algorithms-20261207/previous/README.md",
+      "sha256": "78e857c552d0530511adb80177c922c8d50b46dd6c2cfe18a4aeb82b4240ceea"
+    },
+    "AGENTS.md": {
+      "snapshot": "artifacts/official-algorithms-20261207/previous/AGENTS.md",
+      "sha256": "b40c634f0aa6669cffe4b25d9f9c4dbcb0a7a8bf6b7e12ef5410d46d601a808e"
+    },
+    "docs/README.md": {
+      "snapshot": "artifacts/official-algorithms-20261207/previous/docs/README.md",
+      "sha256": "8417790f5713166aefbbe6d9e6cea6556402bf03e1a36d9effa3db5917aff160"
+    },
+    "docs/code_organization.zh.md": {
+      "snapshot": "artifacts/official-algorithms-20261207/previous/docs/code_organization.zh.md",
+      "sha256": "2d828cbcd09180584f26f4e9f69fef81acb18d92f495ac78ff9a8ae24600923c"
+    },
+    "scripts/README.md": {
+      "snapshot": "artifacts/official-algorithms-20261207/previous/scripts/README.md",
+      "sha256": "5e3d8aaae13c060cbcd4736076bcbe92fcd38902cea34fc02cce74b830bb35c5"
+    },
+    "tools/README.md": {
+      "snapshot": "artifacts/official-algorithms-20261207/previous/tools/README.md",
+      "sha256": "5d3350175e7639b8c48ce4001774169277f139147137d56f47011f45b9c0816a"
+    },
+    "configs/stage1-optimizer-current.json": {
+      "snapshot": "artifacts/official-algorithms-20261207/previous/configs/stage1-optimizer-current.json",
+      "sha256": "3cdaa84eab63ae4940adab8abc88d7e802acecb2376b1c154e55eacb76c6c986"
+    },
+    "configs/dynamic-scheduler-current.json": {
+      "snapshot": "artifacts/official-algorithms-20261207/previous/configs/dynamic-scheduler-current.json",
+      "sha256": "bf9ddb48389c24671c4610bdf374c0839b4df1f30408d9cb623fcf81232eecb7"
+    },
+    "configs/gsdeploy-current.json": {
+      "snapshot": "artifacts/official-algorithms-20261207/previous/configs/gsdeploy-current.json",
+      "sha256": "3dfb023dcd405e28551a4a9cc2aff93c328dfeaaaebebf724a3b4a35719277c3"
+    }
+  },
+  "scientific_seals": [
+    {
+      "path": "experiments/gs-kgs-candidate-validation-20261203/candidate-seal-manifest.json",
+      "sha256": "d0a5847563af78ddcea11465cfa426374eab706ec7a653262d66002112d428a0",
+      "groups": [
+        "source_bindings",
+        "input_bindings",
+        "snapshot_bindings"
+      ]
+    },
+    {
+      "path": "artifacts/unified-predictor-v6-sealed-20261202/manifest.json",
+      "sha256": "fa20eecad1a5f5cfb4085a0ccf5dd8c5fa998a8c1e700db85997d68c1f84b9d8",
+      "groups": [
+        "source_bindings",
+        "archive_bindings"
+      ]
+    },
+    {
+      "path": "artifacts/workprior-full-sealed-20261203/manifest.json",
+      "sha256": "afc393e237a113edafaab33e48effbbdcc0ae316d950e52d3e4f13f4e8a0f7c1",
+      "groups": [
+        "source_bindings",
+        "archive_bindings",
+        "input_bindings"
+      ]
+    },
+    {
+      "path": "experiments/gs-kgs-formal-comparison/protocol.json",
+      "sha256": "89a7c27f457fa257ecdbe67236bca895352b6a632958f4335a72d3947a4e2a93",
+      "groups": [
+        "source_bindings",
+        "input_bindings"
+      ]
+    },
+    {
+      "path": "experiments/gs-kgs-high-load-formal-comparison/protocol.json",
+      "sha256": "6eae1be6d3a9e222076d53299cdf287c8ae968ade1a8f4c759c33c8f25dd47f7",
+      "groups": [
+        "source_bindings",
+        "input_bindings"
+      ]
+    },
+    {
+      "path": "experiments/gs-kgs-800-requests-20261205/protocol.json",
+      "sha256": "688385c7128fc2304127d1540635c947186404bd2a07986b23acc9fee43130a7",
+      "groups": [
+        "source_bindings",
+        "input_bindings"
+      ]
+    },
+    {
+      "path": "gsdeploy_gpu_temporal_repeats_20261206/protocol.json",
+      "sha256": "327b94ad9085101b70d7094dcfc453ac20aae8342d3726f62494bce153ef90a6",
+      "groups": [
+        "source_bindings"
+      ]
+    },
+    {
+      "path": "gsdeploy_gpu_temporal_repeats_20261206/implementation-freeze.json",
+      "sha256": "baa659df4c6228bf6766c08e0f15a80ec7f78b5a5832031b8d2b85f3df27b3f4",
+      "groups": [
+        "bindings"
+      ]
+    },
+    {
+      "path": "gsdeploy_gpu_temporal_repeats_20261206/native-admission.json",
+      "sha256": "329cd3d6892d8f51821e60adb967d255b51261dca6f51d40cdd868ae2b6f2ee3",
+      "groups": [
+        "bindings"
+      ]
+    },
+    {
+      "path": "gsdeploy_gpu_temporal_comparison_20261206/protocol.json",
+      "sha256": "7d94db0146c7a45e80cfcf4dd519d5bf90b50d83f883fa3305c52290828017d1",
+      "groups": [
+        "source_bindings"
+      ]
+    },
+    {
+      "path": "gsdeploy_gpu_temporal_comparison_20261206/implementation-freeze.json",
+      "sha256": "bab80b17ec7d929e2a6c7f57651733f00a22fbc154c543c1569c07e5f609a868",
+      "groups": [
+        "bindings"
+      ]
+    },
+    {
+      "path": "gsdeploy_gpu_temporal_comparison_20261206/native-admission.json",
+      "sha256": "329cd3d6892d8f51821e60adb967d255b51261dca6f51d40cdd868ae2b6f2ee3",
+      "groups": [
+        "bindings"
+      ]
+    },
+    {
+      "path": "gsdeploy_final_temporal_comparison/FREEZE.json",
+      "sha256": "a7ba623e1c5264fb6ab67b7081fe64a4f05701f47e9b3f0310a2ae743a143567",
+      "groups": [
+        "bindings"
+      ]
+    }
+  ],
+  "historical_evidence": [
+    {
+      "path": "experiments/gs-kgs-formal-comparison/MANIFEST.json",
+      "sha256": "8af97aae40c168b34650b3fac957d85bea8a04b44c2a155c19ec4cf029b1c1e0",
+      "groups": [
+        "files"
+      ],
+      "relative_to_manifest": true
+    },
+    {
+      "path": "experiments/gs-kgs-high-load-formal-comparison/MANIFEST.json",
+      "sha256": "5905a06b4199432ec573344820a4248c71ef0e4b5ec8f02d4fe1c8d29997dc87",
+      "groups": [
+        "files"
+      ],
+      "relative_to_manifest": true
+    },
+    {
+      "path": "experiments/gs-kgs-800-requests-20261205/MANIFEST.json",
+      "sha256": "f9bb63151574a29bb48b69f163e5a52ec439c888d073505c3b77e1b1e011576e",
+      "groups": [
+        "files"
+      ],
+      "relative_to_manifest": true
+    },
+    {
+      "path": "gsdeploy_gpu_temporal_repeats_20261206/MANIFEST.json",
+      "sha256": "4125180b6899cc9001102f0d26624e0369506059c5a26902c982e2f6e26f9bdd",
+      "groups": [
+        "bindings"
+      ],
+      "relative_to_manifest": true
+    },
+    {
+      "path": "gsdeploy_gpu_temporal_comparison_20261206/MANIFEST.json",
+      "sha256": "ff97c315f925ae956d839be7fbb850b37b1667ea4d1e60ed76079bfb20fc7b7c",
+      "groups": [
+        "bindings"
+      ],
+      "relative_to_manifest": true
+    }
+  ],
+  "evidence_anchors": {
+    "artifacts/official-algorithms-20261207/preservation.json": "979aab99b786c87d8ac297a5170657c56a318f8b394bec6fca43355b7783b762",
+    "figures/algorithm-pseudocode-gsdeploy-combined-20261206-v11/algorithm1-gsdeploy.tex": "eea885fc81209f74241a90ca1e1e131797fe2bc26494f0bc96fcf3c4e6b958d4",
+    "figures/algorithm-pseudocode-gsdeploy-combined-20261206-v11/provenance.json": "130ecc33972b3e5bb09dbe9ce93b5ac1569db9ef1a5f498c1c994a5cd46e5bd6",
+    "experiments/formal_temporal_scheduling_lexicographic_full_20261203/DEPLOYMENT_FREEZE.json": "2d3265e5b21a22e228b5e7016ff6ed98b94bef6bcf0b599d1fbce68eb9657ba0",
+    "gsdeploy_gpu_temporal_repeats_20261206/COMPLETION.json": "dd2fef9b8c68d7acf707263d46de0fc796bb631cd3f29029c3bb16bf3de75823",
+    "gsdeploy_gpu_temporal_repeats_20261206/compatibility.json": "eb69bd76dfc9296f6cfc32777a20ec965c36380521d39bc032a053d4ae0f982d",
+    "experiments/gs-kgs-formal-comparison/recovery-index.json": "092bcf6cf4ac519e4e66b71052a856d13d6c6014302a892cbe60af201e6e29f9",
+    "experiments/gs-kgs-high-load-formal-comparison/partial-run-index.json": "97217bb5753969360a4b1bb84d123ce6b3297841cd8708daab4e41326f90e518",
+    "paper_updates/20261207-official-algorithm-names/GSdeploy改26_正式算法命名统一.docx": "d3a6b00ddfcc72b6a96e4d67772519cd6c6fb8fee37650a472d9685403f5f5b0",
+    "paper_updates/20261207-official-algorithm-names/naming-receipt.json": "62919f58deb557a14d363d67b2c3ad9dea51d0527bccebfbf666ba1e1e355d98",
+    "artifacts/official-algorithms-20261207/algorithm1-audit.json": "806aacb38954d114cb0e1ffbb29155bfb6abe5d4a3858333fd36fabdb80704bd",
+    "scripts/run_gs_pgs.py": "0dbc6a9e2fab4fb40d351ccdfb880a8863a2b4928b4b2ccc15ba4bb95ae6abb8",
+    "scripts/run_gs_kgs.py": "f95a3748b84ea4af8126a64b9e34baa715f94747bfb1130bad286539efeade00",
+    "scripts/run_gsdeploy_no_q1.py": "8d2fa755012e9f54e7c9a850f4e0afbcb1caa369ea843b318041ebe5c87b37b6",
+    "configs/stage1-optimizer-candidate.json": "3e9bb723ebef7ac52394e7e1d19d3026c6bca1006a8cc3dd95394820bd9c6f0f",
+    "paper_updates/20261207-load-figures-no-n/GSdeploy改25_负载图去除N标注.docx": "081c741d5460bf04e4759e7ee6d53121fe33aa32bc7cf04d35bf835886d0a531"
+  },
+  "evidence_scope": {
+    "stage_I": "Final 400/800/1600-request comparisons: GS-KGS with structure_exploration=True, diversity=False",
+    "stage_II": "36 GPU services: fixed historical Full deployments; Ours uses Path10-FastView; no new Stage I",
+    "ours_GPU_runs": 6,
+    "total_GPU_services": 36,
+    "gpu_new_stage_I": 0,
+    "stage_I_ours_runs": 27,
+    "stage_I_ours_evaluations": 6912,
+    "stage_I_evaluated_global_knapsack_candidates": 2048
+  },
+  "scientific_source_changes": 0,
+  "new_experiments": 0,
+  "new_predictions": 0
+}

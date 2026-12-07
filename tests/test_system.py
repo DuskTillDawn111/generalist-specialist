@@ -77,6 +77,15 @@ class PlanningTests(unittest.TestCase):
 
     def test_project_has_no_history_code_dependencies(self):
         for path in (ROOT / "gsdeploy").rglob("*.py"):
+            # The separately sealed scientific package preserves original paths
+            # and forensic snapshots. Its SHA/AST contract is checked by
+            # test_official_distribution, without importing scientific runtimes.
+            relative = path.relative_to(ROOT / "gsdeploy")
+            if relative.parts[:1] == ("official",) or relative.parts[:2] in (
+                ("algorithms", "gs_kgs"),
+                ("algorithms", "gs_pgs"),
+            ):
+                continue
             tree = ast.parse(path.read_text())
             for node in ast.walk(tree):
                 imports = (

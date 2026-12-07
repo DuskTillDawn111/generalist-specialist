@@ -1,0 +1,9 @@
+{
+  "schema": "gsdeploy.formal-deployment-pointer.v1",
+  "revision": "total-energy-component-memory-v6-sealed-20261202",
+  "configuration": "experiments/formal-deployment-v6-sealed-20261202/formal-config.json",
+  "configuration_sha256": "46e7d3c7def5abf741cfebded3d70f69e4ef87eb4df3654226a784f174c4e29a",
+  "entrypoint": "experiments/formal-deployment-v6-sealed-20261202/engine.py",
+  "predictor_registry": "configs/predictor-current.json",
+  "predictor_sha256": "aeeb00a18e5f4d2011e255436d40ab9f74e5e0454271a4bd2ddcc2f869bbe7d4"
+}
