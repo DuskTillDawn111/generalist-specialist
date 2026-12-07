@@ -1,0 +1,105 @@
+{
+  "schema": "gsdeploy.reproduction-delivery.v1",
+  "status": "PASS",
+  "release": "https://github.com/DuskTillDawn111/generalist-specialist/releases/tag/gsdeploy-official-20261207-r1",
+  "release_tag": "gsdeploy-official-20261207-r1",
+  "release_target_commit": "8c7f71d59e2816f4b611add3e672a99d96571818",
+  "download_url": "https://github.com/DuskTillDawn111/generalist-specialist/releases/download/gsdeploy-official-20261207-r1/gsdeploy-official.tar.gz",
+  "archive_sha256": "f7584efd17db3dca82883cf50e0fe9f5f11d4260a5277526ea5f13e9f76cf980",
+  "archive_bytes": 322176643,
+  "download": "anonymous HTTPS from the public release; no local archive fallback",
+  "validator_sha256": "68eb4eb51f28ff86ffdb5162bd975e35394de1df18b9a22bc0aed4655851b657",
+  "package_manifest_sha256": "191a6316525939e6aa3ef00007acee0ef2a3c93e49fb41550fca4a17277b95ec",
+  "checked_payload_files": 11035,
+  "isolation": "fresh download extraction + chroot; host project and Python unavailable",
+  "operating_system_library_supplements": [
+    "/lib/x86_64-linux-gnu/libc.so.6",
+    "/lib/x86_64-linux-gnu/libm.so.6",
+    "/lib/x86_64-linux-gnu/libdl.so.2",
+    "/lib/x86_64-linux-gnu/libpthread.so.0",
+    "/lib/x86_64-linux-gnu/libutil.so.1",
+    "/lib/x86_64-linux-gnu/libgcc_s.so.1",
+    "/lib/x86_64-linux-gnu/libstdc++.so.6",
+    "/lib/x86_64-linux-gnu/libz.so.1",
+    "/lib/x86_64-linux-gnu/libffi.so.8",
+    "/lib/x86_64-linux-gnu/libssl.so.3",
+    "/lib/x86_64-linux-gnu/libcrypto.so.3",
+    "/lib/x86_64-linux-gnu/libbz2.so.1.0",
+    "/lib/x86_64-linux-gnu/liblzma.so.5",
+    "/lib/x86_64-linux-gnu/libsqlite3.so.0",
+    "/lib/x86_64-linux-gnu/libgomp.so.1",
+    "/lib64/ld-linux-x86-64.so.2"
+  ],
+  "checks": {
+    "verify": {
+      "status": "PASS",
+      "stage_I": "GS-KGS",
+      "stage_II": "GS-PGS (Path10-FastView)",
+      "verified_bindings": 4717,
+      "checked_files": 2899,
+      "relocated_modules": 37,
+      "scientific_AST": "equal after declared import/path relocation",
+      "history": false,
+      "new_experiments": 0,
+      "new_predictions": 0
+    },
+    "doctor": {
+      "status": "PASS",
+      "stage": "I",
+      "python": "/root/autodl-tmp/gsdeploy-assets/envs/pwas-paper-baselines/bin/python",
+      "python_version": "3.10.8 (main, Nov 24 2022, 14:13:03) [GCC 11.2.0]",
+      "platform": "Linux-5.15.0-177-generic-x86_64-with-glibc2.35",
+      "expected_cpu_python": "/root/autodl-tmp/gsdeploy-assets/envs/pwas-paper-baselines/bin/python",
+      "checks": [
+        {
+          "name": "source_and_input_seals",
+          "status": "PASS",
+          "detail": {
+            "status": "PASS",
+            "stage_I": "GS-KGS",
+            "stage_II": "GS-PGS (Path10-FastView)",
+            "verified_bindings": 4717,
+            "checked_files": 2899,
+            "relocated_modules": 37,
+            "scientific_AST": "equal after declared import/path relocation",
+            "history": false,
+            "new_experiments": 0,
+            "new_predictions": 0
+          }
+        },
+        {
+          "name": "frozen_v6_environment",
+          "status": "PASS",
+          "detail": {
+            "status": "PASS",
+            "version": "gsdeploy-predictor-v6-sealed-20261202",
+            "predictor_sha256": "aeeb00a18e5f4d2011e255436d40ab9f74e5e0454271a4bd2ddcc2f869bbe7d4",
+            "source_files": 308,
+            "archive_files": 311
+          }
+        },
+        {
+          "name": "GS-KGS_import",
+          "status": "PASS",
+          "detail": "gsdeploy.algorithms.gs_kgs.runtime"
+        },
+        {
+          "name": "GS-PGS_import",
+          "status": "PASS",
+          "detail": "gsdeploy.algorithms.gs_pgs.policy"
+        }
+      ],
+      "new_experiments": 0,
+      "new_predictions": 0,
+      "gpu_initialized": false
+    }
+  },
+  "new_experiments": 0,
+  "new_predictions": 0,
+  "gpu_initialized": false,
+  "gpu_weights_included": false,
+  "gpu_worker_environments_included": false,
+  "full_historical_results_included": false,
+  "local_docker_build": false,
+  "remote_container_check_workflow": ".github/workflows/official-reproduction.yml"
+}

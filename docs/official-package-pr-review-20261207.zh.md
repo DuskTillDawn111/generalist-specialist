@@ -7,11 +7,15 @@
 1. **历史清单快照漏提交。** `provenance/previous/artifacts/official-algorithms-20261207/manifest.json` 被 `artifacts/` 忽略规则排除，导致本机验证通过、干净检出缺文件。现补交原字节，未修改清单或预期 SHA。
 2. **CI 对封存包的检查契约不匹配。** 旧测试禁止整个 `gsdeploy/` 包含原机器绝对路径，而科学复现包必须保留这些路径及原源码快照。现保留普通公共 API 的原检查，对 `official/`、`algorithms/gs_kgs/`、`algorithms/gs_pgs/` 使用独立 SHA、入口绑定及科学 AST 校验，并加入 CI。
 
-## 尚未解决：P1，远程封存依赖包缺少下载交付
+## 已解决：P1，远程封存依赖包缺少下载交付
 
-Git 中有主算法、原源码快照和九组正式静态输入，但完整科学校验与执行仍引用未入库的 `tools/`、`experiments/`、画像和原 CPU 环境。干净检出可以运行 `info`、包内 SHA 和 37 个模块的 AST 检查；无法独立运行完整 `verify`、`doctor`、`deploy` 或 `schedule`。
+初次自审发现：Git 中的主算法和九组静态输入仍需未入库的封存依赖，约 307 MiB 复现包仅保存在原机器，外部使用者无法获取完整执行环境。
 
-现有约 307 MiB 文件系统复现包仅保存在原机器，PR 尚无可下载资产。新机器也不能仅靠 `bundle` 自行补齐这些文件，因为导出命令需要先访问原依赖。完成“外部使用者可复现”的交付仍需提供依赖包下载位置、发布文件的 SHA，并从下载文件验证。PR 保留 Draft，不将本机通过视为远程完整复现通过。
+现已发布 [封存复现包](https://github.com/DuskTillDawn111/generalist-specialist/releases/tag/gsdeploy-official-20261207-r1)，同时提供 SHA 文件、独立校验脚本和下载指南。新机器按仓库根目录 [`REPRODUCE.md`](../REPRODUCE.md) 下载整包，无需原机器。Git 中保留原科学清单及其绑定文档的原字节；新的交付指南是当前下载入口。
+
+已匿名从公开下载地址重新获取整包，逐一核对 11035 个 payload SHA，再在新解压文件系统的 chroot 中运行 `verify`、`doctor --stage I` 和 `info`。封存校验、原 CPU 环境及两个主算法导入全部通过；未使用本地原包回退或挂载原项目。仅补入容器基础系统会提供的 OS 动态库。机器可读记录：[`official-package-delivery-20261207.json`](official-package-delivery-20261207.json)。
+
+新增独立交付 CI，从公开地址下载并校验整包，在全新 GitHub runner 上构建 Docker 镜像，执行只读封存与导入检查。实际 CI 状态及日志随 PR 提供；不把 Docker 构建等同于正式算法实验。
 
 本地原复现包：`artifacts/reproduction-distributions/gsdeploy-official.tar.gz`，322176643 字节；SHA256：`f7584efd17db3dca82883cf50e0fe9f5f11d4260a5277526ea5f13e9f76cf980`。GPU 权重和 worker 环境是另行说明的前提，未包含在 CPU 包中。
 
@@ -23,4 +27,4 @@ Git 中有主算法、原源码快照和九组正式静态输入，但完整科�
 - 检查源码迁移映射、实际导入绑定、两个阶段的正式参数、Algorithm 1 已记录的抽象及实验归属，未发现新的科学决策差异。Algorithm 1 核对仍保留原报告的抽象说明。
 - 36 组 GPU 服务使用历史 Full WorkPrior 固定部署，Ours 的六次服务使用最终 GS-PGS；未重新执行最终 GS-KGS。
 
-本轮补丁只补交快照并调整完整性测试及审查记录；没有修改算法、预测器、科学 seal 或历史实验数据。Docker 镜像构建及正式端到端复跑未执行。
+本轮补丁补齐远程附件、标准库校验脚本、下载指南及独立交付 CI；没有修改算法、预测器、科学 seal 或历史实验数据。本机没有 Docker，已完成下载文件的隔离文件系统验证；Docker 构建由新增 CI 验证。正式端到端实验未运行。
