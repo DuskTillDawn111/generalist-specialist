@@ -30,13 +30,13 @@ jobs:
       - name: Download the published frozen bundle
         run: >-
           curl -fL --retry 3
-          https://github.com/DuskTillDawn111/generalist-specialist/releases/download/gsdeploy-official-20261207-r1/gsdeploy-official.tar.gz
+          https://github.com/DuskTillDawn111/generalist-specialist/releases/download/gsdeploy-official-20261207-r2/gsdeploy-official.tar.gz
           -o "$RUNNER_TEMP/gsdeploy-official.tar.gz"
       - name: Verify every payload file and extract into a fresh directory
         run: |
           python3 scripts/verify_reproduction_bundle.py \
             --archive "$RUNNER_TEMP/gsdeploy-official.tar.gz" \
-            --sha256 f7584efd17db3dca82883cf50e0fe9f5f11d4260a5277526ea5f13e9f76cf980 \
+            --sha256 2df96587b2675b172245b0976bff0c7a95d3df3aadff1df5e70d1152e889b200 \
             --extract-to "$RUNNER_TEMP/gsdeploy-reproduction"
       - name: Build the original CPU environment
         run: docker build -t gsdeploy-reproduction "$RUNNER_TEMP/gsdeploy-reproduction"

@@ -1,23 +1,23 @@
 # 下载正式算法复现包
 
-这是新机器的入口。封存依赖和原 CPU 环境已经随 [GitHub 预发布](https://github.com/DuskTillDawn111/generalist-specialist/releases/tag/gsdeploy-official-20261207-r1) 提供，无需访问原实验机器。
+这是新机器的入口。封存依赖和原 CPU 环境已经随 [GitHub 预发布](https://github.com/DuskTillDawn111/generalist-specialist/releases/tag/gsdeploy-official-20261207-r2) 提供，无需访问原实验机器。
 
 ## 下载与校验
 
 在一个新工作目录执行：
 
 ```bash
-curl -fL --retry 3 -O https://github.com/DuskTillDawn111/generalist-specialist/releases/download/gsdeploy-official-20261207-r1/gsdeploy-official.tar.gz
-curl -fL --retry 3 -O https://github.com/DuskTillDawn111/generalist-specialist/releases/download/gsdeploy-official-20261207-r1/gsdeploy-official.tar.gz.sha256
-curl -fL --retry 3 -O https://github.com/DuskTillDawn111/generalist-specialist/releases/download/gsdeploy-official-20261207-r1/verify_reproduction_bundle.py
+curl -fL --retry 3 -O https://github.com/DuskTillDawn111/generalist-specialist/releases/download/gsdeploy-official-20261207-r2/gsdeploy-official.tar.gz
+curl -fL --retry 3 -O https://github.com/DuskTillDawn111/generalist-specialist/releases/download/gsdeploy-official-20261207-r2/gsdeploy-official.tar.gz.sha256
+curl -fL --retry 3 -O https://github.com/DuskTillDawn111/generalist-specialist/releases/download/gsdeploy-official-20261207-r2/verify_reproduction_bundle.py
 sha256sum -c gsdeploy-official.tar.gz.sha256
 python3 verify_reproduction_bundle.py \
   --archive gsdeploy-official.tar.gz \
-  --sha256 f7584efd17db3dca82883cf50e0fe9f5f11d4260a5277526ea5f13e9f76cf980 \
+  --sha256 2df96587b2675b172245b0976bff0c7a95d3df3aadff1df5e70d1152e889b200 \
   --extract-to gsdeploy-reproduction
 ```
 
-压缩包为 **322176643 字节**，SHA256 为 `f7584efd17db3dca82883cf50e0fe9f5f11d4260a5277526ea5f13e9f76cf980`。校验脚本只使用 Python 3.10+ 标准库，核对压缩包及 **11035 个文件**的 SHA，拒绝覆盖已有目录；不导入主算法、不预测、不启动 GPU。也可从本仓库运行 `python3 scripts/verify_reproduction_bundle.py`。
+压缩包为 **322200997 字节**，SHA256 为 `2df96587b2675b172245b0976bff0c7a95d3df3aadff1df5e70d1152e889b200`。校验脚本只使用 Python 3.10+ 标准库，核对压缩包及 **11043 个文件**的 SHA，拒绝覆盖已有目录；不导入主算法、不预测、不启动 GPU。也可从本仓库运行 `python3 scripts/verify_reproduction_bundle.py`。
 
 ## 在容器里检查两个阶段
 
@@ -53,4 +53,4 @@ Stage II 为 GS-PGS（Path10-FastView）。包内 `doctor` 导入其实现；GPU
 
 36 组 GPU 服务使用历史 Full WorkPrior 的固定部署，Ours 的六次服务使用最终 GS-PGS，`new_stage1=0`。这些记录没有执行最终 GS-KGS。
 
-原包、历史科学 seal 与结果保持原字节。下载交付记录见 [`docs/official-package-delivery-20261207.json`](docs/official-package-delivery-20261207.json)；自审记录见 [`docs/official-package-pr-review-20261207.zh.md`](docs/official-package-pr-review-20261207.zh.md)。本轮没有新实验、完整预测或 GPU 服务；Docker 构建未在本机执行，使用隔离文件系统核对原环境和导入。
+r2 在 r1 的全部 11035 个原文件之外，补入原 CPU 环境中的 cloudpickle 3.1.2（8 个文件），修复容器中 joblib 的导入。原包、历史科学 seal 与结果保持原字节。下载交付记录见 [`docs/official-package-delivery-20261207.json`](docs/official-package-delivery-20261207.json)；自审记录见 [`docs/official-package-pr-review-20261207.zh.md`](docs/official-package-pr-review-20261207.zh.md)。本轮没有新实验、完整预测或 GPU 服务；Docker 构建未在本机执行，使用隔离文件系统核对原环境和导入。
