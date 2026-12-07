@@ -1,16 +1,16 @@
 {
   "schema": "gsdeploy.reproduction-delivery.v1",
   "status": "PASS",
-  "release": "https://github.com/DuskTillDawn111/generalist-specialist/releases/tag/gsdeploy-official-20261207-r1",
-  "release_tag": "gsdeploy-official-20261207-r1",
-  "release_target_commit": "8c7f71d59e2816f4b611add3e672a99d96571818",
-  "download_url": "https://github.com/DuskTillDawn111/generalist-specialist/releases/download/gsdeploy-official-20261207-r1/gsdeploy-official.tar.gz",
-  "archive_sha256": "f7584efd17db3dca82883cf50e0fe9f5f11d4260a5277526ea5f13e9f76cf980",
-  "archive_bytes": 322176643,
+  "release": "https://github.com/DuskTillDawn111/generalist-specialist/releases/tag/gsdeploy-official-20261207-r2",
+  "release_tag": "gsdeploy-official-20261207-r2",
+  "release_target_commit": "75c2fdcc3925bddee3846497f559064829225cf0",
+  "download_url": "https://github.com/DuskTillDawn111/generalist-specialist/releases/download/gsdeploy-official-20261207-r2/gsdeploy-official.tar.gz",
+  "archive_sha256": "2df96587b2675b172245b0976bff0c7a95d3df3aadff1df5e70d1152e889b200",
+  "archive_bytes": 322200997,
   "download": "anonymous HTTPS from the public release; no local archive fallback",
   "validator_sha256": "68eb4eb51f28ff86ffdb5162bd975e35394de1df18b9a22bc0aed4655851b657",
   "package_manifest_sha256": "191a6316525939e6aa3ef00007acee0ef2a3c93e49fb41550fca4a17277b95ec",
-  "checked_payload_files": 11035,
+  "checked_payload_files": 11043,
   "isolation": "fresh download extraction + chroot; host project and Python unavailable",
   "operating_system_library_supplements": [
     "/lib/x86_64-linux-gnu/libc.so.6",
@@ -28,6 +28,7 @@
     "/lib/x86_64-linux-gnu/liblzma.so.5",
     "/lib/x86_64-linux-gnu/libsqlite3.so.0",
     "/lib/x86_64-linux-gnu/libgomp.so.1",
+    "/lib/x86_64-linux-gnu/librt.so.1",
     "/lib64/ld-linux-x86-64.so.2"
   ],
   "checks": {
@@ -101,5 +102,24 @@
   "gpu_worker_environments_included": false,
   "full_historical_results_included": false,
   "local_docker_build": false,
-  "remote_container_check_workflow": ".github/workflows/official-reproduction.yml"
+  "remote_container_check_workflow": ".github/workflows/official-reproduction.yml",
+  "posix_semaphore_directory_exists": true,
+  "revision": "r2: original cloudpickle 3.1.2 added; all original payload bytes preserved",
+  "remote_container_verification": {
+    "status": "PASS",
+    "commit": "b7a964ef75f377152a698f8b0bdd2e9dd0b88119",
+    "workflow_runs": [
+      "https://github.com/DuskTillDawn111/generalist-specialist/actions/runs/47786519667",
+      "https://github.com/DuskTillDawn111/generalist-specialist/actions/runs/47786528142"
+    ],
+    "checks": [
+      "anonymous release download",
+      "all payload SHA checks",
+      "Docker image build",
+      "scientific verify",
+      "doctor --stage I (both algorithm imports)",
+      "info"
+    ],
+    "scientific_execution": false
+  }
 }

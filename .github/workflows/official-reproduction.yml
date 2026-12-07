@@ -42,6 +42,6 @@ jobs:
         run: docker build -t gsdeploy-reproduction "$RUNNER_TEMP/gsdeploy-reproduction"
       - name: Check scientific seals and import both algorithms without execution
         run: |
-          docker run --rm gsdeploy-reproduction verify
-          docker run --rm gsdeploy-reproduction doctor --stage I
-          docker run --rm gsdeploy-reproduction info
+          docker run --rm --network none gsdeploy-reproduction verify
+          docker run --rm --network none gsdeploy-reproduction doctor --stage I
+          docker run --rm --network none gsdeploy-reproduction info
